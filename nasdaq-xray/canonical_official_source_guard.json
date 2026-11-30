@@ -20,6 +20,7 @@
       "OST",
       "PBK",
       "PC",
+      "POWB",
       "SVA",
       "TJGC",
       "TOVX",
@@ -100,6 +101,7 @@
       "OST",
       "PBK",
       "PC",
+      "POWB",
       "PSKY",
       "QRVO",
       "SLP",
@@ -125,7 +127,7 @@
     ]
   },
   "execution": "NONE",
-  "generated_at_utc": "2026-11-30T09:00:07.275474+00:00",
+  "generated_at_utc": "2026-11-30T12:03:04.275925+00:00",
   "real_money": "NO-GO",
   "rules": {
     "halt_poll_min_seconds": 60,
@@ -787,7 +789,7 @@
       "url": "https://www.nasdaqtrader.com/rss.aspx?feed=systemstatus&subject=SELFHELP"
     },
     "trade_halts": {
-      "active_halt_count": 27,
+      "active_halt_count": 28,
       "active_halt_symbols": [
         "BBAI.W",
         "BFRG",
@@ -806,6 +808,7 @@
         "OST",
         "PBK",
         "PC",
+        "POWB",
         "SVA",
         "TJGC",
         "TOVX",
@@ -818,22 +821,37 @@
         "WHLRP"
       ],
       "active_state_rule": "EXPLICIT_EMPTY_RESUMPTION_FIELDS_ONLY",
-      "item_count": 27,
+      "item_count": 29,
       "items": [
         {
-          "HaltDate": "11/27/2026",
-          "HaltTime": "16:50:00.000",
-          "IssueName": "Core AI Hldgs Cmn",
-          "IssueSymbol": "CHAI",
+          "HaltDate": "11/30/2026",
+          "HaltTime": "06:55:00.000",
+          "IssueName": "Summit Therapeutics Cmn",
+          "IssueSymbol": "SMMT",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "T3",
+          "ResumptionDate": "11/30/2026",
+          "ResumptionQuoteTime": "07:15:00",
+          "ResumptionTradeTime": "07:20:00",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">11/30/2026                    </td><td valign=\"top\">06:55:00.000</td><td valign=\"top\">SMMT</td><td valign=\"top\">Summit Therapeutics Cmn</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T3</td><td valign=\"top\"></td><td valign=\"top\">11/30/2026                    </td><td valign=\"top\">07:15:00                      </td><td valign=\"top\">07:20:00                      </td></tr></table>",
+          "pubDate": "Mon, 30 Nov 2026 05:00:00 GMT",
+          "title": "SMMT"
+        },
+        {
+          "HaltDate": "11/30/2026",
+          "HaltTime": "03:58:00.020",
+          "IssueName": "PowerBank Corp Cmn",
+          "IssueSymbol": "POWB",
           "Market": "NASDAQ",
           "PauseThresholdPrice": "",
           "ReasonCode": "T1",
           "ResumptionDate": "",
           "ResumptionQuoteTime": "",
           "ResumptionTradeTime": "",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">11/27/2026                    </td><td valign=\"top\">16:50:00.000</td><td valign=\"top\">CHAI</td><td valign=\"top\">Core AI Hldgs Cmn </td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
-          "pubDate": "Fri, 27 Nov 2026 05:00:00 GMT",
-          "title": "CHAI"
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">11/30/2026                    </td><td valign=\"top\">03:58:00.020</td><td valign=\"top\">POWB</td><td valign=\"top\">PowerBank Corp Cmn</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "pubDate": "Mon, 30 Nov 2026 05:00:00 GMT",
+          "title": "POWB"
         },
         {
           "HaltDate": "11/27/2026",
@@ -853,17 +871,17 @@
         {
           "HaltDate": "11/27/2026",
           "HaltTime": "16:50:00.000",
-          "IssueName": "Golden Heaven Grp Hld Ord A",
-          "IssueSymbol": "GDHG",
+          "IssueName": "Core AI Hldgs Cmn",
+          "IssueSymbol": "CHAI",
           "Market": "NASDAQ",
           "PauseThresholdPrice": "",
           "ReasonCode": "T1",
           "ResumptionDate": "",
           "ResumptionQuoteTime": "",
           "ResumptionTradeTime": "",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">11/27/2026                    </td><td valign=\"top\">16:50:00.000</td><td valign=\"top\">GDHG</td><td valign=\"top\">Golden Heaven Grp Hld Ord A</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">11/27/2026                    </td><td valign=\"top\">16:50:00.000</td><td valign=\"top\">CHAI</td><td valign=\"top\">Core AI Hldgs Cmn </td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
           "pubDate": "Fri, 27 Nov 2026 05:00:00 GMT",
-          "title": "GDHG"
+          "title": "CHAI"
         },
         {
           "HaltDate": "11/27/2026",
@@ -879,36 +897,6 @@
           "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">11/27/2026                    </td><td valign=\"top\">16:50:00.003</td><td valign=\"top\">BFRGW</td><td valign=\"top\">Bullfrog AI Holdings, Inc. Wt</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
           "pubDate": "Fri, 27 Nov 2026 05:00:00 GMT",
           "title": "BFRGW"
-        },
-        {
-          "HaltDate": "11/27/2026",
-          "HaltTime": "16:50:00.003",
-          "IssueName": "Wheeler Real Est 7 Sr Cnv Nts",
-          "IssueSymbol": "WHLRL",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "T1",
-          "ResumptionDate": "",
-          "ResumptionQuoteTime": "",
-          "ResumptionTradeTime": "",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">11/27/2026                    </td><td valign=\"top\">16:50:00.003</td><td valign=\"top\">WHLRL</td><td valign=\"top\">Wheeler Real Est 7 Sr Cnv Nts</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
-          "pubDate": "Fri, 27 Nov 2026 05:00:00 GMT",
-          "title": "WHLRL"
-        },
-        {
-          "HaltDate": "11/27/2026",
-          "HaltTime": "16:50:00.000",
-          "IssueName": "PowerBank Corp Cmn",
-          "IssueSymbol": "PBK",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "T1",
-          "ResumptionDate": "",
-          "ResumptionQuoteTime": "",
-          "ResumptionTradeTime": "",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">11/27/2026                    </td><td valign=\"top\">16:50:00.000</td><td valign=\"top\">PBK</td><td valign=\"top\">PowerBank Corp Cmn</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
-          "pubDate": "Fri, 27 Nov 2026 05:00:00 GMT",
-          "title": "PBK"
         },
         {
           "HaltDate": "11/27/2026",
@@ -928,6 +916,36 @@
         {
           "HaltDate": "11/27/2026",
           "HaltTime": "16:50:00.000",
+          "IssueName": "PowerBank Corp Cmn",
+          "IssueSymbol": "PBK",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "T1",
+          "ResumptionDate": "",
+          "ResumptionQuoteTime": "",
+          "ResumptionTradeTime": "",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">11/27/2026                    </td><td valign=\"top\">16:50:00.000</td><td valign=\"top\">PBK</td><td valign=\"top\">PowerBank Corp Cmn</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "pubDate": "Fri, 27 Nov 2026 05:00:00 GMT",
+          "title": "PBK"
+        },
+        {
+          "HaltDate": "11/27/2026",
+          "HaltTime": "16:50:00.003",
+          "IssueName": "Wheeler Real Est 7 Sr Cnv Nts",
+          "IssueSymbol": "WHLRL",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "T1",
+          "ResumptionDate": "",
+          "ResumptionQuoteTime": "",
+          "ResumptionTradeTime": "",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">11/27/2026                    </td><td valign=\"top\">16:50:00.003</td><td valign=\"top\">WHLRL</td><td valign=\"top\">Wheeler Real Est 7 Sr Cnv Nts</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "pubDate": "Fri, 27 Nov 2026 05:00:00 GMT",
+          "title": "WHLRL"
+        },
+        {
+          "HaltDate": "11/27/2026",
+          "HaltTime": "16:50:00.000",
           "IssueName": "Bullfrog AI Holdings, Inc. Cs",
           "IssueSymbol": "BFRG",
           "Market": "NASDAQ",
@@ -943,17 +961,17 @@
         {
           "HaltDate": "11/27/2026",
           "HaltTime": "16:50:00.000",
-          "IssueName": "Mingteng Intl Cl A Ordinary Sh",
-          "IssueSymbol": "MTEN",
+          "IssueName": "Golden Heaven Grp Hld Ord A",
+          "IssueSymbol": "GDHG",
           "Market": "NASDAQ",
           "PauseThresholdPrice": "",
           "ReasonCode": "T1",
           "ResumptionDate": "",
           "ResumptionQuoteTime": "",
           "ResumptionTradeTime": "",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">11/27/2026                    </td><td valign=\"top\">16:50:00.000</td><td valign=\"top\">MTEN</td><td valign=\"top\">Mingteng Intl Cl A Ordinary Sh</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">11/27/2026                    </td><td valign=\"top\">16:50:00.000</td><td valign=\"top\">GDHG</td><td valign=\"top\">Golden Heaven Grp Hld Ord A</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
           "pubDate": "Fri, 27 Nov 2026 05:00:00 GMT",
-          "title": "MTEN"
+          "title": "GDHG"
         },
         {
           "HaltDate": "11/27/2026",
@@ -973,17 +991,17 @@
         {
           "HaltDate": "11/27/2026",
           "HaltTime": "16:50:00.000",
-          "IssueName": "NewGenIvf Group Limited Os",
-          "IssueSymbol": "NIVF",
+          "IssueName": "Mingteng Intl Cl A Ordinary Sh",
+          "IssueSymbol": "MTEN",
           "Market": "NASDAQ",
           "PauseThresholdPrice": "",
           "ReasonCode": "T1",
           "ResumptionDate": "",
           "ResumptionQuoteTime": "",
           "ResumptionTradeTime": "",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">11/27/2026                    </td><td valign=\"top\">16:50:00.000</td><td valign=\"top\">NIVF</td><td valign=\"top\">NewGenIvf Group Limited Os</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">11/27/2026                    </td><td valign=\"top\">16:50:00.000</td><td valign=\"top\">MTEN</td><td valign=\"top\">Mingteng Intl Cl A Ordinary Sh</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
           "pubDate": "Fri, 27 Nov 2026 05:00:00 GMT",
-          "title": "NIVF"
+          "title": "MTEN"
         },
         {
           "HaltDate": "11/27/2026",
@@ -999,6 +1017,21 @@
           "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">11/27/2026                    </td><td valign=\"top\">16:50:00.003</td><td valign=\"top\">WHLRP</td><td valign=\"top\">Wheeler REIT Cl B Prfd Stk</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
           "pubDate": "Fri, 27 Nov 2026 05:00:00 GMT",
           "title": "WHLRP"
+        },
+        {
+          "HaltDate": "11/27/2026",
+          "HaltTime": "16:50:00.000",
+          "IssueName": "NewGenIvf Group Limited Os",
+          "IssueSymbol": "NIVF",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "T1",
+          "ResumptionDate": "",
+          "ResumptionQuoteTime": "",
+          "ResumptionTradeTime": "",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">11/27/2026                    </td><td valign=\"top\">16:50:00.000</td><td valign=\"top\">NIVF</td><td valign=\"top\">NewGenIvf Group Limited Os</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "pubDate": "Fri, 27 Nov 2026 05:00:00 GMT",
+          "title": "NIVF"
         },
         {
           "HaltDate": "11/27/2026",
