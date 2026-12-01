@@ -6,20 +6,20 @@
       "last_error_code": null,
       "last_error_retryable": null,
       "last_http_status": null,
-      "last_success_at_utc": "2026-12-01T12:12:20.049689+00:00",
+      "last_success_at_utc": "2026-12-01T21:55:35.257378+00:00",
       "open_until_epoch": 0,
       "status": "HEALTHY"
     },
     "GITHUB_REPO_VERIFY": {
       "consecutive_failures": 0,
-      "last_error": null,
-      "last_error_code": null,
-      "last_error_retryable": null,
-      "last_failure_at_utc": "2026-11-28T04:58:35.717787+00:00",
-      "last_http_status": null,
+      "last_error": "HTTP_403",
+      "last_error_code": "HTTP_DEFINITIVE",
+      "last_error_retryable": false,
+      "last_failure_at_utc": "2026-12-01T21:55:41.552136+00:00",
+      "last_http_status": 403,
       "last_success_at_utc": "2026-12-01T12:12:44.553722+00:00",
       "open_until_epoch": 0,
-      "status": "HEALTHY"
+      "status": "NONRETRYABLE_ERROR"
     },
     "GITHUB_STATUS": {
       "consecutive_failures": 0,
@@ -27,7 +27,7 @@
       "last_error_code": null,
       "last_error_retryable": null,
       "last_http_status": null,
-      "last_success_at_utc": "2026-12-01T12:12:20.015034+00:00",
+      "last_success_at_utc": "2026-12-01T21:55:34.926899+00:00",
       "open_until_epoch": 0,
       "status": "HEALTHY"
     },
@@ -37,7 +37,7 @@
       "last_error_code": null,
       "last_error_retryable": null,
       "last_http_status": null,
-      "last_success_at_utc": "2026-12-01T12:12:08.288248+00:00",
+      "last_success_at_utc": "2026-12-01T21:55:24.452970+00:00",
       "open_until_epoch": 0,
       "status": "HEALTHY"
     },
@@ -47,7 +47,7 @@
       "last_error_code": null,
       "last_error_retryable": null,
       "last_http_status": null,
-      "last_success_at_utc": "2026-12-01T12:12:08.093787+00:00",
+      "last_success_at_utc": "2026-12-01T21:55:24.187959+00:00",
       "open_until_epoch": 0,
       "status": "HEALTHY"
     },
@@ -57,7 +57,7 @@
       "last_error_code": null,
       "last_error_retryable": null,
       "last_http_status": null,
-      "last_success_at_utc": "2026-12-01T12:12:08.488081+00:00",
+      "last_success_at_utc": "2026-12-01T21:55:25.201449+00:00",
       "open_until_epoch": 0,
       "status": "HEALTHY"
     },
@@ -67,7 +67,7 @@
       "last_error_code": null,
       "last_error_retryable": null,
       "last_http_status": null,
-      "last_success_at_utc": "2026-12-01T12:12:08.621803+00:00",
+      "last_success_at_utc": "2026-12-01T21:55:25.317736+00:00",
       "open_until_epoch": 0,
       "status": "HEALTHY"
     },
@@ -77,7 +77,7 @@
       "last_error_code": null,
       "last_error_retryable": null,
       "last_http_status": null,
-      "last_success_at_utc": "2026-12-01T12:12:08.392593+00:00",
+      "last_success_at_utc": "2026-12-01T21:55:24.821725+00:00",
       "open_until_epoch": 0,
       "status": "HEALTHY"
     },
@@ -86,7 +86,7 @@
       "last_error": "HTTP_403",
       "last_error_code": "HTTP_DEFINITIVE",
       "last_error_retryable": false,
-      "last_failure_at_utc": "2026-12-01T12:12:19.914027+00:00",
+      "last_failure_at_utc": "2026-12-01T21:55:34.757820+00:00",
       "last_http_status": 403,
       "open_until_epoch": 0,
       "status": "NONRETRYABLE_ERROR"
@@ -96,23 +96,23 @@
       "last_error": "HTTP_403",
       "last_error_code": "HTTP_DEFINITIVE",
       "last_error_retryable": false,
-      "last_failure_at_utc": "2026-12-01T12:12:18.787838+00:00",
+      "last_failure_at_utc": "2026-12-01T21:55:33.841134+00:00",
       "last_http_status": 403,
       "open_until_epoch": 0,
       "status": "NONRETRYABLE_ERROR"
     },
     "US_TREASURY_YIELD_CURVE": {
       "consecutive_failures": 0,
-      "last_error": null,
-      "last_error_code": null,
-      "last_error_retryable": null,
-      "last_failure_at_utc": "2026-10-03T00:21:44.840917+00:00",
-      "last_http_status": null,
+      "last_error": "HTTP_404",
+      "last_error_code": "HTTP_DEFINITIVE",
+      "last_error_retryable": false,
+      "last_failure_at_utc": "2026-12-01T21:55:35.967682+00:00",
+      "last_http_status": 404,
       "last_success_at_utc": "2026-12-01T12:12:39.633474+00:00",
       "open_until_epoch": 0,
-      "status": "HEALTHY"
+      "status": "NONRETRYABLE_ERROR"
     }
   },
   "schema": "XRAY_PROVIDER_HEALTH_LEDGER_V1",
-  "updated_at_utc": "2026-12-01T12:12:44.553740+00:00"
+  "updated_at_utc": "2026-12-01T21:55:41.552152+00:00"
 }
