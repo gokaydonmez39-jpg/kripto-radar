@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-11-27",
+  "asof_et": "2026-11-30",
   "by_reason": {
     "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY": 3184
   },
@@ -7,14 +7,14 @@
     "UNKNOWN_STATIC": 3184
   },
   "execution": "NONE",
-  "official_footer": "File Creation Time: 1127202621:33|||||||",
+  "official_footer": "File Creation Time: 1130202621:32|||||||",
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_UNKNOWN_MANIFEST_V2",
   "source_counts": {
     "UNKNOWN_STATIC": 3184
   },
-  "source_queue_hash": "168775615be4730341ebcc322ad3b1148821ad6ade65c0d43309614c90fb3ec2",
-  "source_state_hash": "a1ff089e387e6db33ffa3ce9ef47d016781bb32fd99aa56e3ae9eb5a8405b123",
+  "source_queue_hash": "cddcf8b0227a4aad807deca134675582b7e138b8f927e24cf9ef21c7b4da4481",
+  "source_state_hash": "9d35d6503864e2e806926e3ba5139524b57bbcff9f1710ee50a5b492abd2daaa",
   "source_unknown_count": 3184,
   "task_id": "6a825366222081918997094d76e6ae46",
   "unknown_count": 3184,
@@ -17764,7 +17764,7 @@
         "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
-      "security_name": "Everli Global Holdings - Class A Ordinary Shares",
+      "security_name": "Everli Global Holdings - Class A Common Stock",
       "status": "UNKNOWN_STATIC"
     },
     "EWBC": {
@@ -39241,24 +39241,6 @@
       "security_name": "Pathfinder Bancorp, Inc. - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
-    "PBK": {
-      "attempts": 0,
-      "discovery": {
-        "country": null,
-        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
-        "industry": null,
-        "screener_market_cap": null,
-        "screener_price": null,
-        "screener_volume": null,
-        "sector": null
-      },
-      "info": {
-        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
-        "source": "MASTER_IDENTITY_ONLY_MODE"
-      },
-      "security_name": "PowerBank Corporation - Common Stock",
-      "status": "UNKNOWN_STATIC"
-    },
     "PBLS": {
       "attempts": 0,
       "discovery": {
@@ -40895,6 +40877,24 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "Pool Corporation - Common Stock",
+      "status": "UNKNOWN_STATIC"
+    },
+    "POWB": {
+      "attempts": 0,
+      "discovery": {
+        "country": null,
+        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
+        "industry": null,
+        "screener_market_cap": null,
+        "screener_price": null,
+        "screener_volume": null,
+        "sector": null
+      },
+      "info": {
+        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
+        "source": "MASTER_IDENTITY_ONLY_MODE"
+      },
+      "security_name": "PowerBank Corporation - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
     "POWI": {
