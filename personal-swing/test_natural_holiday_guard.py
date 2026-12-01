@@ -31,12 +31,15 @@ class Tests(unittest.TestCase):
     def test_success_prior_does_not_promote_holiday(self):
         _,b=records(); b['conclusion']='success';self.assertFalse(h.private_jobs_eligible(self.invoke(old=b)))
     def test_ordinary_day_late_holds(self):
-        with self.assertRaisesRegex(h.HolidayHold,'HOLIDAY_NOT_CLOSED_WEEKDAY'): self.invoke(now=datetime.fromisoformat('2026-11-26T09:00:00+00:00'))
+        with self.assertRaisesRegex(h.HolidayHold,'HOLIDAY_NOT_CLOSED_WEEKDAY'): self.invoke(now=datetime.fromisoformat('2026-11-26T08:00:00+00:00'))
+        self.assertEqual(self.calls,[])
+    def test_ordinary_day_past_retimed_slot_holds_without_io(self):
+        with self.assertRaisesRegex(h.HolidayHold,'HOLIDAY_SLOT_UNPROVEN'): self.invoke(now=datetime.fromisoformat('2026-11-26T09:00:00+00:00'))
         self.assertEqual(self.calls,[])
     def test_weekend_holds(self):
         with self.assertRaisesRegex(h.HolidayHold,'HOLIDAY_SLOT_UNPROVEN'): self.invoke(now=datetime.fromisoformat('2026-11-29T05:00:00+00:00'))
     def test_slot_boundary(self):
-        slot=datetime.fromisoformat('2026-11-26T23:16:00+00:00'); a,_=records(); a['created_at']=a['updated_at']='2026-11-26T23:16:00Z'
+        slot=datetime.fromisoformat('2026-11-26T22:16:00+00:00'); a,_=records(); a['created_at']=a['updated_at']='2026-11-26T22:16:00Z'
         self.assertEqual(self.invoke(now=slot,current=a)['status'],h.HOLIDAY)
         self.assertEqual(self.invoke(now=slot+timedelta(hours=10),current=a)['status'],h.HOLIDAY)
         with self.assertRaises(h.HolidayHold): self.invoke(now=slot+timedelta(hours=10,seconds=1),current=a)
@@ -56,7 +59,7 @@ class Tests(unittest.TestCase):
             a,_=records();a[key]=bad
             with self.subTest(key=key),self.assertRaises(h.HolidayHold): self.invoke(current=a)
     def test_current_created_before_slot(self):
-        a,_=records();a['created_at']='2026-11-26T23:15:59Z'
+        a,_=records();a['created_at']='2026-11-26T22:15:59Z'
         with self.assertRaisesRegex(h.HolidayHold,'HOLIDAY_CURRENT_RECEIPT_CLOCK_DRIFT'):self.invoke(current=a)
     def test_prior_wrong_session_and_inprogress(self):
         for key,bad in [('created_at','2026-11-26T07:45:01Z'),('status','in_progress'),('event','workflow_dispatch'),('conclusion',None)]:

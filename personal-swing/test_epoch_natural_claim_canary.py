@@ -167,7 +167,7 @@ class NaturalScheduleOnlyClaim(unittest.TestCase):
         self.assertIn("github.ref == 'refs/heads/main'",scan)
         self.assertIn("persist-credentials: false",scan)
         self.assertNotIn("XRAY_PERSONAL477_EPOCH_LEASE_MODE: ENFORCE",workflow)
-        self.assertEqual(workflow.count("    - cron: '16 23 * * 1-5'"),1)
+        self.assertEqual(workflow.count("    - cron: '16 22 * * 1-5'"),1)
         before=workflow.split("\n  daily-private-scan:",1)[0]
         self.assertNotIn("contents: write",before)
         after=workflow.split("\n  private-sheets-auth-preflight:",1)[1]

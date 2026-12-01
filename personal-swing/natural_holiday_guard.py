@@ -53,8 +53,8 @@ def classify_holiday_noop(runtime,transport,now,*,calendar=None):
     if calendar is None:
         import exchange_calendars as ec
         calendar=ec.get_calendar('XNAS')
-    # Nominal UTC cron: 23:16 Monday-Friday. Never infer a weekend catch-up.
-    slot=now.replace(hour=23,minute=16,second=0,microsecond=0)
+    # Nominal UTC cron: 22:16 Monday-Friday. Never infer a weekend catch-up.
+    slot=now.replace(hour=22,minute=16,second=0,microsecond=0)
     if slot>now:
         slot-=timedelta(days=1)
     need(slot.weekday()<5 and slot<=now<=slot+timedelta(hours=10),'HOLIDAY_SLOT_UNPROVEN')

@@ -795,7 +795,7 @@ class PrimaryEodPendingIsolationTests(unittest.TestCase):
         self.assertIn("|| format('xray-personal-477-daily-eod-test-{0}', github.run_id)", group)
         self.assertIn("&& 'xray-personal-477-daily-eod' ||", group)
         self.assertIn('cancel-in-progress: false', source)
-        self.assertEqual(source.count("    - cron: '16 23 * * 1-5'"), 1)
+        self.assertEqual(source.count("    - cron: '16 22 * * 1-5'"), 1)
 
 
     def test_fallback_offline_checks_cannot_evict_scheduled_recovery(self):
@@ -845,7 +845,7 @@ class ManualEodSourceIsolation(unittest.TestCase):
                 expr=found.group(1)
                 self.assertIn("github.event_name == 'schedule'",expr)
                 self.assertNotIn("workflow_dispatch",expr)
-        self.assertEqual(source.count("    - cron: '16 23 * * 1-5'"),1)
+        self.assertEqual(source.count("    - cron: '16 22 * * 1-5'"),1)
         self.assertIn("  workflow_dispatch:",source)
         self.assertIn("    needs: offline-guard",source)
         self.assertIn("cancel-in-progress: false",source)
@@ -959,7 +959,7 @@ class PendingNaturalSourceQueueIsolation(unittest.TestCase):
         self.assertIn("github.event_name == 'schedule' && github.run_attempt == 1 && 'xray-personal-477-daily-eod'",line)
         self.assertIn("|| format('xray-personal-477-daily-eod-test-{0}', github.run_id)",line)
         self.assertIn('cancel-in-progress: false',source)
-        self.assertEqual(source.count("    - cron: '16 23 * * 1-5'"),1)
+        self.assertEqual(source.count("    - cron: '16 22 * * 1-5'"),1)
 
     def test_manual_fallback_cannot_displace_pending_natural_fallback(self):
         source=self.workflow('xray-personal-477-schedule-fallback.yml')

@@ -28,7 +28,7 @@ EXPECTED={
  # Existing fail-closed personal research scheduled fallbacks, reviewed v35.
  "xray-personal-eod-research-digest.yml":("51 5-23 * * 1-5","51 0-3 * * 2-6"),
  "xray-personal-free-iex-eod-signals.yml":("55 12 * * 1-5",),
- "xray-personal-477-eod.yml":("16 23 * * 1-5",),
+ "xray-personal-477-eod.yml":("16 22 * * 1-5",),
  "xray-nasdaq-a34-preopen.yml":("17 3 * * 1-5",),
  # Exact already deployed personal EOD failover, never a second signal producer.
  "xray-personal-477-schedule-fallback.yml":("26 0 * * 2-6",),
@@ -79,7 +79,7 @@ READONLY_PROVIDER_SCHEDULED={
 ISSUE_WRITERS=set()
 # Exact reviewed EOD workflow; this is NOT live tag or delivery authority.
 # V167 draft: exact proposed workflow bytes; production review/merge remains separate.
-REVIEWED_EOD_TAG_WORKFLOW_BLOB="c7d7c11b04701ce1d2c4f526e618b6633e018e88"
+REVIEWED_EOD_TAG_WORKFLOW_BLOB="c935acb085b448d9f56ca566107748814004f4c5"
 EOD_WRITER_GUARD="github.event_name == 'schedule' && needs.offline-guard.outputs.natural_eod_eligible == 'true'"
 
 def git_blob_sha(source):
@@ -316,7 +316,7 @@ def inventory(files):
             downstream=("private-episode-followups","guardian-acceptance","daily-private-score-acceptance")
             safe=(set(triggers).issuperset({"schedule","push","pull_request","workflow_dispatch"})
                 and len(triggers["schedule"])==1
-                and triggers["schedule"][0].get("cron")=="16 23 * * 1-5"
+                and triggers["schedule"][0].get("cron")=="16 22 * * 1-5"
                 and all(jobs[j].get("if")==writer_guard for j in writer_jobs)
                 and all(jobs[j].get("needs")=="offline-guard" for j in writer_jobs)
                 and all("github.event_name == 'schedule'" in jobs[j].get("if","")
@@ -413,7 +413,7 @@ def selftest():
     assert base["automated_schedules"]["xray-personal-full-universe-sip-coverage.yml"]==["10 22 * * 1-5"]
     assert base["automated_schedules"]["xray-research-watch-radar.yml"]==["0 13 * * 1-5","17 15,20,23 * * 1-5"]
     assert base["automated_schedules"]["xray-personal-full-cohort-early-watch.yml"]==["42 22 * * 1-5"]
-    assert base["automated_schedules"]["xray-personal-477-eod.yml"]==["16 23 * * 1-5"]
+    assert base["automated_schedules"]["xray-personal-477-eod.yml"]==["16 22 * * 1-5"]
     assert base["automated_schedules"]["xray-nasdaq-a34-preopen.yml"]==["17 3 * * 1-5"]
     assert "xray-nasdaq-a34-preopen.yml" in base["extra_readonly_provider_scheduled"]
     assert base["automated_schedules"]["xray-personal-477-schedule-fallback.yml"]==["26 0 * * 2-6"]

@@ -37,9 +37,9 @@ on:
         type: string
         default: ''
   schedule:
-    # 23:16 UTC is safely AFTER official 16:00 NY close+45m;
-    # actual margin varies by DST (summer >3h, winter >2h).
-    - cron: '16 23 * * 1-5'
+    # 22:16 UTC is safely AFTER official 16:00 NY close+45m;
+    # actual margin varies by DST (summer 91m, winter 31m).
+    - cron: '16 22 * * 1-5'
 permissions:
   contents: read
   actions: read
