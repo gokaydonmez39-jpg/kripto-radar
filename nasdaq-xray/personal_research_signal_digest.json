@@ -379,9 +379,9 @@
     "BPOP",
     "SEDG",
     "HWC",
+    "IRON",
     "RUN",
     "COCO",
-    "IRON",
     "GTX",
     "PTEN",
     "PTGX",
@@ -995,7 +995,7 @@
   "research_setup_candidate_count": 0,
   "research_setup_candidate_symbols": [],
   "schema": "XRAY_PERSONAL_EOD_RESEARCH_DIGEST_V1",
-  "source_candidates_sha256": "36c4888029c44c418bca28bc822efad3ebe9e24e0b577d0d8023b9318c6e24dd",
+  "source_candidates_sha256": "1c9612a40e1844963d0c2ea41670c95a651d510730cf543d4409de4506d2de7f",
   "source_confidence": {
     "grade": "LOW",
     "rationale": "Existing SINA price observations and calendar-bound formula audits; independent original RTH volume, split lineage, primary MC and event clearance unproven",
@@ -1004,7 +1004,7 @@
   "source_epoch_blobs": {
     "master": "3097aa023a44537f3e86c274db4380a991540909",
     "price": "9e81606454f0e76deb31139056cc4b3eaa089c39",
-    "root": "9019a3f1249339b6a49d2af4c688ff6dfd644645"
+    "root": "08185e188f3ec4c1722581a1e737f3a49dc0f76f"
   },
   "status": "PERSONAL_LIQUIDITY_WATCH_AND_REJECTED_TRIGGERS",
   "technical_evaluated_count": 470,
@@ -1023,5 +1023,5 @@
   },
   "unknown_never_pass": true,
   "watchlist_count": 474,
-  "watchlist_digest": "d3a7b2b23d942f895937894efdc2e00f2e9c8920a56526e106241dcf84da8473"
+  "watchlist_digest": "56ef103b33cce65f7de8746b0b3e965219713f80ce863daf7eee816eb1a97964"
 }
