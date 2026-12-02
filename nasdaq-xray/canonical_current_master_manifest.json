@@ -1,13 +1,13 @@
 {
-  "asof_et": "2026-12-01",
+  "asof_et": "2026-12-02",
   "asof_identity_proof": {
-    "blob_sha": "bcc24f77d8250c09b8b568633b93f334ca3e3aac",
+    "blob_sha": "eaa7a8d91828cdea10a975b1cb0a13bc1471697a",
     "counts": {
       "operating_overrides": 2,
       "remove_from_asof": 0,
       "restore_to_asof": 0
     },
-    "path": "nasdaq-xray/master_asof_identity_proof_20261201.json"
+    "path": "nasdaq-xray/master_asof_identity_proof_20261202.json"
   },
   "completion_proof": {
     "asof_identity_proof_binding": true,
@@ -29,21 +29,21 @@
   },
   "counts": {
     "PASS_IDENTITY": 3184,
-    "UNKNOWN_IDENTITY": 25
+    "UNKNOWN_IDENTITY": 28
   },
   "execution": "NONE",
   "explicit_excluded_count": 2396,
-  "explicit_excluded_hash": "3d6b61ad213d37d9789624eb0d592cc8610668bf6be44a49d2d08f69dea5c827",
+  "explicit_excluded_hash": "1cd9dd62ed5ecaf2d5e9e3c4ecefc52277391dfe458e4f7d283b447519907c7a",
   "explicit_excluded_reason_counts": {
     "DEBT": 56,
-    "ETF": 1297,
+    "ETF": 1301,
     "FUND": 32,
     "PREFERRED": 103,
     "RIGHT": 103,
-    "SPAC_BLANK_CHECK": 186,
+    "SPAC_BLANK_CHECK": 183,
     "TEST_ISSUE": 8,
     "UNIT": 253,
-    "WARRANT": 356,
+    "WARRANT": 355,
     "WHEN_ISSUED": 2
   },
   "history_price_state_diagnostic_only": {
@@ -57,9 +57,9 @@
   "identity_authority": "NASDAQTRADER_EXPLICIT_TYPE_FILTER_V6_ASOF_IDENTITY_AND_SPAC_PROOF_AT_MASTER",
   "identity_partition_policy": "MASTER_SPAC_OFFICIAL_BLANK_EXCLUDE_V4_EXACT_ASOF_SNAPSHOT_GUARD",
   "identity_ruleset": "V6_ASOF_IDENTITY_AND_SPAC_PROOF_AT_MASTER",
-  "official_footer": "File Creation Time: 1201202615:41|||||||",
+  "official_footer": "File Creation Time: 1202202615:41|||||||",
   "pass_count": 3184,
-  "pass_hash": "cddcf8b0227a4aad807deca134675582b7e138b8f927e24cf9ef21c7b4da4481",
+  "pass_hash": "4bb1f908d1d6c31348c034e62649fc44b65a02a9c2680ba12e55303a3c1c611c",
   "pass_symbols": [
     "AACG",
     "AAL",
@@ -152,6 +152,7 @@
     "AGNT",
     "AGPU",
     "AGRZ",
+    "AGXI",
     "AGYS",
     "AHCO",
     "AHG",
@@ -780,7 +781,6 @@
     "CRMD",
     "CRML",
     "CRMN",
-    "CRMT",
     "CRNC",
     "CRNT",
     "CRON",
@@ -924,7 +924,6 @@
     "DRVN",
     "DSC",
     "DSGN",
-    "DSGR",
     "DSGX",
     "DSP",
     "DSWL",
@@ -2044,6 +2043,7 @@
     "NKSH",
     "NKTR",
     "NKTX",
+    "NLST",
     "NMAD",
     "NMFC",
     "NMIH",
@@ -2371,7 +2371,6 @@
     "PSIG",
     "PSIX",
     "PSMT",
-    "PSNL",
     "PSNY",
     "PSNYW",
     "PSQL",
@@ -2429,6 +2428,7 @@
     "QXL",
     "RACC",
     "RACD",
+    "RACV",
     "RADX",
     "RAIL",
     "RAIN",
@@ -3248,25 +3248,25 @@
   ],
   "pending_retry": 0,
   "phase": "MASTER_IDENTITY",
-  "queue_hash": "cddcf8b0227a4aad807deca134675582b7e138b8f927e24cf9ef21c7b4da4481",
+  "queue_hash": "4bb1f908d1d6c31348c034e62649fc44b65a02a9c2680ba12e55303a3c1c611c",
   "queue_total": 3184,
   "queue_unique": 3184,
-  "raw_identity_total": 3209,
+  "raw_identity_total": 3212,
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_CURRENT_MASTER_MANIFEST_V1",
   "sec_spac_proof": {
-    "blob_sha": "21e15a61c097c2e9fae4547c829d6d2672deff93",
-    "count": 558,
-    "path": "nasdaq-xray/master_sec_spac_proof_20261201.json",
-    "symbol_hash": "9b227cb68185a52318f8c90c4f600ce8d6db118ac4f70fbd60aa629a5f93bea6"
+    "blob_sha": "77256d3f07ab3b95aded518cb9f8a6b9452c5357",
+    "count": 555,
+    "path": "nasdaq-xray/master_sec_spac_proof_20261202.json",
+    "symbol_hash": "fa247055c820093e58e69f730f1d470b87ac6f339aa119adcdb684fb6fb8b07e"
   },
-  "source_state_blob_sha": "b6c5ebc2a5b36090bd54618660ae90d6e7e27e20",
-  "source_state_hash": "6dbe4d6335c0f0f08b9bd4e6bda73817b9388c9761024b7e4b77c7ffe6055bfe",
+  "source_state_blob_sha": "c94e8f97d71b4287c5d09b27360f6358dd575bbe",
+  "source_state_hash": "bbd1757b24eadcca8f2260498a5c4d41b73214082d23eec2782e03d60083b4d1",
   "source_state_path": "nasdaq-xray/canonical_current_full_state.json",
   "status": "PARTIAL_UNKNOWN",
   "status_semantics": "IDENTITY_PARTITION_EXACT_WITH_UNKNOWN",
   "task_id": "6a825366222081918997094d76e6ae46",
-  "unknown_count": 25,
+  "unknown_count": 28,
   "unknown_detail": {
     "ALIS": {
       "exact_sec_spac_proof": false,
@@ -3439,6 +3439,15 @@
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
+    "NBRG": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Newbridge Acquisition Limited - Class A Ordinary Share",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
     "PLMK": {
       "exact_sec_spac_proof": false,
       "official_blank_checks_proof": false,
@@ -3454,6 +3463,24 @@
       "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
       "same_asof_nasdaq_industry": "",
       "security_name": "Rising Dragon Acquisition Corp. - Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
+    "SAAQ": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Space Asset Acquisition Corp. - Class A Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
+    "SZZL": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Sizzle Acquisition Corp. II - Class A ordinary shares",
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
@@ -3515,8 +3542,11 @@
     "IPXG",
     "LPAA",
     "MCGA",
+    "NBRG",
     "PLMK",
     "RDAC",
+    "SAAQ",
+    "SZZL",
     "TACH",
     "TCXB",
     "WSTN",

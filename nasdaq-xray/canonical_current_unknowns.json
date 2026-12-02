@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-01",
+  "asof_et": "2026-12-02",
   "by_reason": {
     "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY": 3184
   },
@@ -7,14 +7,14 @@
     "UNKNOWN_STATIC": 3184
   },
   "execution": "NONE",
-  "official_footer": "File Creation Time: 1201202615:41|||||||",
+  "official_footer": "File Creation Time: 1202202615:41|||||||",
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_UNKNOWN_MANIFEST_V2",
   "source_counts": {
     "UNKNOWN_STATIC": 3184
   },
-  "source_queue_hash": "cddcf8b0227a4aad807deca134675582b7e138b8f927e24cf9ef21c7b4da4481",
-  "source_state_hash": "6dbe4d6335c0f0f08b9bd4e6bda73817b9388c9761024b7e4b77c7ffe6055bfe",
+  "source_queue_hash": "4bb1f908d1d6c31348c034e62649fc44b65a02a9c2680ba12e55303a3c1c611c",
+  "source_state_hash": "bbd1757b24eadcca8f2260498a5c4d41b73214082d23eec2782e03d60083b4d1",
   "source_unknown_count": 3184,
   "task_id": "6a825366222081918997094d76e6ae46",
   "unknown_count": 3184,
@@ -1655,6 +1655,24 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "Agroz Inc. - Class A Ordinary Shares",
+      "status": "UNKNOWN_STATIC"
+    },
+    "AGXI": {
+      "attempts": 0,
+      "discovery": {
+        "country": null,
+        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
+        "industry": null,
+        "screener_market_cap": null,
+        "screener_price": null,
+        "screener_volume": null,
+        "sector": null
+      },
+      "info": {
+        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
+        "source": "MASTER_IDENTITY_ONLY_MODE"
+      },
+      "security_name": "Ace Green Holdings, Inc. - Common stock",
       "status": "UNKNOWN_STATIC"
     },
     "AGYS": {
@@ -12961,24 +12979,6 @@
       "security_name": "Skyline Builders Group Holding Limited - Class A Ordinary Shares",
       "status": "UNKNOWN_STATIC"
     },
-    "CRMT": {
-      "attempts": 0,
-      "discovery": {
-        "country": null,
-        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
-        "industry": null,
-        "screener_market_cap": null,
-        "screener_price": null,
-        "screener_volume": null,
-        "sector": null
-      },
-      "info": {
-        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
-        "source": "MASTER_IDENTITY_ONLY_MODE"
-      },
-      "security_name": "America's Car-Mart, Inc. - Common Stock",
-      "status": "UNKNOWN_STATIC"
-    },
     "CRNC": {
       "attempts": 0,
       "discovery": {
@@ -15551,24 +15551,6 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "Design Therapeutics, Inc. - Common Stock",
-      "status": "UNKNOWN_STATIC"
-    },
-    "DSGR": {
-      "attempts": 0,
-      "discovery": {
-        "country": null,
-        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
-        "industry": null,
-        "screener_market_cap": null,
-        "screener_price": null,
-        "screener_volume": null,
-        "sector": null
-      },
-      "info": {
-        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
-        "source": "MASTER_IDENTITY_ONLY_MODE"
-      },
-      "security_name": "Distribution Solutions Group, Inc. - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
     "DSGX": {
@@ -35713,6 +35695,24 @@
       "security_name": "Nkarta, Inc. - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
+    "NLST": {
+      "attempts": 0,
+      "discovery": {
+        "country": null,
+        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
+        "industry": null,
+        "screener_market_cap": null,
+        "screener_price": null,
+        "screener_volume": null,
+        "sector": null
+      },
+      "info": {
+        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
+        "source": "MASTER_IDENTITY_ONLY_MODE"
+      },
+      "security_name": "Netlist, Inc. - Common Stock",
+      "status": "UNKNOWN_STATIC"
+    },
     "NMAD": {
       "attempts": 0,
       "discovery": {
@@ -41599,24 +41599,6 @@
       "security_name": "PriceSmart, Inc. - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
-    "PSNL": {
-      "attempts": 0,
-      "discovery": {
-        "country": null,
-        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
-        "industry": null,
-        "screener_market_cap": null,
-        "screener_price": null,
-        "screener_volume": null,
-        "sector": null
-      },
-      "info": {
-        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
-        "source": "MASTER_IDENTITY_ONLY_MODE"
-      },
-      "security_name": "Personalis, Inc. - Common Stock",
-      "status": "UNKNOWN_STATIC"
-    },
     "PSNY": {
       "attempts": 0,
       "discovery": {
@@ -42641,6 +42623,24 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "Research Alliance Corporation IV - Class A Ordinary Shares",
+      "status": "UNKNOWN_STATIC"
+    },
+    "RACV": {
+      "attempts": 0,
+      "discovery": {
+        "country": null,
+        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
+        "industry": null,
+        "screener_market_cap": null,
+        "screener_price": null,
+        "screener_volume": null,
+        "sector": null
+      },
+      "info": {
+        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
+        "source": "MASTER_IDENTITY_ONLY_MODE"
+      },
+      "security_name": "Research Alliance Corporation V - Ordinary Shares",
       "status": "UNKNOWN_STATIC"
     },
     "RADX": {
