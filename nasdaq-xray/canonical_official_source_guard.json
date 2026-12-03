@@ -12,7 +12,6 @@
       "OST",
       "PC",
       "SVA",
-      "TECH",
       "TJGC",
       "UCFI",
       "UCFIW"
@@ -86,7 +85,6 @@
       "SVA",
       "TCBI",
       "TCBIO",
-      "TECH",
       "THRMV",
       "TJGC",
       "UCFI",
@@ -97,7 +95,7 @@
     ]
   },
   "execution": "NONE",
-  "generated_at_utc": "2026-12-02T18:11:24.949941+00:00",
+  "generated_at_utc": "2026-12-03T13:51:09.113355+00:00",
   "real_money": "NO-GO",
   "rules": {
     "halt_poll_min_seconds": 60,
@@ -108,36 +106,18 @@
   "sources": {
     "security_status": {
       "historical_event_rows_considered": 122,
-      "query_end": "2026-12-02",
+      "query_end": "2026-12-03",
       "query_start": "2026-10-07",
       "row_count": 50,
       "rows": [
         {
-          "CompanyName": "ATA Creativity Global American Depositary Shares",
+          "CompanyName": "Bradbury Capital Inc. Ordinary Shares",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-07",
-          "IssueEvent": "Financial Status Changes",
-          "NewFinancialStatus": "D-Deficient",
-          "OldFinancialStatus": "N-Normal",
-          "Symbol": "AACG"
-        },
-        {
-          "CompanyName": "AfterNext Acquisition I Corp. Unit",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-07",
-          "IssueEvent": "Anticipated Security Additions",
+          "IssueEvent": "Security Additions",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "AFNXU"
-        },
-        {
-          "CompanyName": "Arbe Robotics Ltd. Warrant",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-07",
-          "IssueEvent": "Issue Suspensions",
-          "NewFinancialStatus": "",
-          "OldFinancialStatus": "",
-          "Symbol": "ARBEW"
+          "Symbol": "BBCI"
         },
         {
           "CompanyName": "Neighborhood Intelligence, Inc. Warrants",
@@ -149,37 +129,28 @@
           "Symbol": "BBBYW"
         },
         {
-          "CompanyName": "Bradbury Capital Inc. Ordinary Shares",
+          "CompanyName": "ATA Creativity Global American Depositary Shares",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-07",
-          "IssueEvent": "Anticipated Security Additions",
-          "NewFinancialStatus": "",
-          "OldFinancialStatus": "",
-          "Symbol": "BBCI"
+          "IssueEvent": "Financial Status Changes",
+          "NewFinancialStatus": "D-Deficient",
+          "OldFinancialStatus": "N-Normal",
+          "Symbol": "AACG"
         },
         {
-          "CompanyName": "Bradbury Capital Inc. Ordinary Shares",
+          "CompanyName": "Triller Group Inc. Warrant",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-07",
-          "IssueEvent": "Security Additions",
+          "IssueEvent": "Issue Suspensions",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "BBCI"
-        },
-        {
-          "CompanyName": "Bradbury Capital Inc. Warrants",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-07",
-          "IssueEvent": "Anticipated Security Additions",
-          "NewFinancialStatus": "",
-          "OldFinancialStatus": "",
-          "Symbol": "BBCIW"
+          "Symbol": "ILLRW"
         },
         {
           "CompanyName": "Bradbury Capital Inc. Warrants",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-07",
-          "IssueEvent": "Security Additions",
+          "IssueEvent": "Anticipated Security Additions",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
           "Symbol": "BBCIW"
@@ -194,13 +165,40 @@
           "Symbol": "BBGI"
         },
         {
-          "CompanyName": "BioLife Solutions, Inc. Common Stock",
+          "CompanyName": "Arbe Robotics Ltd. Warrant",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-07",
           "IssueEvent": "Issue Suspensions",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "BLFS"
+          "Symbol": "ARBEW"
+        },
+        {
+          "CompanyName": "AfterNext Acquisition I Corp. Unit",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-07",
+          "IssueEvent": "Anticipated Security Additions",
+          "NewFinancialStatus": "",
+          "OldFinancialStatus": "",
+          "Symbol": "AFNXU"
+        },
+        {
+          "CompanyName": "Bradbury Capital Inc. Warrants",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-07",
+          "IssueEvent": "Security Additions",
+          "NewFinancialStatus": "",
+          "OldFinancialStatus": "",
+          "Symbol": "BBCIW"
+        },
+        {
+          "CompanyName": "Bradbury Capital Inc. Ordinary Shares",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-07",
+          "IssueEvent": "Anticipated Security Additions",
+          "NewFinancialStatus": "",
+          "OldFinancialStatus": "",
+          "Symbol": "BBCI"
         },
         {
           "CompanyName": "Triller Group Inc. Common Stock",
@@ -212,13 +210,13 @@
           "Symbol": "ILLR"
         },
         {
-          "CompanyName": "Triller Group Inc. Warrant",
+          "CompanyName": "Simulations Plus, Inc. Common Stock",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-07",
           "IssueEvent": "Issue Suspensions",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "ILLRW"
+          "Symbol": "SLP"
         },
         {
           "CompanyName": "Outdoor Holding Company Common Stock",
@@ -230,31 +228,31 @@
           "Symbol": "POWW"
         },
         {
-          "CompanyName": "Outdoor Holding Company 8.75% Series A Cumulative Redeemable Perpetual Preferred Stock",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-07",
-          "IssueEvent": "Name/Symbol Changes",
-          "NewFinancialStatus": "",
-          "OldFinancialStatus": "",
-          "Symbol": "POWWP"
-        },
-        {
-          "CompanyName": "Real Messenger Corporation Warrants",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-07",
-          "IssueEvent": "Financial Status Changes",
-          "NewFinancialStatus": "N-Normal",
-          "OldFinancialStatus": "D-Deficient",
-          "Symbol": "RMSGW"
-        },
-        {
-          "CompanyName": "Simulations Plus, Inc. Common Stock",
+          "CompanyName": "Spark I Acquisition Corp. Unit",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-07",
           "IssueEvent": "Issue Suspensions",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "SLP"
+          "Symbol": "SPKLU"
+        },
+        {
+          "CompanyName": "SCWorx Corp. Common Stock",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-07",
+          "IssueEvent": "Anticipated Security Additions",
+          "NewFinancialStatus": "",
+          "OldFinancialStatus": "",
+          "Symbol": "WORX"
+        },
+        {
+          "CompanyName": "BioLife Solutions, Inc. Common Stock",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-07",
+          "IssueEvent": "Issue Suspensions",
+          "NewFinancialStatus": "",
+          "OldFinancialStatus": "",
+          "Symbol": "BLFS"
         },
         {
           "CompanyName": "Solesence, Inc. Common Stock",
@@ -266,6 +264,15 @@
           "Symbol": "SLSN"
         },
         {
+          "CompanyName": "Real Messenger Corporation Warrants",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-07",
+          "IssueEvent": "Financial Status Changes",
+          "NewFinancialStatus": "N-Normal",
+          "OldFinancialStatus": "D-Deficient",
+          "Symbol": "RMSGW"
+        },
+        {
           "CompanyName": "Spark I Acquisition Corp. Class A Ordinary Share",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-07",
@@ -275,13 +282,13 @@
           "Symbol": "SPKL"
         },
         {
-          "CompanyName": "Spark I Acquisition Corp. Unit",
+          "CompanyName": "Outdoor Holding Company 8.75% Series A Cumulative Redeemable Perpetual Preferred Stock",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-07",
-          "IssueEvent": "Issue Suspensions",
+          "IssueEvent": "Name/Symbol Changes",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "SPKLU"
+          "Symbol": "POWWP"
         },
         {
           "CompanyName": "Spark I Acquisition Corp. Warrant",
@@ -309,15 +316,6 @@
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
           "Symbol": "WBD"
-        },
-        {
-          "CompanyName": "SCWorx Corp. Common Stock",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-07",
-          "IssueEvent": "Anticipated Security Additions",
-          "NewFinancialStatus": "",
-          "OldFinancialStatus": "",
-          "Symbol": "WORX"
         },
         {
           "CompanyName": "SCWorx Corp. Common Stock",
@@ -365,13 +363,22 @@
           "Symbol": "NCPL"
         },
         {
-          "CompanyName": "Palladyne AI Corp Warrants",
+          "CompanyName": "Southern Cross Acquisition II Corp. Ordinary Shares",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-08",
-          "IssueEvent": "Issue Deletions",
+          "IssueEvent": "Security Additions",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "PDYNW"
+          "Symbol": "SCAT"
+        },
+        {
+          "CompanyName": "Southern Cross Acquisition II Corp. Rights",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-08",
+          "IssueEvent": "Anticipated Security Additions",
+          "NewFinancialStatus": "",
+          "OldFinancialStatus": "",
+          "Symbol": "SCATR"
         },
         {
           "CompanyName": "Purple Innovation, Inc. Common Stock",
@@ -383,6 +390,33 @@
           "Symbol": "PRPL"
         },
         {
+          "CompanyName": "Southern Cross Acquisition II Corp. Rights",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-08",
+          "IssueEvent": "Security Additions",
+          "NewFinancialStatus": "",
+          "OldFinancialStatus": "",
+          "Symbol": "SCATR"
+        },
+        {
+          "CompanyName": "Southern Cross Acquisition II Corp. Ordinary Shares",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-08",
+          "IssueEvent": "Anticipated Security Additions",
+          "NewFinancialStatus": "",
+          "OldFinancialStatus": "",
+          "Symbol": "SCAT"
+        },
+        {
+          "CompanyName": "Southern Cross Acquisition II Corp. Warrants",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-08",
+          "IssueEvent": "Anticipated Security Additions",
+          "NewFinancialStatus": "",
+          "OldFinancialStatus": "",
+          "Symbol": "SCATW"
+        },
+        {
           "CompanyName": "BRC Group Holdings, Inc. 6.50% Senior Notes Due 2026",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-08",
@@ -392,58 +426,22 @@
           "Symbol": "RILYN"
         },
         {
-          "CompanyName": "Southern Cross Acquisition II Corp. Ordinary Shares",
+          "CompanyName": "Palladyne AI Corp Warrants",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-08",
-          "IssueEvent": "Anticipated Security Additions",
+          "IssueEvent": "Issue Deletions",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "SCAT"
+          "Symbol": "PDYNW"
         },
         {
-          "CompanyName": "Southern Cross Acquisition II Corp. Ordinary Shares",
+          "CompanyName": "Texas Capital Bancshares, Inc. Common Stock",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-08",
-          "IssueEvent": "Security Additions",
+          "IssueEvent": "Issue Suspensions",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "SCAT"
-        },
-        {
-          "CompanyName": "Southern Cross Acquisition II Corp. Rights",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-08",
-          "IssueEvent": "Anticipated Security Additions",
-          "NewFinancialStatus": "",
-          "OldFinancialStatus": "",
-          "Symbol": "SCATR"
-        },
-        {
-          "CompanyName": "Southern Cross Acquisition II Corp. Rights",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-08",
-          "IssueEvent": "Security Additions",
-          "NewFinancialStatus": "",
-          "OldFinancialStatus": "",
-          "Symbol": "SCATR"
-        },
-        {
-          "CompanyName": "Southern Cross Acquisition II Corp. Warrants",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-08",
-          "IssueEvent": "Anticipated Security Additions",
-          "NewFinancialStatus": "",
-          "OldFinancialStatus": "",
-          "Symbol": "SCATW"
-        },
-        {
-          "CompanyName": "Southern Cross Acquisition II Corp. Warrants",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-08",
-          "IssueEvent": "Security Additions",
-          "NewFinancialStatus": "",
-          "OldFinancialStatus": "",
-          "Symbol": "SCATW"
+          "Symbol": "TCBI"
         },
         {
           "CompanyName": "SKYX Platforms Corp. Common Stock",
@@ -455,13 +453,13 @@
           "Symbol": "SKYX"
         },
         {
-          "CompanyName": "Texas Capital Bancshares, Inc. Common Stock",
+          "CompanyName": "Southern Cross Acquisition II Corp. Warrants",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-08",
-          "IssueEvent": "Issue Suspensions",
+          "IssueEvent": "Security Additions",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "TCBI"
+          "Symbol": "SCATW"
         },
         {
           "CompanyName": "Texas Capital Bancshares, Inc. Depositary Shares 5.75% Fixed Rate Non-Cumulative Perpetual Preferred Stock Series B",
@@ -482,22 +480,22 @@
           "Symbol": "VTIX"
         },
         {
-          "CompanyName": "AI OKTO CORP. Common Stock",
+          "CompanyName": "Nexpu Ltd. Class A Ordinary Shares",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-09",
-          "IssueEvent": "Anticipated Security Additions",
+          "IssueEvent": "Name/Symbol Changes",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "AIOK"
+          "Symbol": "DPU"
         },
         {
-          "CompanyName": "AI OKTO CORP. Common Stock",
+          "CompanyName": "Nvni Group Limited Warrants",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-09",
-          "IssueEvent": "Security Additions",
+          "IssueEvent": "Issue Suspensions",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "AIOK"
+          "Symbol": "NVNIW"
         },
         {
           "CompanyName": "Biddance AI Systems, Inc. Class A Ordinary Share",
@@ -509,13 +507,40 @@
           "Symbol": "BDAI"
         },
         {
-          "CompanyName": "Nexpu Ltd. Class A Ordinary Shares",
+          "CompanyName": "AI OKTO CORP. Common Stock",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-09",
-          "IssueEvent": "Name/Symbol Changes",
+          "IssueEvent": "Security Additions",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "DPU"
+          "Symbol": "AIOK"
+        },
+        {
+          "CompanyName": "AI OKTO CORP. Common Stock",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-09",
+          "IssueEvent": "Anticipated Security Additions",
+          "NewFinancialStatus": "",
+          "OldFinancialStatus": "",
+          "Symbol": "AIOK"
+        },
+        {
+          "CompanyName": "Retension Pharmaceuticals, Inc. Common Stock",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-09",
+          "IssueEvent": "Security Additions",
+          "NewFinancialStatus": "",
+          "OldFinancialStatus": "",
+          "Symbol": "RTSN"
+        },
+        {
+          "CompanyName": "MaxsMaking Inc. Class A Ordinary Shares",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-09",
+          "IssueEvent": "Issue Suspensions",
+          "NewFinancialStatus": "",
+          "OldFinancialStatus": "",
+          "Symbol": "MAMK"
         },
         {
           "CompanyName": "Gauzy Ltd. Ordinary Shares",
@@ -534,33 +559,6 @@
           "NewFinancialStatus": "D-Deficient",
           "OldFinancialStatus": "N-Normal",
           "Symbol": "HCTI"
-        },
-        {
-          "CompanyName": "MaxsMaking Inc. Class A Ordinary Shares",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-09",
-          "IssueEvent": "Issue Suspensions",
-          "NewFinancialStatus": "",
-          "OldFinancialStatus": "",
-          "Symbol": "MAMK"
-        },
-        {
-          "CompanyName": "Nvni Group Limited Ordinary Shares",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-09",
-          "IssueEvent": "Issue Suspensions",
-          "NewFinancialStatus": "",
-          "OldFinancialStatus": "",
-          "Symbol": "NVNI"
-        },
-        {
-          "CompanyName": "Nvni Group Limited Warrants",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-09",
-          "IssueEvent": "Issue Suspensions",
-          "NewFinancialStatus": "",
-          "OldFinancialStatus": "",
-          "Symbol": "NVNIW"
         }
       ],
       "status": "PASS",
@@ -744,72 +742,11 @@
         "WBD"
       ],
       "symbol_change_mapping_rule": "UNKNOWN_UNLESS_CORROBORATED",
-      "url": "https://www.nasdaqtrader.com/Trader.aspx?id=nasdaq-security-status-updates&from=10/07/2026&to=12/02/2026"
+      "url": "https://www.nasdaqtrader.com/Trader.aspx?id=nasdaq-security-status-updates&from=10/07/2026&to=12/03/2026"
     },
     "system_status_ipo": {
-      "item_count": 6,
-      "items": [
-        {
-          "Market": "NASDAQ",
-          "Message": "<p>IPO Notice Update: The initial public offering of company Research Alliance Corporation V (RACV) has officially opened for trading.</p>\n<p>Time: 11:30:39<br>\nPrice: $10.30<br>\nShares: 162,300</p>\n<p>For additional information please contact Nasdaq Trading Services at (212) 231-5180.<br>\n<br>\n<br>\n<br>\n</p><br><br>",
-          "Message_dt": "Wed, 02 Dec 2026 16:32:09 GMT",
-          "SubjectLine": "IPO Notice: RACV is Now Open for Trading",
-          "Time": "11:32:09",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Time</th><th align=\"left\">Market</th><th align=\"left\">Message</th></tr><tr><td valign=\"top\">11:32:09</td><td valign=\"top\">NASDAQ</td><td valign=\"top\"><p>IPO Notice Update: The initial public offering of company Research Alliance Corporation V (RACV) has officially opened for trading.</p>\n<p>Time: 11:30:39<br>\nPrice: $10.30<br>\nShares: 162,300</p>\n<p>For additional information please contact Nasdaq Trading Services at (212) 231-5180.<br>\n<br>\n<br>\n<br>\n</p><br><br></td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 16:32:09 GMT",
-          "title": "IPO Notice: RACV is Now Open for Trading"
-        },
-        {
-          "Market": "NASDAQ",
-          "Message": "<p>Nasdaq ETP New Issue Notice: The ETP REX Nasdaq-100 Growth &amp; Income ETF (NDII) has officially opened for trading.</p><p>Time: 9:40:11<br>Price: $&nbsp;24.92<br></p><p>For additional information please contact Nasdaq Trading Services at (212) 231-5180 or the ETF Listings Team at <a href=\"mailto:ETFs@nasdaq.com\">ETFs@nasdaq.com</a></p><p><font style=\"font-size: 12pt;\" face=\"Aptos, sans-serif\"><a href=\"https://www.nasdaq.com/docs/intial-etp-open-factsheet\">Initial ETP Open Factsheet</a></font></p><br><br><br><br><br><br>",
-          "Message_dt": "Wed, 02 Dec 2026 14:47:15 GMT",
-          "SubjectLine": "Nasdaq ETP New Issue Notice: NDII is Now Open for Trading",
-          "Time": "09:47:15",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Time</th><th align=\"left\">Market</th><th align=\"left\">Message</th></tr><tr><td valign=\"top\">09:47:15</td><td valign=\"top\">NASDAQ</td><td valign=\"top\"><p>Nasdaq ETP New Issue Notice: The ETP REX Nasdaq-100 Growth &amp; Income ETF (NDII) has officially opened for trading.</p><p>Time: 9:40:11<br>Price: $&nbsp;24.92<br></p><p>For additional information please contact Nasdaq Trading Services at (212) 231-5180 or the ETF Listings Team at <a href=\"mailto:ETFs@nasdaq.com\">ETFs@nasdaq.com</a></p><p><font style=\"font-size: 12pt;\" face=\"Aptos, sans-serif\"><a href=\"https://www.nasdaq.com/docs/intial-etp-open-factsheet\">Initial ETP Open Factsheet</a></font></p><br><br><br><br><br><br></td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 14:47:15 GMT",
-          "title": "Nasdaq ETP New Issue Notice: NDII is Now Open for Trading"
-        },
-        {
-          "Market": "NASDAQ",
-          "Message": "<p>Nasdaq ETP New Issue Notice: The ETP REX FANG &amp; Innovation Growth &amp; Income ETF (FII) has officially opened for trading.</p><p>Time: 9:40:46<br>Price: $&nbsp;24.90<br></p><p>For additional information please contact Nasdaq Trading Services at (212) 231-5180 or the ETF Listings Team at <a href=\"mailto:ETFs@nasdaq.com\">ETFs@nasdaq.com</a></p><p><font style=\"font-size: 12pt;\" face=\"Aptos, sans-serif\"><a href=\"https://www.nasdaq.com/docs/intial-etp-open-factsheet\">Initial ETP Open Factsheet</a></font></p><br><br><br><br><br><br>",
-          "Message_dt": "Wed, 02 Dec 2026 14:45:07 GMT",
-          "SubjectLine": "Nasdaq ETP New Issue Notice: FII is Now Open for Trading",
-          "Time": "09:45:07",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Time</th><th align=\"left\">Market</th><th align=\"left\">Message</th></tr><tr><td valign=\"top\">09:45:07</td><td valign=\"top\">NASDAQ</td><td valign=\"top\"><p>Nasdaq ETP New Issue Notice: The ETP REX FANG &amp; Innovation Growth &amp; Income ETF (FII) has officially opened for trading.</p><p>Time: 9:40:46<br>Price: $&nbsp;24.90<br></p><p>For additional information please contact Nasdaq Trading Services at (212) 231-5180 or the ETF Listings Team at <a href=\"mailto:ETFs@nasdaq.com\">ETFs@nasdaq.com</a></p><p><font style=\"font-size: 12pt;\" face=\"Aptos, sans-serif\"><a href=\"https://www.nasdaq.com/docs/intial-etp-open-factsheet\">Initial ETP Open Factsheet</a></font></p><br><br><br><br><br><br></td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 14:45:07 GMT",
-          "title": "Nasdaq ETP New Issue Notice: FII is Now Open for Trading"
-        },
-        {
-          "Market": "NASDAQ",
-          "Message": "<p>Nasdaq ETP New Issue Notice: The ETP REX Crypto Growth &amp; Income ETF (CGII) has officially opened for trading.</p><p>Time: 9:40:39<br>Price: $&nbsp;24.81<br></p><p>For additional information please contact Nasdaq Trading Services at (212) 231-5180 or the ETF Listings Team at <a href=\"mailto:ETFs@nasdaq.com\">ETFs@nasdaq.com</a></p><p><font style=\"font-size: 12pt;\" face=\"Aptos, sans-serif\"><a href=\"https://www.nasdaq.com/docs/intial-etp-open-factsheet\">Initial ETP Open Factsheet</a></font></p><br><br><br><br><br><br>",
-          "Message_dt": "Wed, 02 Dec 2026 14:44:15 GMT",
-          "SubjectLine": "Nasdaq ETP New Issue Notice: CGII is Now Open for Trading",
-          "Time": "09:44:15",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Time</th><th align=\"left\">Market</th><th align=\"left\">Message</th></tr><tr><td valign=\"top\">09:44:15</td><td valign=\"top\">NASDAQ</td><td valign=\"top\"><p>Nasdaq ETP New Issue Notice: The ETP REX Crypto Growth &amp; Income ETF (CGII) has officially opened for trading.</p><p>Time: 9:40:39<br>Price: $&nbsp;24.81<br></p><p>For additional information please contact Nasdaq Trading Services at (212) 231-5180 or the ETF Listings Team at <a href=\"mailto:ETFs@nasdaq.com\">ETFs@nasdaq.com</a></p><p><font style=\"font-size: 12pt;\" face=\"Aptos, sans-serif\"><a href=\"https://www.nasdaq.com/docs/intial-etp-open-factsheet\">Initial ETP Open Factsheet</a></font></p><br><br><br><br><br><br></td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 14:44:15 GMT",
-          "title": "Nasdaq ETP New Issue Notice: CGII is Now Open for Trading"
-        },
-        {
-          "Market": "NASDAQ",
-          "Message": "<p>Nasdaq ETP New Issue Notice: The ETP  REX AI Growth &amp; Income ETF (AGII) has officially opened for trading.</p><p>Time: 9:40:30<br>Price: $&nbsp;24.78<br></p><p>For additional information please contact Nasdaq Trading Services at (212) 231-5180 or the ETF Listings Team at <a href=\"mailto:ETFs@nasdaq.com\">ETFs@nasdaq.com</a></p><p><font style=\"font-size: 12pt;\" face=\"Aptos, sans-serif\"><a href=\"https://www.nasdaq.com/docs/intial-etp-open-factsheet\">Initial ETP Open Factsheet</a></font></p><br><br><br><br><br><br>",
-          "Message_dt": "Wed, 02 Dec 2026 14:43:12 GMT",
-          "SubjectLine": "Nasdaq ETP New Issue Notice: AGII is Now Open for Trading",
-          "Time": "09:43:12",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Time</th><th align=\"left\">Market</th><th align=\"left\">Message</th></tr><tr><td valign=\"top\">09:43:12</td><td valign=\"top\">NASDAQ</td><td valign=\"top\"><p>Nasdaq ETP New Issue Notice: The ETP  REX AI Growth &amp; Income ETF (AGII) has officially opened for trading.</p><p>Time: 9:40:30<br>Price: $&nbsp;24.78<br></p><p>For additional information please contact Nasdaq Trading Services at (212) 231-5180 or the ETF Listings Team at <a href=\"mailto:ETFs@nasdaq.com\">ETFs@nasdaq.com</a></p><p><font style=\"font-size: 12pt;\" face=\"Aptos, sans-serif\"><a href=\"https://www.nasdaq.com/docs/intial-etp-open-factsheet\">Initial ETP Open Factsheet</a></font></p><br><br><br><br><br><br></td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 14:43:12 GMT",
-          "title": "Nasdaq ETP New Issue Notice: AGII is Now Open for Trading"
-        },
-        {
-          "Market": "NASDAQ",
-          "Message": "IPO Notice: The initial public offering of Research Alliance Corporation V (RACV) will be released on Nasdaq today for quotation at 11:00 a.m. ET and will be eligible for trading at approximately 11:10 a.m. ET. Orders are now being accepted. Please call 877-308-0523 if you have any questions. Reminder: Trading is prohibited during quote-only period of IPOs.<br>\n<br><br>",
-          "Message_dt": "Wed, 02 Dec 2026 13:07:37 GMT",
-          "SubjectLine": "IPO Release Notice:  RACV",
-          "Time": "08:07:37",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Time</th><th align=\"left\">Market</th><th align=\"left\">Message</th></tr><tr><td valign=\"top\">08:07:37</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">IPO Notice: The initial public offering of Research Alliance Corporation V (RACV) will be released on Nasdaq today for quotation at 11:00 a.m. ET and will be eligible for trading at approximately 11:10 a.m. ET. Orders are now being accepted. Please call 877-308-0523 if you have any questions. Reminder: Trading is prohibited during quote-only period of IPOs.<br>\n<br><br></td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 13:07:37 GMT",
-          "title": "IPO Release Notice:  RACV"
-        }
-      ],
+      "item_count": 0,
+      "items": [],
       "status": "PASS",
       "url": "https://www.nasdaqtrader.com/rss.aspx?feed=systemstatus&subject=IPO"
     },
@@ -820,7 +757,7 @@
       "url": "https://www.nasdaqtrader.com/rss.aspx?feed=systemstatus&subject=SELFHELP"
     },
     "trade_halts": {
-      "active_halt_count": 13,
+      "active_halt_count": 12,
       "active_halt_symbols": [
         "BBAI.W",
         "EFTY",
@@ -831,388 +768,57 @@
         "OST",
         "PC",
         "SVA",
-        "TECH",
         "TJGC",
         "UCFI",
         "UCFIW"
       ],
       "active_state_rule": "EXPLICIT_EMPTY_RESUMPTION_FIELDS_ONLY",
-      "item_count": 68,
+      "item_count": 16,
       "items": [
         {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "12:55:09.256",
-          "IssueName": "Ace Green Holdings Common Stk",
-          "IssueSymbol": "AGXI",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "12:55:09",
-          "ResumptionTradeTime": "13:05:10",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">12:55:09.256</td><td valign=\"top\">AGXI</td><td valign=\"top\">Ace Green Holdings Common Stk</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">12:55:09                      </td><td valign=\"top\">13:05:10                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "AGXI"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "12:32:22.603",
-          "IssueName": "China Natural Resources, Inc.",
-          "IssueSymbol": "CHNR",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "12:32:22",
-          "ResumptionTradeTime": "12:37:22",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">12:32:22.603</td><td valign=\"top\">CHNR</td><td valign=\"top\">China Natural Resources, Inc.</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">12:32:22                      </td><td valign=\"top\">12:37:22                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "CHNR"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "12:31:23.090",
-          "IssueName": "FG Communities Hol 8% Pfd Sr A",
-          "IssueSymbol": "FGCPP",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "12:31:23",
-          "ResumptionTradeTime": "12:41:23",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">12:31:23.090</td><td valign=\"top\">FGCPP</td><td valign=\"top\">FG Communities Hol 8% Pfd Sr A</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">12:31:23                      </td><td valign=\"top\">12:41:23                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "FGCPP"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "12:25:40.270",
-          "IssueName": "Future Vision II Acq Cp Units",
-          "IssueSymbol": "FVNNU",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "12:25:40",
-          "ResumptionTradeTime": "12:30:40",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">12:25:40.270</td><td valign=\"top\">FVNNU</td><td valign=\"top\">Future Vision II Acq Cp Units</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">12:25:40                      </td><td valign=\"top\">12:30:40                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "FVNNU"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "12:17:40.553",
-          "IssueName": "ReTo Eco-Solutions Cl A Shs",
-          "IssueSymbol": "RETO",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "12:17:40",
-          "ResumptionTradeTime": "12:22:40",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">12:17:40.553</td><td valign=\"top\">RETO</td><td valign=\"top\">ReTo Eco-Solutions Cl A Shs </td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">12:17:40                      </td><td valign=\"top\">12:22:40                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "RETO"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "12:15:49.520",
-          "IssueName": "707 Cayman Holdings Limited OS",
-          "IssueSymbol": "JEM",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "12:15:49",
-          "ResumptionTradeTime": "12:20:49",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">12:15:49.520</td><td valign=\"top\">JEM</td><td valign=\"top\">707 Cayman Holdings Limited OS</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">12:15:49                      </td><td valign=\"top\">12:20:49                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "JEM"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "12:04:19.006",
-          "IssueName": "707 Cayman Holdings Limited OS",
-          "IssueSymbol": "JEM",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "12:04:19",
-          "ResumptionTradeTime": "12:09:19",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">12:04:19.006</td><td valign=\"top\">JEM</td><td valign=\"top\">707 Cayman Holdings Limited OS</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">12:04:19                      </td><td valign=\"top\">12:09:19                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "JEM"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "11:44:46.353",
-          "IssueName": "Ohmyhome Ltd Ords A",
-          "IssueSymbol": "OMH",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "11:44:46",
-          "ResumptionTradeTime": "11:49:46",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">11:44:46.353</td><td valign=\"top\">OMH</td><td valign=\"top\">Ohmyhome Ltd Ords A</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">11:44:46                      </td><td valign=\"top\">11:49:46                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "OMH"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "11:30:13.406",
-          "IssueName": "ReTo Eco-Solutions Cl A Shs",
-          "IssueSymbol": "RETO",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "11:30:13",
-          "ResumptionTradeTime": "11:35:13",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">11:30:13.406</td><td valign=\"top\">RETO</td><td valign=\"top\">ReTo Eco-Solutions Cl A Shs </td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">11:30:13                      </td><td valign=\"top\">11:35:13                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "RETO"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "11:10:28.863",
-          "IssueName": "Rich Sparkle Hldgs Ltd Ord",
-          "IssueSymbol": "ANPA",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "11:10:28",
-          "ResumptionTradeTime": "11:15:28",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">11:10:28.863</td><td valign=\"top\">ANPA</td><td valign=\"top\">Rich Sparkle Hldgs Ltd Ord</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">11:10:28                      </td><td valign=\"top\">11:15:28                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "ANPA"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "11:09:09.566",
-          "IssueName": "ReTo Eco-Solutions Cl A Shs",
-          "IssueSymbol": "RETO",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "11:09:09",
-          "ResumptionTradeTime": "11:14:09",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">11:09:09.566</td><td valign=\"top\">RETO</td><td valign=\"top\">ReTo Eco-Solutions Cl A Shs </td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">11:09:09                      </td><td valign=\"top\">11:14:09                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "RETO"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "11:05:57.483",
-          "IssueName": "Ohmyhome Ltd Ords A",
-          "IssueSymbol": "OMH",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "11:05:57",
-          "ResumptionTradeTime": "11:15:57",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">11:05:57.483</td><td valign=\"top\">OMH</td><td valign=\"top\">Ohmyhome Ltd Ords A</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">11:05:57                      </td><td valign=\"top\">11:15:57                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "OMH"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "11:03:35.580",
-          "IssueName": "Rich Sparkle Hldgs Ltd Ord",
-          "IssueSymbol": "ANPA",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "11:03:35",
-          "ResumptionTradeTime": "11:08:35",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">11:03:35.580</td><td valign=\"top\">ANPA</td><td valign=\"top\">Rich Sparkle Hldgs Ltd Ord</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">11:03:35                      </td><td valign=\"top\">11:08:35                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "ANPA"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "11:01:48.136",
-          "IssueName": "ReTo Eco-Solutions Cl A Shs",
-          "IssueSymbol": "RETO",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "11:01:48",
-          "ResumptionTradeTime": "11:06:48",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">11:01:48.136</td><td valign=\"top\">RETO</td><td valign=\"top\">ReTo Eco-Solutions Cl A Shs </td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">11:01:48                      </td><td valign=\"top\">11:06:48                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "RETO"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "10:58:59.826",
-          "IssueName": "Quantum Space, Inc. Class A-1 Common Stock",
-          "IssueSymbol": "QSPC",
+          "HaltDate": "12/03/2026",
+          "HaltTime": "07:43:32.571",
+          "IssueName": "A10 Networks, Inc. Common Stock",
+          "IssueSymbol": "ATEN",
           "Market": "NYSE",
           "PauseThresholdPrice": "",
-          "ReasonCode": "M",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "11:04:12",
-          "ResumptionTradeTime": "11:04:12",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:58:59.826</td><td valign=\"top\">QSPC</td><td valign=\"top\">Quantum Space, Inc. Class A-1 Common Stock</td><td valign=\"top\">NYSE</td><td valign=\"top\">M</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">11:04:12                      </td><td valign=\"top\">11:04:12                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "QSPC"
+          "ReasonCode": "T3",
+          "ResumptionDate": "12/03/2026",
+          "ResumptionQuoteTime": "08:08:50",
+          "ResumptionTradeTime": "08:08:50",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/03/2026                    </td><td valign=\"top\">07:43:32.571</td><td valign=\"top\">ATEN</td><td valign=\"top\">A10 Networks, Inc. Common Stock</td><td valign=\"top\">NYSE</td><td valign=\"top\">T3</td><td valign=\"top\"></td><td valign=\"top\">12/03/2026                    </td><td valign=\"top\">08:08:50                      </td><td valign=\"top\">08:08:50                      </td></tr></table>",
+          "pubDate": "Thu, 03 Dec 2026 05:00:00 GMT",
+          "title": "ATEN"
         },
         {
           "HaltDate": "12/02/2026",
-          "HaltTime": "10:49:22.056",
-          "IssueName": "Rich Sparkle Hldgs Ltd Ord",
-          "IssueSymbol": "ANPA",
+          "HaltTime": "19:50:00.000",
+          "IssueName": "Fitness Champs Hld Ltd Cmn Stk",
+          "IssueSymbol": "FCHL",
           "Market": "NASDAQ",
           "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "10:49:22",
-          "ResumptionTradeTime": "10:59:23",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:49:22.056</td><td valign=\"top\">ANPA</td><td valign=\"top\">Rich Sparkle Hldgs Ltd Ord</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:49:22                      </td><td valign=\"top\">10:59:23                      </td></tr></table>",
+          "ReasonCode": "T3",
+          "ResumptionDate": "12/03/2026",
+          "ResumptionQuoteTime": "08:55:00",
+          "ResumptionTradeTime": "09:00:00",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">19:50:00.000</td><td valign=\"top\">FCHL</td><td valign=\"top\">Fitness Champs Hld Ltd Cmn Stk</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T3</td><td valign=\"top\"></td><td valign=\"top\">12/03/2026                    </td><td valign=\"top\">08:55:00                      </td><td valign=\"top\">09:00:00                      </td></tr></table>",
           "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "ANPA"
+          "title": "FCHL"
         },
         {
           "HaltDate": "12/02/2026",
-          "HaltTime": "10:45:05.563",
-          "IssueName": "Quantum Space, Inc. Class A-1 Common Stock",
-          "IssueSymbol": "QSPC",
-          "Market": "NYSE",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "M",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "10:50:16",
-          "ResumptionTradeTime": "10:50:16",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:45:05.563</td><td valign=\"top\">QSPC</td><td valign=\"top\">Quantum Space, Inc. Class A-1 Common Stock</td><td valign=\"top\">NYSE</td><td valign=\"top\">M</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:50:16                      </td><td valign=\"top\">10:50:16                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "QSPC"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "10:41:19.986",
-          "IssueName": "707 Cayman Holdings Limited OS",
-          "IssueSymbol": "JEM",
+          "HaltTime": "19:50:00.000",
+          "IssueName": "Chanson Intl Hldg Cl A Ord Sh",
+          "IssueSymbol": "CHSN",
           "Market": "NASDAQ",
           "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "10:41:19",
-          "ResumptionTradeTime": "10:46:19",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:41:19.986</td><td valign=\"top\">JEM</td><td valign=\"top\">707 Cayman Holdings Limited OS</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:41:19                      </td><td valign=\"top\">10:46:19                      </td></tr></table>",
+          "ReasonCode": "T3",
+          "ResumptionDate": "12/03/2026",
+          "ResumptionQuoteTime": "08:55:00",
+          "ResumptionTradeTime": "09:00:00",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">19:50:00.000</td><td valign=\"top\">CHSN</td><td valign=\"top\">Chanson Intl Hldg Cl A Ord Sh</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T3</td><td valign=\"top\"></td><td valign=\"top\">12/03/2026                    </td><td valign=\"top\">08:55:00                      </td><td valign=\"top\">09:00:00                      </td></tr></table>",
           "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "JEM"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "10:38:02.873",
-          "IssueName": "Epsium Enterprise Ltd Cl A OS",
-          "IssueSymbol": "EPSM",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "10:38:02",
-          "ResumptionTradeTime": "10:43:02",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:38:02.873</td><td valign=\"top\">EPSM</td><td valign=\"top\">Epsium Enterprise Ltd Cl A OS</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:38:02                      </td><td valign=\"top\">10:43:02                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "EPSM"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "10:33:46.976",
-          "IssueName": "Ace Green Holdings Common Stk",
-          "IssueSymbol": "AGXI",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "10:33:46",
-          "ResumptionTradeTime": "10:38:46",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:33:46.976</td><td valign=\"top\">AGXI</td><td valign=\"top\">Ace Green Holdings Common Stk</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:33:46                      </td><td valign=\"top\">10:38:46                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "AGXI"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "10:22:03.020",
-          "IssueName": "707 Cayman Holdings Limited OS",
-          "IssueSymbol": "JEM",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "10:22:03",
-          "ResumptionTradeTime": "10:32:03",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:22:03.020</td><td valign=\"top\">JEM</td><td valign=\"top\">707 Cayman Holdings Limited OS</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:22:03                      </td><td valign=\"top\">10:32:03                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "JEM"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "10:19:00.370",
-          "IssueName": "CTW Class A Ordinary Shares",
-          "IssueSymbol": "CTW",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "10:19:00",
-          "ResumptionTradeTime": "10:29:00",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:19:00.370</td><td valign=\"top\">CTW</td><td valign=\"top\">CTW Class A Ordinary Shares</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:19:00                      </td><td valign=\"top\">10:29:00                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "CTW"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "10:11:49.356",
-          "IssueName": "Calisa Acquisition Corp U",
-          "IssueSymbol": "ALISU",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "10:11:49",
-          "ResumptionTradeTime": "10:26:50",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:11:49.356</td><td valign=\"top\">ALISU</td><td valign=\"top\">Calisa Acquisition Corp U</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:11:49                      </td><td valign=\"top\">10:26:50                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "ALISU"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "10:11:29.756",
-          "IssueName": "ReTo Eco-Solutions Cl A Shs",
-          "IssueSymbol": "RETO",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "10:11:29",
-          "ResumptionTradeTime": "10:21:29",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:11:29.756</td><td valign=\"top\">RETO</td><td valign=\"top\">ReTo Eco-Solutions Cl A Shs </td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:11:29                      </td><td valign=\"top\">10:21:29                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "RETO"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "10:11:15.543",
-          "IssueName": "EZGO Technologies Ltd. Or Sh",
-          "IssueSymbol": "EZGO",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "10:11:15",
-          "ResumptionTradeTime": "10:16:15",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:11:15.543</td><td valign=\"top\">EZGO</td><td valign=\"top\">EZGO Technologies Ltd. Or Sh</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:11:15                      </td><td valign=\"top\">10:16:15                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "EZGO"
+          "title": "CHSN"
         },
         {
           "HaltDate": "12/02/2026",
@@ -1230,454 +836,19 @@
           "title": "OPTT"
         },
         {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "10:07:01.566",
-          "IssueName": "Ohmyhome Ltd Ords A",
-          "IssueSymbol": "OMH",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "10:07:01",
-          "ResumptionTradeTime": "10:12:01",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:07:01.566</td><td valign=\"top\">OMH</td><td valign=\"top\">Ohmyhome Ltd Ords A</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:07:01                      </td><td valign=\"top\">10:12:01                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "OMH"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "10:03:06.030",
-          "IssueName": "Euroholdings Ltd. Cmn Stk",
-          "IssueSymbol": "EHLD",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "10:03:06",
-          "ResumptionTradeTime": "10:08:06",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:03:06.030</td><td valign=\"top\">EHLD</td><td valign=\"top\">Euroholdings Ltd. Cmn Stk </td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:03:06                      </td><td valign=\"top\">10:08:06                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "EHLD"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "10:02:51.660",
-          "IssueName": "707 Cayman Holdings Limited OS",
-          "IssueSymbol": "JEM",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "10:02:51",
-          "ResumptionTradeTime": "10:12:51",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:02:51.660</td><td valign=\"top\">JEM</td><td valign=\"top\">707 Cayman Holdings Limited OS</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:02:51                      </td><td valign=\"top\">10:12:51                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "JEM"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "10:01:20.886",
-          "IssueName": "Ribbon Acq Corp Ut",
-          "IssueSymbol": "RIBBU",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "10:01:20",
-          "ResumptionTradeTime": "10:16:21",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:01:20.886</td><td valign=\"top\">RIBBU</td><td valign=\"top\">Ribbon Acq Corp Ut</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:01:20                      </td><td valign=\"top\">10:16:21                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "RIBBU"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "10:00:03.523",
-          "IssueName": "Xtrackers Bloomberg Developed Markets ex US Equity ETF",
-          "IssueSymbol": "DMXU",
-          "Market": "NYSE Arca",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "M",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "10:05:03",
-          "ResumptionTradeTime": "10:05:03",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:00:03.523</td><td valign=\"top\">DMXU</td><td valign=\"top\">Xtrackers Bloomberg Developed Markets ex US Equity ETF</td><td valign=\"top\">NYSE Arca</td><td valign=\"top\">M</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">10:05:03                      </td><td valign=\"top\">10:05:03                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "DMXU"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "09:59:59.823",
-          "IssueName": "Ucommune Intl Ord A",
-          "IssueSymbol": "UK",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "09:59:59",
-          "ResumptionTradeTime": "10:04:59",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:59:59.823</td><td valign=\"top\">UK</td><td valign=\"top\">Ucommune Intl Ord A</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:59:59                      </td><td valign=\"top\">10:04:59                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "UK"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "09:58:03.673",
-          "IssueName": "Akari Therapeutics Plc AD",
-          "IssueSymbol": "AKTX",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "09:58:03",
-          "ResumptionTradeTime": "10:08:04",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:58:03.673</td><td valign=\"top\">AKTX</td><td valign=\"top\">Akari Therapeutics Plc AD</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:58:03                      </td><td valign=\"top\">10:08:04                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "AKTX"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "09:57:41.636",
-          "IssueName": "ReTo Eco-Solutions Cl A Shs",
-          "IssueSymbol": "RETO",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "09:57:41",
-          "ResumptionTradeTime": "10:02:41",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:57:41.636</td><td valign=\"top\">RETO</td><td valign=\"top\">ReTo Eco-Solutions Cl A Shs </td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:57:41                      </td><td valign=\"top\">10:02:41                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "RETO"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "09:52:11.933",
-          "IssueName": "707 Cayman Holdings Limited OS",
-          "IssueSymbol": "JEM",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "09:52:11",
-          "ResumptionTradeTime": "10:02:12",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:52:11.933</td><td valign=\"top\">JEM</td><td valign=\"top\">707 Cayman Holdings Limited OS</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:52:11                      </td><td valign=\"top\">10:02:12                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "JEM"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "09:47:53.160",
-          "IssueName": "FT Vest TSLA & Target Income ETF",
-          "IssueSymbol": "XVTS",
-          "Market": "Non NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "M",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "09:52:53",
-          "ResumptionTradeTime": "09:52:53",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:47:53.160</td><td valign=\"top\">XVTS</td><td valign=\"top\">FT Vest TSLA & Target Income ETF</td><td valign=\"top\">Non NASDAQ</td><td valign=\"top\">M</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:52:53                      </td><td valign=\"top\">09:52:53                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "XVTS"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "09:46:30.733",
-          "IssueName": "Akanda Corp. Cm Sh",
-          "IssueSymbol": "AKAN",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "09:46:30",
-          "ResumptionTradeTime": "09:51:30",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:46:30.733</td><td valign=\"top\">AKAN</td><td valign=\"top\">Akanda Corp. Cm Sh</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:46:30                      </td><td valign=\"top\">09:51:30                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "AKAN"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "09:45:51.706",
-          "IssueName": "ReTo Eco-Solutions Cl A Shs",
-          "IssueSymbol": "RETO",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "09:45:51",
-          "ResumptionTradeTime": "09:55:52",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:45:51.706</td><td valign=\"top\">RETO</td><td valign=\"top\">ReTo Eco-Solutions Cl A Shs </td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:45:51                      </td><td valign=\"top\">09:55:52                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "RETO"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "09:42:20.880",
-          "IssueName": "Ohmyhome Ltd Ords A",
-          "IssueSymbol": "OMH",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "09:42:20",
-          "ResumptionTradeTime": "09:52:20",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:42:20.880</td><td valign=\"top\">OMH</td><td valign=\"top\">Ohmyhome Ltd Ords A</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:42:20                      </td><td valign=\"top\">09:52:20                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "OMH"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "09:41:55.186",
-          "IssueName": "EZGO Technologies Ltd. Or Sh",
-          "IssueSymbol": "EZGO",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "09:41:55",
-          "ResumptionTradeTime": "10:05:58",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:41:55.186</td><td valign=\"top\">EZGO</td><td valign=\"top\">EZGO Technologies Ltd. Or Sh</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:41:55                      </td><td valign=\"top\">10:05:58                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "EZGO"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "09:41:43.166",
-          "IssueName": "Teamshares Inc. Common Stock",
-          "IssueSymbol": "TMS",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "09:41:43",
-          "ResumptionTradeTime": "09:46:43",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:41:43.166</td><td valign=\"top\">TMS</td><td valign=\"top\">Teamshares Inc. Common Stock</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:41:43                      </td><td valign=\"top\">09:46:43                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "TMS"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "09:40:22.830",
-          "IssueName": "707 Cayman Holdings Limited OS",
-          "IssueSymbol": "JEM",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "09:40:22",
-          "ResumptionTradeTime": "09:50:22",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:40:22.830</td><td valign=\"top\">JEM</td><td valign=\"top\">707 Cayman Holdings Limited OS</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:40:22                      </td><td valign=\"top\">09:50:22                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "JEM"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "09:36:52.750",
-          "IssueName": "Ohmyhome Ltd Ords A",
-          "IssueSymbol": "OMH",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "09:36:52",
-          "ResumptionTradeTime": "09:41:52",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:36:52.750</td><td valign=\"top\">OMH</td><td valign=\"top\">Ohmyhome Ltd Ords A</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:36:52                      </td><td valign=\"top\">09:41:52                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "OMH"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "09:34:33.573",
-          "IssueName": "ReTo Eco-Solutions Cl A Shs",
-          "IssueSymbol": "RETO",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "09:34:33",
-          "ResumptionTradeTime": "09:44:33",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:34:33.573</td><td valign=\"top\">RETO</td><td valign=\"top\">ReTo Eco-Solutions Cl A Shs </td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:34:33                      </td><td valign=\"top\">09:44:33                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "RETO"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "09:33:51.266",
-          "IssueName": "707 Cayman Holdings Limited OS",
-          "IssueSymbol": "JEM",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "09:33:51",
-          "ResumptionTradeTime": "09:38:51",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:33:51.266</td><td valign=\"top\">JEM</td><td valign=\"top\">707 Cayman Holdings Limited OS</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:33:51                      </td><td valign=\"top\">09:38:51                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "JEM"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "09:33:37.646",
-          "IssueName": "Ten-League Intl Hld Ltd Ord",
-          "IssueSymbol": "TLIH",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "09:33:37",
-          "ResumptionTradeTime": "09:38:37",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:33:37.646</td><td valign=\"top\">TLIH</td><td valign=\"top\">Ten-League Intl Hld Ltd Ord</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:33:37                      </td><td valign=\"top\">09:38:37                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "TLIH"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "09:32:21.666",
-          "IssueName": "XIAO-I Corporation",
-          "IssueSymbol": "AIXI",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "09:32:21",
-          "ResumptionTradeTime": "09:37:21",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:32:21.666</td><td valign=\"top\">AIXI</td><td valign=\"top\">XIAO-I Corporation</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:32:21                      </td><td valign=\"top\">09:37:21                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "AIXI"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "09:31:51.393",
-          "IssueName": "Akanda Corp. Cm Sh",
-          "IssueSymbol": "AKAN",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "LUDP",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "09:31:51",
-          "ResumptionTradeTime": "09:41:51",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:31:51.393</td><td valign=\"top\">AKAN</td><td valign=\"top\">Akanda Corp. Cm Sh</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:31:51                      </td><td valign=\"top\">09:41:51                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "AKAN"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "09:30:43.776",
-          "IssueName": "Federated Hermes International Leaders ETF",
-          "IssueSymbol": "FHIL",
-          "Market": "Non NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "M",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "09:35:43",
-          "ResumptionTradeTime": "09:35:43",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:30:43.776</td><td valign=\"top\">FHIL</td><td valign=\"top\">Federated Hermes International Leaders ETF</td><td valign=\"top\">Non NASDAQ</td><td valign=\"top\">M</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:35:43                      </td><td valign=\"top\">09:35:43                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "FHIL"
-        },
-        {
-          "HaltDate": "12/02/2026",
-          "HaltTime": "07:55:00.000",
-          "IssueName": "Harte Hanks, Inc. Cm St",
-          "IssueSymbol": "HHS",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "T3",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "08:15:00",
-          "ResumptionTradeTime": "08:20:00",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">07:55:00.000</td><td valign=\"top\">HHS</td><td valign=\"top\">Harte Hanks, Inc. Cm St</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T3</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">08:15:00                      </td><td valign=\"top\">08:20:00                      </td></tr></table>",
-          "pubDate": "Wed, 02 Dec 2026 05:00:00 GMT",
-          "title": "HHS"
-        },
-        {
-          "HaltDate": "12/01/2026",
-          "HaltTime": "19:50:00.000",
-          "IssueName": "60 Degrees Pharmaceuticals, In",
-          "IssueSymbol": "SXTPW",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "T3",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "09:00:00",
-          "ResumptionTradeTime": "09:05:00",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/01/2026                    </td><td valign=\"top\">19:50:00.000</td><td valign=\"top\">SXTPW</td><td valign=\"top\">60 Degrees Pharmaceuticals, In</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T3</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:00:00                      </td><td valign=\"top\">09:05:00                      </td></tr></table>",
-          "pubDate": "Tue, 01 Dec 2026 05:00:00 GMT",
-          "title": "SXTPW"
-        },
-        {
-          "HaltDate": "12/01/2026",
-          "HaltTime": "19:50:00.000",
-          "IssueName": "60 Degrees Pharma Cmn",
-          "IssueSymbol": "SXTP",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "T3",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "08:55:00",
-          "ResumptionTradeTime": "09:00:00",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/01/2026                    </td><td valign=\"top\">19:50:00.000</td><td valign=\"top\">SXTP</td><td valign=\"top\">60 Degrees Pharma Cmn</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T3</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">08:55:00                      </td><td valign=\"top\">09:00:00                      </td></tr></table>",
-          "pubDate": "Tue, 01 Dec 2026 05:00:00 GMT",
-          "title": "SXTP"
-        },
-        {
           "HaltDate": "12/01/2026",
           "HaltTime": "19:50:00.000",
           "IssueName": "Bio-Techne Corp Cmn Stk",
           "IssueSymbol": "TECH",
           "Market": "NASDAQ",
           "PauseThresholdPrice": "",
-          "ReasonCode": "T12",
-          "ResumptionDate": "",
-          "ResumptionQuoteTime": "",
-          "ResumptionTradeTime": "",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/01/2026                    </td><td valign=\"top\">19:50:00.000</td><td valign=\"top\">TECH</td><td valign=\"top\">Bio-Techne Corp Cmn Stk</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T12</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "ReasonCode": "D",
+          "ResumptionDate": "12/03/2026",
+          "ResumptionQuoteTime": "00:00:01",
+          "ResumptionTradeTime": "00:00:01",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/01/2026                    </td><td valign=\"top\">19:50:00.000</td><td valign=\"top\">TECH</td><td valign=\"top\">Bio-Techne Corp Cmn Stk</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">D</td><td valign=\"top\"></td><td valign=\"top\">12/03/2026                    </td><td valign=\"top\">00:00:01                      </td><td valign=\"top\">00:00:01                      </td></tr></table>",
           "pubDate": "Tue, 01 Dec 2026 05:00:00 GMT",
           "title": "TECH"
-        },
-        {
-          "HaltDate": "12/01/2026",
-          "HaltTime": "19:50:00.000",
-          "IssueName": "The GrowHub Limited Cl A OS",
-          "IssueSymbol": "TGHL",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "T3",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "08:55:00",
-          "ResumptionTradeTime": "09:00:00",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/01/2026                    </td><td valign=\"top\">19:50:00.000</td><td valign=\"top\">TGHL</td><td valign=\"top\">The GrowHub Limited Cl A OS</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T3</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">08:55:00                      </td><td valign=\"top\">09:00:00                      </td></tr></table>",
-          "pubDate": "Tue, 01 Dec 2026 05:00:00 GMT",
-          "title": "TGHL"
-        },
-        {
-          "HaltDate": "11/30/2026",
-          "HaltTime": "19:50:00.000",
-          "IssueName": "Personalis, Inc. Common Stock",
-          "IssueSymbol": "PSNL",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "D",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "00:00:01",
-          "ResumptionTradeTime": "00:00:01",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">11/30/2026                    </td><td valign=\"top\">19:50:00.000</td><td valign=\"top\">PSNL</td><td valign=\"top\">Personalis, Inc. Common Stock</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">D</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">00:00:01                      </td><td valign=\"top\">00:00:01                      </td></tr></table>",
-          "pubDate": "Mon, 30 Nov 2026 05:00:00 GMT",
-          "title": "PSNL"
-        },
-        {
-          "HaltDate": "11/30/2026",
-          "HaltTime": "19:50:00.000",
-          "IssueName": "Distribution Solutions Gp Cmn",
-          "IssueSymbol": "DSGR",
-          "Market": "NASDAQ",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "D",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "00:00:01",
-          "ResumptionTradeTime": "00:00:01",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">11/30/2026                    </td><td valign=\"top\">19:50:00.000</td><td valign=\"top\">DSGR</td><td valign=\"top\">Distribution Solutions Gp Cmn</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">D</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">00:00:01                      </td><td valign=\"top\">00:00:01                      </td></tr></table>",
-          "pubDate": "Mon, 30 Nov 2026 05:00:00 GMT",
-          "title": "DSGR"
         },
         {
           "HaltDate": "11/24/2026",
@@ -1693,21 +864,6 @@
           "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">11/24/2026                    </td><td valign=\"top\">13:03:13.855</td><td valign=\"top\">BBAI.W</td><td valign=\"top\">BIGBEAR.AI HOLDINGS INC</td><td valign=\"top\">NYSE</td><td valign=\"top\">H11</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
           "pubDate": "Tue, 24 Nov 2026 05:00:00 GMT",
           "title": "BBAI.W"
-        },
-        {
-          "HaltDate": "11/23/2026",
-          "HaltTime": "10:47:35.242",
-          "IssueName": "Theriva Biologics, Inc",
-          "IssueSymbol": "TOVX",
-          "Market": "AMEX",
-          "PauseThresholdPrice": "",
-          "ReasonCode": "T3",
-          "ResumptionDate": "12/02/2026",
-          "ResumptionQuoteTime": "09:00:00",
-          "ResumptionTradeTime": "09:00:00",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">11/23/2026                    </td><td valign=\"top\">10:47:35.242</td><td valign=\"top\">TOVX</td><td valign=\"top\">Theriva Biologics, Inc</td><td valign=\"top\">AMEX</td><td valign=\"top\">T3</td><td valign=\"top\"></td><td valign=\"top\">12/02/2026                    </td><td valign=\"top\">09:00:00                      </td><td valign=\"top\">09:00:00                      </td></tr></table>",
-          "pubDate": "Mon, 23 Nov 2026 05:00:00 GMT",
-          "title": "TOVX"
         },
         {
           "HaltDate": "10/14/2026",
@@ -1864,286 +1020,106 @@
       "url": "https://www.nasdaqtrader.com/rss.aspx?feed=tradehalts"
     },
     "trading_system_adds_deletes": {
-      "row_count": 31,
+      "row_count": 11,
       "rows": [
         {
-          "BX Action": "Add",
-          "Company Name": "Wedbush Series Trust",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "F",
-          "Symbol": "AECO"
-        },
-        {
           "BX Action": "Delete",
-          "Company Name": "The AES Corporation",
-          "Effective Date": "12/2/2026",
+          "Company Name": "Brookfield Corporation",
+          "Effective Date": "12/3/2026",
           "NASDAQ Action": "Delete",
           "PSX Action": "Delete",
           "Primary Listing Market": "N",
-          "Symbol": "AES"
+          "Symbol": "BN"
         },
         {
           "BX Action": "Add",
-          "Company Name": "REX ETF Trust",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "G",
-          "Symbol": "AGII"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "Ace Green Holdings, Inc.",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "G",
-          "Symbol": "AGXI"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "REX ETF Trust",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "G",
-          "Symbol": "CGII"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "Northern Lights Fund Trust III",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "P",
-          "Symbol": "CPQI"
-        },
-        {
-          "BX Action": "Delete",
-          "Company Name": "America's Car-Mart, Inc.",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Delete",
-          "PSX Action": "Delete",
-          "Primary Listing Market": "Q",
-          "Symbol": "CRMT"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "Leverage Shares 2X Long LITE Daily ETF",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "Z",
-          "Symbol": "DDRX"
-        },
-        {
-          "BX Action": "Delete",
-          "Company Name": "Distribution Solutions Group, Inc.",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Delete",
-          "PSX Action": "Delete",
-          "Primary Listing Market": "Q",
-          "Symbol": "DSGR"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "Tradr 2X Long CIEN Daily ETF",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "Z",
-          "Symbol": "FCEX"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "REX ETF Trust",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "G",
-          "Symbol": "FII"
-        },
-        {
-          "BX Action": "Delete",
-          "Company Name": "Grab Holdings Limited",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Delete",
-          "PSX Action": "Delete",
-          "Primary Listing Market": "Q",
-          "Symbol": "GRABW"
-        },
-        {
-          "BX Action": "Delete",
-          "Company Name": "iShares Trust",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Delete",
-          "PSX Action": "Delete",
-          "Primary Listing Market": "Z",
-          "Symbol": "IBMO"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "John Hancock Exchange-Traded Fund Trust",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "P",
-          "Symbol": "JIDG"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "Tradr 2X Long CIEN Daily ETF",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "Z",
-          "Symbol": "MEMT"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "iShares Trust",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "P",
-          "Symbol": "MLRX"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "Tradr 2X Long CIEN Daily ETF",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "Z",
-          "Symbol": "MRVQ"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "REX ETF Trust",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "G",
-          "Symbol": "NDII"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "NovaGold Corp",
-          "Effective Date": "12/2/2026",
+          "Company Name": "Brookfield Corporation Ltd.",
+          "Effective Date": "12/3/2026",
           "NASDAQ Action": "Add",
           "PSX Action": "Add",
           "Primary Listing Market": "N",
-          "Symbol": "NG"
+          "Symbol": "BN"
         },
         {
           "BX Action": "Delete",
-          "Company Name": "Novagold Resources Inc.",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Delete",
-          "PSX Action": "Delete",
-          "Primary Listing Market": "A",
-          "Symbol": "NG"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "Netlist, Inc.",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "Q",
-          "Symbol": "NLST"
-        },
-        {
-          "BX Action": "Delete",
-          "Company Name": "Nuveen Municipal High Income Opportunity Fund",
-          "Effective Date": "12/2/2026",
+          "Company Name": "Brookfield Wealth Solutions Ltd.",
+          "Effective Date": "12/3/2026",
           "NASDAQ Action": "Delete",
           "PSX Action": "Delete",
           "Primary Listing Market": "N",
-          "Symbol": "NMZ^"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "Harris Associates Investment Trust",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "P",
-          "Symbol": "OAKB"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "Leverage Shares 2X Long LITE Daily ETF",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "Z",
-          "Symbol": "OPTC"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "PBT Land and Minerals, Inc.",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "N",
-          "Symbol": "PBT"
+          "Symbol": "BNT"
         },
         {
           "BX Action": "Delete",
-          "Company Name": "Permian Basin Royalty Trust",
-          "Effective Date": "12/2/2026",
+          "Company Name": "BuzzFeed, Inc.",
+          "Effective Date": "12/3/2026",
           "NASDAQ Action": "Delete",
           "PSX Action": "Delete",
-          "Primary Listing Market": "N",
-          "Symbol": "PBT"
-        },
-        {
-          "BX Action": "Delete",
-          "Company Name": "Personalis, Inc.",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Delete",
-          "PSX Action": "Delete",
-          "Primary Listing Market": "G",
-          "Symbol": "PSNL"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "Tradr 2X Long CIEN Daily ETF",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "Z",
-          "Symbol": "QUAT"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "Research Alliance Corporation V",
-          "Effective Date": "12/2/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
           "Primary Listing Market": "S",
-          "Symbol": "RACV"
+          "Symbol": "BZFDW"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "Cingulate Inc.",
+          "Effective Date": "12/3/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
+          "Primary Listing Market": "S",
+          "Symbol": "CINGW"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "Elroy Air, Inc.",
+          "Effective Date": "12/3/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
+          "Primary Listing Market": "G",
+          "Symbol": "IPXGU"
         },
         {
           "BX Action": "Add",
-          "Company Name": "Tradr 2X Long CIEN Daily ETF",
-          "Effective Date": "12/2/2026",
+          "Company Name": "The RBB Fund Trust",
+          "Effective Date": "12/3/2026",
           "NASDAQ Action": "Add",
           "PSX Action": "Add",
-          "Primary Listing Market": "Z",
-          "Symbol": "SPAT"
+          "Primary Listing Market": "G",
+          "Symbol": "PFDM"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "P3 Health Partners Inc.",
+          "Effective Date": "12/3/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
+          "Primary Listing Market": "S",
+          "Symbol": "PIIIW"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "Bio-Techne Corp",
+          "Effective Date": "12/3/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
+          "Primary Listing Market": "Q",
+          "Symbol": "TECH"
         },
         {
           "BX Action": "Add",
-          "Company Name": "Tradr 2X Long CIEN Daily ETF",
-          "Effective Date": "12/2/2026",
+          "Company Name": "Exchange Listed Funds Trust",
+          "Effective Date": "12/3/2026",
+          "NASDAQ Action": "Add",
+          "PSX Action": "Add",
+          "Primary Listing Market": "G",
+          "Symbol": "XPU"
+        },
+        {
+          "BX Action": "Add",
+          "Company Name": "First Trust Exchange-Traded Fund IV",
+          "Effective Date": "12/3/2026",
           "NASDAQ Action": "Add",
           "PSX Action": "Add",
           "Primary Listing Market": "Z",
-          "Symbol": "VLOX"
+          "Symbol": "XVAI"
         }
       ],
       "status": "PASS",
