@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-01",
+  "asof_et": "2026-12-02",
   "automated_alert_authority": false,
   "broker": false,
   "candidate_setup_is_not_R92": true,
@@ -17,16 +17,16 @@
   "research_setup_candidate_count": 0,
   "research_setup_candidate_symbols": [],
   "schema": "XRAY_PERSONAL_EOD_RESEARCH_DIGEST_V1",
-  "source_candidates_sha256": "1d7a80c76c604e6904a463ab700f1cd87331ba63b83d351dd72ce201475c3168",
+  "source_candidates_sha256": "c1a83a5571f47460bdc6ac4415afabb46a06e12660dd14321727da8ea56bb7e2",
   "source_confidence": {
     "grade": "LOW",
     "rationale": "Existing SINA price observations and calendar-bound formula audits; independent original RTH volume, split lineage, primary MC and event clearance unproven",
     "source_quality_not_probability": true
   },
   "source_epoch_blobs": {
-    "master": "ba027625a16dc093e4ea429bb7d3159c1dfcca20",
-    "price": "b65232446389bca75504999267798dc9a6b607b6",
-    "root": "cdebd1b97d0173a3fd257d9dd9d2c1bbf2ceddf9"
+    "master": "680a6e84fc49ffe8c5e61844f5b694e67d8eda86",
+    "price": "9c985c12a802e81a2796dc9e6aa30c685e3a5e03",
+    "root": "5864ba661aebef682511bbf08aef80cdcf09b8f7"
   },
   "status": "PERSONAL_LIQUIDITY_WATCH_AND_REJECTED_TRIGGERS",
   "technical_evaluated_count": 0,
@@ -34,5 +34,5 @@
   "technical_state_counts": {},
   "unknown_never_pass": true,
   "watchlist_count": 0,
-  "watchlist_digest": "9c1b5b19a58f53aaf87e24c1afd642a84cc98048c04cc2da324468c12d26b5fb"
+  "watchlist_digest": "46c0058ece95a20ae93867449a81bb9898ea374d8964217c52419c88a731d7f3"
 }
