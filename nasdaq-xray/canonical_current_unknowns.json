@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-03",
+  "asof_et": "2026-12-04",
   "by_reason": {
     "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY": 3184
   },
@@ -7,14 +7,14 @@
     "UNKNOWN_STATIC": 3184
   },
   "execution": "NONE",
-  "official_footer": "File Creation Time: 1203202618:01|||||||",
+  "official_footer": "File Creation Time: 1204202618:01|||||||",
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_UNKNOWN_MANIFEST_V2",
   "source_counts": {
     "UNKNOWN_STATIC": 3184
   },
-  "source_queue_hash": "0f3e418f1a54b599eeba76d376a0be47bf99d7042e1a69e42ad95d72cca47eab",
-  "source_state_hash": "dd99e89f7ca229c86b7a09293b6820c1ede4e4235bd96ac9e254702447fe4a19",
+  "source_queue_hash": "609a92b20a71613d2ed8b0401f74e5816a2b812e984bf417c925a8eeee41a864",
+  "source_state_hash": "91fc3231cd8527097bfe9f53e993edbd3121dd78c14813582e7d636e1d69f41d",
   "source_unknown_count": 3184,
   "task_id": "6a825366222081918997094d76e6ae46",
   "unknown_count": 3184,
@@ -9847,24 +9847,6 @@
       "security_name": "Cheche Group Inc. - Class A Ordinary Shares",
       "status": "UNKNOWN_STATIC"
     },
-    "CCHH": {
-      "attempts": 0,
-      "discovery": {
-        "country": null,
-        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
-        "industry": null,
-        "screener_market_cap": null,
-        "screener_price": null,
-        "screener_volume": null,
-        "sector": null
-      },
-      "info": {
-        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
-        "source": "MASTER_IDENTITY_ONLY_MODE"
-      },
-      "security_name": "CCH Holdings Ltd - Class A Ordinary Shares",
-      "status": "UNKNOWN_STATIC"
-    },
     "CCLD": {
       "attempts": 0,
       "discovery": {
@@ -16414,7 +16396,7 @@
         "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
-      "security_name": "Eshallgo Inc. - Class A Ordinary Shares",
+      "security_name": "Eshallgo International Inc - Class A Ordinary Shares",
       "status": "UNKNOWN_STATIC"
     },
     "EHLD": {
@@ -18557,6 +18539,24 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "Fifth District Bancorp, Inc. - Common Stock",
+      "status": "UNKNOWN_STATIC"
+    },
+    "FDVS": {
+      "attempts": 0,
+      "discovery": {
+        "country": null,
+        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
+        "industry": null,
+        "screener_market_cap": null,
+        "screener_price": null,
+        "screener_volume": null,
+        "sector": null
+      },
+      "info": {
+        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
+        "source": "MASTER_IDENTITY_ONLY_MODE"
+      },
+      "security_name": "Foodverse Holding Limited - Class A Ordinary Shares",
       "status": "UNKNOWN_STATIC"
     },
     "FEAM": {
