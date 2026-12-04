@@ -1,13 +1,13 @@
 {
-  "asof_et": "2026-12-02",
+  "asof_et": "2026-12-03",
   "asof_identity_proof": {
-    "blob_sha": "7eb5745a84135546136ec3ca7e38912a72e5dfd2",
+    "blob_sha": "d5b22a9747187b7bf28927a8bc91e321bb440bec",
     "counts": {
       "operating_overrides": 2,
       "remove_from_asof": 0,
       "restore_to_asof": 0
     },
-    "path": "nasdaq-xray/master_asof_identity_proof_20261202.json"
+    "path": "nasdaq-xray/master_asof_identity_proof_20261203.json"
   },
   "completion_proof": {
     "asof_identity_proof_binding": true,
@@ -29,21 +29,21 @@
   },
   "counts": {
     "PASS_IDENTITY": 3184,
-    "UNKNOWN_IDENTITY": 28
+    "UNKNOWN_IDENTITY": 27
   },
   "execution": "NONE",
-  "explicit_excluded_count": 2396,
-  "explicit_excluded_hash": "1cd9dd62ed5ecaf2d5e9e3c4ecefc52277391dfe458e4f7d283b447519907c7a",
+  "explicit_excluded_count": 2394,
+  "explicit_excluded_hash": "6976ae1cc2f524a3a60119c0b5e74c9e327a07a5d33ca9e18bb492df868a6ad8",
   "explicit_excluded_reason_counts": {
     "DEBT": 56,
-    "ETF": 1301,
+    "ETF": 1303,
     "FUND": 32,
     "PREFERRED": 103,
     "RIGHT": 103,
     "SPAC_BLANK_CHECK": 183,
     "TEST_ISSUE": 8,
-    "UNIT": 253,
-    "WARRANT": 355,
+    "UNIT": 252,
+    "WARRANT": 352,
     "WHEN_ISSUED": 2
   },
   "history_price_state_diagnostic_only": {
@@ -57,9 +57,9 @@
   "identity_authority": "NASDAQTRADER_EXPLICIT_TYPE_FILTER_V6_ASOF_IDENTITY_AND_SPAC_PROOF_AT_MASTER",
   "identity_partition_policy": "MASTER_SPAC_OFFICIAL_BLANK_EXCLUDE_V4_EXACT_ASOF_SNAPSHOT_GUARD",
   "identity_ruleset": "V6_ASOF_IDENTITY_AND_SPAC_PROOF_AT_MASTER",
-  "official_footer": "File Creation Time: 1202202617:01|||||||",
+  "official_footer": "File Creation Time: 1203202618:01|||||||",
   "pass_count": 3184,
-  "pass_hash": "4bb1f908d1d6c31348c034e62649fc44b65a02a9c2680ba12e55303a3c1c611c",
+  "pass_hash": "0f3e418f1a54b599eeba76d376a0be47bf99d7042e1a69e42ad95d72cca47eab",
   "pass_symbols": [
     "AACG",
     "AAL",
@@ -984,6 +984,7 @@
     "ELOG",
     "ELOX",
     "ELPW",
+    "ELRY",
     "ELTK",
     "ELTX",
     "ELUT",
@@ -2671,7 +2672,6 @@
     "SLDB",
     "SLDE",
     "SLDP",
-    "SLE",
     "SLGB",
     "SLGL",
     "SLM",
@@ -2782,6 +2782,7 @@
     "SUJA",
     "SUNE",
     "SUNS",
+    "SUPA",
     "SUPN",
     "SUPX",
     "SURG",
@@ -2834,7 +2835,6 @@
     "TDUP",
     "TEAD",
     "TEAM",
-    "TECH",
     "TECX",
     "TELA",
     "TELO",
@@ -3248,25 +3248,25 @@
   ],
   "pending_retry": 0,
   "phase": "MASTER_IDENTITY",
-  "queue_hash": "4bb1f908d1d6c31348c034e62649fc44b65a02a9c2680ba12e55303a3c1c611c",
+  "queue_hash": "0f3e418f1a54b599eeba76d376a0be47bf99d7042e1a69e42ad95d72cca47eab",
   "queue_total": 3184,
   "queue_unique": 3184,
-  "raw_identity_total": 3212,
+  "raw_identity_total": 3211,
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_CURRENT_MASTER_MANIFEST_V1",
   "sec_spac_proof": {
-    "blob_sha": "20c84b8739cc351d2c9142effc87555a3698d272",
+    "blob_sha": "bb3569b22dfb7c5413f8ce466d0ac26e67784263",
     "count": 555,
-    "path": "nasdaq-xray/master_sec_spac_proof_20261202.json",
+    "path": "nasdaq-xray/master_sec_spac_proof_20261203.json",
     "symbol_hash": "fa247055c820093e58e69f730f1d470b87ac6f339aa119adcdb684fb6fb8b07e"
   },
-  "source_state_blob_sha": "3b83b3a881856bac36fe8624943b0990374229ac",
-  "source_state_hash": "0b1ad3fd4ab95421e582e8c654c07e18c64a7991237bc51c5bba92b8815923e6",
+  "source_state_blob_sha": "9583d209e534037796d32fc3b86f69a944f82a90",
+  "source_state_hash": "4292d4f38bd941cce86f1786da38779231f3e3db8d447ee4f4ff24768c2bcdfa",
   "source_state_path": "nasdaq-xray/canonical_current_full_state.json",
   "status": "PARTIAL_UNKNOWN",
   "status_semantics": "IDENTITY_PARTITION_EXACT_WITH_UNKNOWN",
   "task_id": "6a825366222081918997094d76e6ae46",
-  "unknown_count": 28,
+  "unknown_count": 27,
   "unknown_detail": {
     "ALIS": {
       "exact_sec_spac_proof": false,
@@ -3412,15 +3412,6 @@
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
-    "IPXG": {
-      "exact_sec_spac_proof": false,
-      "official_blank_checks_proof": false,
-      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
-      "same_asof_nasdaq_industry": "",
-      "security_name": "Inection Point Acquisition Corp. VII  - Class A Ordinary Shares",
-      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
-      "unknown_never_pass": true
-    },
     "LPAA": {
       "exact_sec_spac_proof": false,
       "official_blank_checks_proof": false,
@@ -3539,7 +3530,6 @@
     "FVN",
     "HCAC",
     "IBAC",
-    "IPXG",
     "LPAA",
     "MCGA",
     "NBRG",

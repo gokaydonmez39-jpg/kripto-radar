@@ -1,5 +1,5 @@
 {
-  "asof_et": "2026-12-02",
+  "asof_et": "2026-12-03",
   "by_reason": {
     "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY": 3184
   },
@@ -7,14 +7,14 @@
     "UNKNOWN_STATIC": 3184
   },
   "execution": "NONE",
-  "official_footer": "File Creation Time: 1202202617:01|||||||",
+  "official_footer": "File Creation Time: 1203202618:01|||||||",
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_UNKNOWN_MANIFEST_V2",
   "source_counts": {
     "UNKNOWN_STATIC": 3184
   },
-  "source_queue_hash": "4bb1f908d1d6c31348c034e62649fc44b65a02a9c2680ba12e55303a3c1c611c",
-  "source_state_hash": "0b1ad3fd4ab95421e582e8c654c07e18c64a7991237bc51c5bba92b8815923e6",
+  "source_queue_hash": "0f3e418f1a54b599eeba76d376a0be47bf99d7042e1a69e42ad95d72cca47eab",
+  "source_state_hash": "4292d4f38bd941cce86f1786da38779231f3e3db8d447ee4f4ff24768c2bcdfa",
   "source_unknown_count": 3184,
   "task_id": "6a825366222081918997094d76e6ae46",
   "unknown_count": 3184,
@@ -16631,6 +16631,24 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "Elong Power Holding Limited - Class A Ordinary Shares",
+      "status": "UNKNOWN_STATIC"
+    },
+    "ELRY": {
+      "attempts": 0,
+      "discovery": {
+        "country": null,
+        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
+        "industry": null,
+        "screener_market_cap": null,
+        "screener_price": null,
+        "screener_volume": null,
+        "sector": null
+      },
+      "info": {
+        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
+        "source": "MASTER_IDENTITY_ONLY_MODE"
+      },
+      "security_name": "Elroy Air, Inc. - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
     "ELTK": {
@@ -46999,24 +47017,6 @@
       "security_name": "Solid Power, Inc. - Class A Common Stock",
       "status": "UNKNOWN_STATIC"
     },
-    "SLE": {
-      "attempts": 0,
-      "discovery": {
-        "country": null,
-        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
-        "industry": null,
-        "screener_market_cap": null,
-        "screener_price": null,
-        "screener_volume": null,
-        "sector": null
-      },
-      "info": {
-        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
-        "source": "MASTER_IDENTITY_ONLY_MODE"
-      },
-      "security_name": "Super League Enterprise, Inc. - Common Stock",
-      "status": "UNKNOWN_STATIC"
-    },
     "SLGB": {
       "attempts": 0,
       "discovery": {
@@ -48997,6 +48997,24 @@
       "security_name": "Sunrise Realty Trust, Inc. - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
+    "SUPA": {
+      "attempts": 0,
+      "discovery": {
+        "country": null,
+        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
+        "industry": null,
+        "screener_market_cap": null,
+        "screener_price": null,
+        "screener_volume": null,
+        "sector": null
+      },
+      "info": {
+        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
+        "source": "MASTER_IDENTITY_ONLY_MODE"
+      },
+      "security_name": "Superplanet, Inc. - Common Stock",
+      "status": "UNKNOWN_STATIC"
+    },
     "SUPN": {
       "attempts": 0,
       "discovery": {
@@ -49931,24 +49949,6 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "Atlassian Corporation  - Class A Common Stock",
-      "status": "UNKNOWN_STATIC"
-    },
-    "TECH": {
-      "attempts": 0,
-      "discovery": {
-        "country": null,
-        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
-        "industry": null,
-        "screener_market_cap": null,
-        "screener_price": null,
-        "screener_volume": null,
-        "sector": null
-      },
-      "info": {
-        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
-        "source": "MASTER_IDENTITY_ONLY_MODE"
-      },
-      "security_name": "Bio-Techne Corp - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
     "TECX": {
