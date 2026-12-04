@@ -1,14 +1,14 @@
 {
   "alpha_authority": false,
-  "authority": "NO_MACRO_WITNESS",
+  "authority": "US_TREASURY_ZERO_KEY_FALLBACK",
   "context_only": true,
   "crosscheck_tolerance_pct_points": 0.01,
   "execution": "NONE",
-  "generated_at_utc": "2026-12-03T19:49:53.008689+00:00",
+  "generated_at_utc": "2026-12-04T08:41:38.576187+00:00",
   "max_age_calendar_days": 7,
-  "observation_date": null,
+  "observation_date": "2026-12-03",
   "real_money": "NO-GO",
-  "reason": "NO_VALID_FRESH_SAME_DATE_PAIR",
+  "reason": "FRED_PAIR_UNAVAILABLE_OR_OLDER",
   "same_date_crosscheck": false,
   "schema": "XRAY_MACRO_CONTEXT_V1",
   "series": {},
@@ -16,9 +16,12 @@
     "FRED_OPTIONAL",
     "US_TREASURY_ZERO_KEY_FALLBACK"
   ],
-  "status": "UNKNOWN",
+  "status": "READY",
   "treasury_zero_key": {
-    "reason": "HTTP_404",
-    "status": "UNKNOWN"
+    "date": "2026-12-03",
+    "dgs10": 5.08,
+    "dgs2": 4.86,
+    "source": "US_TREASURY_DAILY_PAR_YIELD_CURVE_XML",
+    "spread_2s10s_pct_points": 0.22
   }
 }
