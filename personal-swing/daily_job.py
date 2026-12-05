@@ -65,6 +65,12 @@ def run_once(*, asof, symbols, directory, batch_size=10, max_batches=None,
                 'historical_episode_coverage_verified':False,
                 'history_outcome_changes':None,
             }
+            # Advisory diagnostics only; never change scan/delivery admission.
+            try:
+                from safe_eod_diagnostics import diagnose
+                summary['source_diagnostics_v1']=diagnose(snap,symbols,batch_size,max_batches)
+            except Exception:
+                summary['source_diagnostics_v1']={'status':'DIAGNOSTIC_HOLD'}
             if snap['valid_data_coverage_complete']:
                 state=tracker.process_snapshot(dest/'latest.json',dest/'journal.json',
                                                fetch_followups=followups)
