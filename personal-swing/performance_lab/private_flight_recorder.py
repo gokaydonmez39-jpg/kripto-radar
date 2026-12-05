@@ -14,7 +14,8 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from private_sheet_writer import CANDIDATE_HEADER, SCAN_HEADER
+from private_sheet_writer import (CANDIDATE_HEADER, SCAN_HEADER,
+                                  canonical_natural_scan_source, VERIFIED_RUN_URL)
 from private_lifecycle import ALERT_HEADER, EVENT_PENDING
 from alert_ledger_contract import TYPES as REVIEWED_EVENT_CODES, QUARANTINED, SUPPRESSED
 from performance_lab.private_performance_adapter import PrivateSheetReadOnly, _fingerprints
@@ -73,6 +74,15 @@ PIT_IEX_UTC_CODE_CUTOVER = '2026-11-23'
 PIT_IEX_UTC_CODE_SHA = (
     '3d1d226e2ef511570b2abd57e59c74d2c2156e6eed9baf4a08b8d3df82223060',
     'cac4dd7b729e23cd4f6e4c181f569ef286858c1473217e46358202f595f7723c',
+)
+
+# Owner-reviewed checkpoint identity fix (PR #648). First eligible new
+# natural session is 7 Dec 2026. Prior receipts retain their exact hashes.
+# A later, unreviewed policy hash is never accepted automatically.
+PIT_CHECKPOINT_IDENTITY_CUTOVER = '2026-12-07'
+PIT_CHECKPOINT_IDENTITY_SHA = (
+    '3d1d226e2ef511570b2abd57e59c74d2c2156e6eed9baf4a08b8d3df82223060',
+    '1d7bace2fca8f60bf74656c5818fe10a27e35c10bf2b261d1f090e046e355ff4',
 )
 
 
@@ -176,7 +186,13 @@ def inspect(candidate_table, scan_table, event_table, panel_table, *, expected_a
     need('2026-11-09' not in days, 'FLIGHT_FAILED_EPOCH_REPLAY')
     # Date chooses the reviewed cohort; a stale or uniformly forged SHA
     # cannot choose a legacy branch and self-authorize after the cutover.
-    if cutoff >= PIT_IEX_UTC_CODE_CUTOVER:
+    if cutoff < PIT_CHECKPOINT_IDENTITY_CUTOVER:
+        need(latest_fp != PIT_CHECKPOINT_IDENTITY_SHA,
+             'FLIGHT_HISTORICAL_ISSUANCE_SHA_DRIFT')
+    if cutoff >= PIT_CHECKPOINT_IDENTITY_CUTOVER:
+        need(latest_fp == PIT_CHECKPOINT_IDENTITY_SHA,
+             'FLIGHT_HISTORICAL_ISSUANCE_SHA_DRIFT')
+    elif cutoff >= PIT_IEX_UTC_CODE_CUTOVER:
         need(latest_fp == PIT_IEX_UTC_CODE_SHA,
              'FLIGHT_HISTORICAL_ISSUANCE_SHA_DRIFT')
     elif cutoff >= PIT_ROKU_REPLACEMENT_CUTOVER:
@@ -191,6 +207,16 @@ def inspect(candidate_table, scan_table, event_table, panel_table, *, expected_a
         day = value(scan,0)
         note = value(scan,9)
         fp = issuance_fingerprints[day]
+        if day >= PIT_CHECKPOINT_IDENTITY_CUTOVER:
+            need(fp == PIT_CHECKPOINT_IDENTITY_SHA,
+                 'FLIGHT_HISTORICAL_ISSUANCE_SHA_DRIFT')
+            need(canonical_natural_scan_source(scan) and
+                 VERIFIED_RUN_URL.fullmatch(value(scan,8)) is not None,
+                 'FLIGHT_CHECKPOINT_EPOCH_NON_NATURAL_SOURCE')
+            need(all(value(scan,i)==n for i,n in
+                     ((2,'477'),(3,'477'),(4,'477'),(5,'0'))) and
+                 value(scan,6).upper()=='TRUE',
+                 'FLIGHT_CHECKPOINT_EPOCH_NOT_FULL_FINAL')
         if fp is None:
             need('scopeSHA=' not in note and 'algorithmSHA=' not in note,
                  'FLIGHT_PARTIAL_SHA_PROVENANCE')
@@ -199,11 +225,21 @@ def inspect(candidate_table, scan_table, event_table, panel_table, *, expected_a
         # the exact pre-cutover receipt; afterwards it must match the
         # currently verified post-cutover receipt. No arbitrary historical
         # SHA drift is permitted, even after a new code deployment.
-        # Exactly two reviewed history changes, never an arbitrary SHA.
-        # 1) 3 Nov: official XNAS point-in-time symbol cutover;
-        # 2) 6 Nov: Alpaca raw bars asof pin (same universe, new engine hash).
         # The latest date and fingerprint MUST attest to the chosen cohort.
-        if (cutoff >= PIT_IEX_UTC_CODE_CUTOVER and
+        if cutoff >= PIT_CHECKPOINT_IDENTITY_CUTOVER:
+            if day < PIT_CUTOVER:
+                permitted_fp = PIT_PRE_CUTOVER_SHA
+            elif day < PIT_ASOF_PIN_CUTOVER:
+                permitted_fp = PIT_POST_CUTOVER_SHA
+            elif day < PIT_ROKU_REPLACEMENT_CUTOVER:
+                permitted_fp = PIT_ASOF_PIN_SHA
+            elif day < PIT_IEX_UTC_CODE_CUTOVER:
+                permitted_fp = PIT_ROKU_REPLACEMENT_SHA
+            elif day < PIT_CHECKPOINT_IDENTITY_CUTOVER:
+                permitted_fp = PIT_IEX_UTC_CODE_SHA
+            else:
+                permitted_fp = PIT_CHECKPOINT_IDENTITY_SHA
+        elif (cutoff >= PIT_IEX_UTC_CODE_CUTOVER and
                 latest_fp == PIT_IEX_UTC_CODE_SHA):
             if day < PIT_CUTOVER:
                 permitted_fp = PIT_PRE_CUTOVER_SHA
