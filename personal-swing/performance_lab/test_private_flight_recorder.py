@@ -711,9 +711,7 @@ class FutureUtcPolicyEpochTests(unittest.TestCase):
         b[3][0][1]="2026-11-23" if new_day else "2026-11-19"
         return b
 
-    def test_exact_new_engine_policy_digest_is_attested(self):
-        import runner
-        self.assertEqual(runner.analysis_fingerprint(),self.FUTURE_PAIR[1])
+    def test_exact_historical_utc_policy_digest_is_preserved(self):
         self.assertEqual(g.PIT_IEX_UTC_CODE_SHA,self.FUTURE_PAIR)
         self.assertEqual(g.PIT_IEX_UTC_CODE_CUTOVER,"2026-11-23")
 
@@ -762,6 +760,121 @@ class FutureUtcPolicyEpochTests(unittest.TestCase):
         with self.assertRaisesRegex(g.FlightRecorderBlocked,
                                     "FLIGHT_HISTORICAL_ISSUANCE_SHA_DRIFT"):
             g.inspect(*b,expected_asof="2026-11-23")
+
+ 
+class CheckpointIdentityPolicyEpochTests(unittest.TestCase):
+    """PR #648 forward-only source identity epoch; all fixtures offline."""
+    CUTOVER = '2026-12-07'
+    PAIR = (
+        '3d1d226e2ef511570b2abd57e59c74d2c2156e6eed9baf4a08b8d3df82223060',
+        '1d7bace2fca8f60bf74656c5818fe10a27e35c10bf2b261d1f090e046e355ff4',
+    )
+    OLD = FutureUtcPolicyEpochTests.FUTURE_PAIR
+
+    @staticmethod
+    def row(day,pair):
+        return [day,'GitHub schedule VERIFIED IEX EOD','477','477','477','0',
+                'TRUE','0',
+                'https://github.com/gokaydonmez39-jpg/kripto-radar/actions/runs/999001',
+                'scopeSHA='+pair[0]+';algorithmSHA='+pair[1]+
+                ';source_event=schedule;NO_ORDERS; SHEETS_READBACK_REQUIRED; NOT_DEVICE_ACK']
+
+    def corpus(self,day='2026-12-07',pair=None):
+        b=FutureUtcPolicyEpochTests().corpus()
+        b[1].append(self.row('2026-12-03',self.OLD))
+        if day is not None:
+            b[1].append(self.row(day,self.PAIR if pair is None else pair))
+        b[3][0][1]=b[1][-1][0]
+        return b
+
+    def test_current_runner_digest_and_forward_cutover(self):
+        import runner
+        self.assertEqual(g.PIT_CHECKPOINT_IDENTITY_CUTOVER,self.CUTOVER)
+        self.assertEqual(g.PIT_CHECKPOINT_IDENTITY_SHA,self.PAIR)
+        self.assertEqual(runner.analysis_fingerprint(),self.PAIR[1])
+        self.assertEqual(g.PIT_IEX_UTC_CODE_SHA,self.OLD)
+
+    def test_new_epoch_preserves_all_historic_rows_and_missing_dec4(self):
+        b=self.corpus()
+        before=deepcopy(b)
+        out=g.inspect(*b,expected_asof=self.CUTOVER)
+        self.assertEqual(out['latest_verified_scan_asof'],self.CUTOVER)
+        self.assertEqual(out['source_verified_issuance_days'],8)
+        self.assertEqual(out['device_receipts_verified'],0)
+        self.assertFalse(out['writes'])
+        self.assertFalse(out['orders'])
+        self.assertNotIn('2026-12-04',[r[0] for r in b[1][1:]])
+        self.assertEqual(b,before)
+
+    def test_previous_epoch_still_readable(self):
+        b=self.corpus(day=None)
+        before=deepcopy(b)
+        self.assertEqual(g.inspect(*b,expected_asof='2026-12-03')
+                         ['latest_verified_scan_asof'],'2026-12-03')
+        self.assertEqual(b,before)
+
+    def test_new_sha_cannot_be_backdated_to_dec4(self):
+        with self.assertRaisesRegex(g.FlightRecorderBlocked,
+                                    'FLIGHT_HISTORICAL_ISSUANCE_SHA_DRIFT'):
+            g.inspect(*self.corpus(day='2026-12-04'),expected_asof='2026-12-04')
+
+    def test_new_sha_cannot_be_backdated_to_pre_nov3(self):
+        b=data()
+        b[1][1]=self.row(DAY,self.PAIR)
+        b[1][1][7]='1'
+        with self.assertRaisesRegex(g.FlightRecorderBlocked,
+                                    'FLIGHT_HISTORICAL_ISSUANCE_SHA_DRIFT'):
+            g.inspect(*b,expected_asof=DAY)
+
+    def test_old_sha_rejected_at_new_cutover(self):
+        with self.assertRaisesRegex(g.FlightRecorderBlocked,
+                                    'FLIGHT_HISTORICAL_ISSUANCE_SHA_DRIFT'):
+            g.inspect(*self.corpus(pair=self.OLD),expected_asof=self.CUTOVER)
+
+    def test_unknown_sha_rejected_at_new_cutover(self):
+        with self.assertRaisesRegex(g.FlightRecorderBlocked,
+                                    'FLIGHT_HISTORICAL_ISSUANCE_SHA_DRIFT'):
+            g.inspect(*self.corpus(pair=(self.PAIR[0],'f'*64)),
+                      expected_asof=self.CUTOVER)
+
+    def test_history_cannot_be_rewritten(self):
+        b=self.corpus()
+        b[1][-2]=self.row('2026-12-03',self.PAIR)
+        with self.assertRaisesRegex(g.FlightRecorderBlocked,
+                                    'FLIGHT_HISTORICAL_ISSUANCE_SHA_DRIFT'):
+            g.inspect(*b,expected_asof=self.CUTOVER)
+
+    def test_manual_and_duplicate_origin_rejected(self):
+        for label,note_suffix in (
+                ('GitHub workflow_dispatch VERIFIED IEX EOD',''),
+                ('GitHub schedule VERIFIED IEX EOD',';source_event=schedule')):
+            with self.subTest(label=label,note_suffix=note_suffix):
+                b=self.corpus()
+                b[1][-1][1]=label
+                b[1][-1][9]+=note_suffix
+                with self.assertRaisesRegex(g.FlightRecorderBlocked,
+                                            'FLIGHT_CHECKPOINT_EPOCH_NON_NATURAL_SOURCE'):
+                    g.inspect(*b,expected_asof=self.CUTOVER)
+
+    def test_later_historical_new_epoch_row_cannot_be_sha_free_or_partial(self):
+        for mode in ('missing','partial','old'):
+            with self.subTest(mode=mode):
+                b=self.corpus()
+                b[1].append(self.row('2026-12-08',self.PAIR))
+                b[3][0][1]='2026-12-08'
+                if mode=='missing': b[1][-2][9]=''
+                elif mode=='partial': b[1][-2][3]='476'
+                else: b[1][-2]=self.row(self.CUTOVER,self.OLD)
+                with self.assertRaisesRegex(g.FlightRecorderBlocked,
+                                            'FLIGHT_(HISTORICAL_ISSUANCE_SHA_DRIFT|CHECKPOINT_EPOCH_NOT_FULL_FINAL)'):
+                    g.inspect(*b,expected_asof='2026-12-08')
+
+    def test_bad_run_url_rejected(self):
+        b=self.corpus()
+        b[1][-1][8]='private'
+        with self.assertRaisesRegex(g.FlightRecorderBlocked,
+                                    'FLIGHT_CHECKPOINT_EPOCH_NON_NATURAL_SOURCE'):
+            g.inspect(*b,expected_asof=self.CUTOVER)
 
 
 class FlightRecorderMandatoryReleaseGateTests(unittest.TestCase):
