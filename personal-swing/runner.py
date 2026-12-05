@@ -122,19 +122,38 @@ def get_scope(symbols=None, repo_watchlist=False, watchlist_file=None, *, asof=N
     return values
 
 
+def _unique_json_object(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError('CHECKPOINT_DUPLICATE_JSON_KEY')
+        result[key] = value
+    return result
+
+
+def _validate_bound_rows(rows, symbols, asof):
+    """Structural identity only; not provider provenance or content authenticity."""
+    if not isinstance(rows, dict) or not set(rows).issubset(set(symbols)):
+        raise ValueError('CHECKPOINT_SCOPE_CORRUPTION')
+    for symbol, row in rows.items():
+        if (not isinstance(row, dict) or row.get('symbol') != symbol
+                or row.get('asof_et') != asof
+                or row.get('decision') not in ('AL', 'IZLE', 'ELE', 'VERI_YETERSIZ')):
+            raise ValueError('CHECKPOINT_ROW_IDENTITY_HOLD')
+
+
 def fresh_checkpoint(path, asof, symbols):
     h=sha_symbols(symbols)
     fingerprint=analysis_fingerprint()
     p=Path(path)
     if p.exists():
-        data=json.loads(p.read_text(encoding='utf-8'))
+        data=json.loads(p.read_text(encoding='utf-8'), object_pairs_hook=_unique_json_object)
         if data.get('schema')!=CHECKPOINT_SCHEMA:raise ValueError('INVALID_CHECKPOINT_SCHEMA')
         if (data.get('asof_et')==asof and data.get('scope_sha256')==h
                 and data.get('scope_count')==len(symbols)
                 and data.get('analysis_fingerprint_sha256')==fingerprint):
             rows=data.get('rows')
-            if not isinstance(rows,dict) or not set(rows).issubset(set(symbols)):
-                raise ValueError('CHECKPOINT_SCOPE_CORRUPTION')
+            _validate_bound_rows(rows,symbols,asof)
             return data
         # Do not overwrite the prior day's checkpoint without preserving it.
         old_version=str(data.get('analysis_fingerprint_sha256') or 'legacy')[:10]
@@ -185,6 +204,7 @@ def scan(asof, symbols, output_dir, *, batch_size=10, max_batches=None,
                     except (ValueError,KeyError,TypeError,ZeroDivisionError) as ex:
                         new[s]={'symbol':s,'asof_et':asof,'decision':'VERI_YETERSIZ',
                                 'reasons':[f'INVALID_SYMBOL_DATA:{type(ex).__name__}']}
+            _validate_bound_rows(new,missing,asof)
             finished.update(new)
             cp['rows']=finished
             cp['error_groups']=errors
@@ -198,6 +218,7 @@ def scan(asof, symbols, output_dir, *, batch_size=10, max_batches=None,
             if isinstance(ex,(PermissionError,RuntimeError)) or '401' in str(ex) or '403' in str(ex) or '429' in str(ex):
                 break
         if pause:time.sleep(pause)
+    _validate_bound_rows(finished,symbols,asof)
     cp['finished']=len(finished)==len(symbols)
     cp['updated_at_utc']=datetime.now(timezone.utc).isoformat()
     cp['error_groups']=errors
