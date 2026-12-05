@@ -158,7 +158,14 @@ A_ALGO = "0c137ecbdaf0eb68dbab3a642cfd501e4af61641b52367607fe616713af32523"
 A_ALGO_NEXT = "cac4dd7b729e23cd4f6e4c181f569ef286858c1473217e46358202f595f7723c"
 
 
+# PR #648: forward-only checkpoint identity epoch; prior A receipts immutable.
+A_ALGO_CHECKPOINT = "1d7bace2fca8f60bf74656c5818fe10a27e35c10bf2b261d1f090e046e355ff4"
+A_CHECKPOINT_CUTOVER = "2026-12-07"
+
+
 def a_source_algo(asof: str) -> str:
+    if asof >= A_CHECKPOINT_CUTOVER:
+        return A_ALGO_CHECKPOINT
     return A_ALGO_NEXT if asof >= "2026-11-23" else A_ALGO
 
 

@@ -35,14 +35,16 @@ class TestASourceEnvelope(unittest.TestCase):
             with self.subTest(case=bad[:50]):
                 self.assertIsNone(e.a_receipt_object(bad))
 
-    def witness(self, asof, algo, *, duplicate=False):
+    def witness(self, asof, algo, *, duplicate=False, changes=None):
         names = e.NAMES[:3]
         job = {"started_at": "2026-11-24T06:00:00Z",
                "completed_at": "2026-11-24T07:00:00Z"}
         jobs = {n: job for n in names}
         t = "2026-11-24T06:01:00Z"
         line = lambda o: t+" "+masked(o)
-        scan = [line(receipt(asof, algo)),
+        payload = receipt(asof, algo)
+        payload.update(changes or {})
+        scan = [line(payload),
                 line(dict(asof_et=asof,status="AL_OUTBOX_PENDING_READBACK_PASS",
                           technical_al=1,messages_sent=0,device_ack=False,
                           new_pending=1,new_suppressed=0))]
@@ -68,6 +70,46 @@ class TestASourceEnvelope(unittest.TestCase):
                 self.witness(asof,wrong)
         with self.assertRaisesRegex(e.EvidenceError,"A_SOURCE_SCAN"):
             self.witness("2026-11-23",e.A_ALGO_NEXT,duplicate=True)
+
+    def test_checkpoint_exact_live_code_pin(self):
+        import runner
+        self.assertEqual(e.A_CHECKPOINT_CUTOVER,"2026-12-07")
+        self.assertEqual(e.A_ALGO_CHECKPOINT,
+                         "1d7bace2fca8f60bf74656c5818fe10a27e35c10bf2b261d1f090e046e355ff4")
+        self.assertEqual(runner.analysis_fingerprint(),e.A_ALGO_CHECKPOINT)
+
+    def test_checkpoint_boundary(self):
+        for day,algo in (("2026-12-04",e.A_ALGO_NEXT),
+                         ("2026-12-06",e.A_ALGO_NEXT),
+                         ("2026-12-07",e.A_ALGO_CHECKPOINT),
+                         ("2026-12-08",e.A_ALGO_CHECKPOINT)):
+            with self.subTest(day=day):
+                self.assertEqual(e.a_source_algo(day),algo)
+                self.assertEqual(self.witness(day,algo)["schema"],e.A_SCHEMA)
+
+    def test_checkpoint_no_backdating(self):
+        for day in ("2026-11-20","2026-11-23","2026-12-04","2026-12-06"):
+            with self.subTest(day=day):
+                with self.assertRaisesRegex(e.EvidenceError,"A_SOURCE_SCAN"):
+                    self.witness(day,e.A_ALGO_CHECKPOINT)
+
+    def test_checkpoint_reject_stale_and_unknown_hash(self):
+        for algo in (e.A_ALGO,e.A_ALGO_NEXT,"f"*64):
+            with self.subTest(algo=algo):
+                with self.assertRaisesRegex(e.EvidenceError,"A_SOURCE_SCAN"):
+                    self.witness("2026-12-07",algo)
+
+    def test_checkpoint_reject_partial_scope_or_execution(self):
+        for changes in ({"processed":476},{"valid":476},{"remaining":1},
+                        {"scope_sha256":"f"*64},{"no_execution":False},
+                        {"final_ready":False}):
+            with self.subTest(changes=changes):
+                with self.assertRaisesRegex(e.EvidenceError,"A_SOURCE_SCAN"):
+                    self.witness("2026-12-07",e.A_ALGO_CHECKPOINT,changes=changes)
+
+    def test_checkpoint_reject_duplicate_scan(self):
+        with self.assertRaisesRegex(e.EvidenceError,"A_SOURCE_SCAN"):
+            self.witness("2026-12-07",e.A_ALGO_CHECKPOINT,duplicate=True)
 
 
 if __name__ == "__main__":
