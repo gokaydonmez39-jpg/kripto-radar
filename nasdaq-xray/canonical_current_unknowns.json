@@ -1,23 +1,23 @@
 {
-  "asof_et": "2026-12-04",
+  "asof_et": "2026-12-07",
   "by_reason": {
-    "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY": 3184
+    "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY": 3183
   },
   "by_status": {
-    "UNKNOWN_STATIC": 3184
+    "UNKNOWN_STATIC": 3183
   },
   "execution": "NONE",
-  "official_footer": "File Creation Time: 1204202621:32|||||||",
+  "official_footer": "File Creation Time: 1207202618:01|||||||",
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_UNKNOWN_MANIFEST_V2",
   "source_counts": {
-    "UNKNOWN_STATIC": 3184
+    "UNKNOWN_STATIC": 3183
   },
-  "source_queue_hash": "609a92b20a71613d2ed8b0401f74e5816a2b812e984bf417c925a8eeee41a864",
-  "source_state_hash": "12e6b0e25700bf83be918c6089e064098b456829f35507aaa6929132b53469a6",
-  "source_unknown_count": 3184,
+  "source_queue_hash": "87780e0a5ee644287f9f04e05a2f9860b4949e8fb40465a8f5950c934aa17d53",
+  "source_state_hash": "01abc28b8e19cb025a4f379b6e51884e1306ea3a3c3acbf0c01b5998c57e9aca",
+  "source_unknown_count": 3183,
   "task_id": "6a825366222081918997094d76e6ae46",
-  "unknown_count": 3184,
+  "unknown_count": 3183,
   "unknowns": {
     "AACG": {
       "attempts": 0,
@@ -20303,24 +20303,6 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "Faeth Therapeutics, Inc.  - Common Stock",
-      "status": "UNKNOWN_STATIC"
-    },
-    "FTHM": {
-      "attempts": 0,
-      "discovery": {
-        "country": null,
-        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
-        "industry": null,
-        "screener_market_cap": null,
-        "screener_price": null,
-        "screener_volume": null,
-        "sector": null
-      },
-      "info": {
-        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
-        "source": "MASTER_IDENTITY_ONLY_MODE"
-      },
-      "security_name": "Fathom Holdings Inc. - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
     "FTLF": {
@@ -50113,24 +50095,6 @@
       "security_name": "The GrowHub Limited - Class A Ordinary Shares",
       "status": "UNKNOWN_STATIC"
     },
-    "TGL": {
-      "attempts": 0,
-      "discovery": {
-        "country": null,
-        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
-        "industry": null,
-        "screener_market_cap": null,
-        "screener_price": null,
-        "screener_volume": null,
-        "sector": null
-      },
-      "info": {
-        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
-        "source": "MASTER_IDENTITY_ONLY_MODE"
-      },
-      "security_name": "Treasure Global Inc. - Common Stock",
-      "status": "UNKNOWN_STATIC"
-    },
     "TGTX": {
       "attempts": 0,
       "discovery": {
@@ -51551,6 +51515,24 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "Tower Semiconductor Ltd. - Ordinary Shares",
+      "status": "UNKNOWN_STATIC"
+    },
+    "TSGB": {
+      "attempts": 0,
+      "discovery": {
+        "country": null,
+        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
+        "industry": null,
+        "screener_market_cap": null,
+        "screener_price": null,
+        "screener_volume": null,
+        "sector": null
+      },
+      "info": {
+        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
+        "source": "MASTER_IDENTITY_ONLY_MODE"
+      },
+      "security_name": "Treasure Global Inc. - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
     "TSHA": {
