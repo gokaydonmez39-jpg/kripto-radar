@@ -425,6 +425,19 @@ jobs:
               alert_data=api.read('UYARI_OLAYLARI','T')
               require(bool(alert_data) and tuple(alert_data[0])==ALERT_HEADER,
                       'PRIVATE_ALERT_HEADER_DRIFT')
+              # Observational receipt only; no effect on existing preflight decision.
+              # Never print account address, credential, digest or exception details.
+              principal_receipt='UNAVAILABLE'
+              try:
+                  import hashlib,hmac,json
+                  info=json.loads(credential)
+                  email=info.get('client_email') if type(info) is dict and info.get('type')=='service_account' else None
+                  if type(email) is str and email and email.isascii():
+                      digest=hashlib.sha256(email.encode('ascii')).hexdigest()
+                      principal_receipt='MATCH' if hmac.compare_digest(digest, '5b954376da78ac2057939bb2c1b0d83a7bd512c5b6c645d996f3a4b81b82c336') else 'MISMATCH'
+              except Exception:
+                  principal_receipt='UNAVAILABLE'
+              print('NASDAQ_NATURAL_PRINCIPAL_V1='+principal_receipt)
               print('PRIVATE_SHEETS_PREFLIGHT=READ_PASS_WRITE_NOT_VERIFIED')
           except Exception as exc:
               # Public Actions log must NOT contain credentials, private data,
