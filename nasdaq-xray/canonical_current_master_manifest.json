@@ -1,13 +1,13 @@
 {
-  "asof_et": "2026-12-08",
+  "asof_et": "2026-12-09",
   "asof_identity_proof": {
-    "blob_sha": "d4ac41414576d859a6bfca915f95c4694ccc1e5a",
+    "blob_sha": "1b265c5f1aa38a47e2f0155570e904aca31dc522",
     "counts": {
       "operating_overrides": 2,
       "remove_from_asof": 0,
       "restore_to_asof": 0
     },
-    "path": "nasdaq-xray/master_asof_identity_proof_20261208.json"
+    "path": "nasdaq-xray/master_asof_identity_proof_20261209.json"
   },
   "completion_proof": {
     "asof_identity_proof_binding": true,
@@ -28,19 +28,19 @@
     "security_names_exact": true
   },
   "counts": {
-    "PASS_IDENTITY": 3182,
-    "UNKNOWN_IDENTITY": 43
+    "PASS_IDENTITY": 3183,
+    "UNKNOWN_IDENTITY": 46
   },
   "execution": "NONE",
-  "explicit_excluded_count": 2372,
-  "explicit_excluded_hash": "ab1a27ac9d0e037e26a276847c6e302823ec9417f654d42312c13231edc330e9",
+  "explicit_excluded_count": 2373,
+  "explicit_excluded_hash": "f0db6d67f08ab98c9689f3b48e10a2364bc45850ca3e5d7cee1543f531495558",
   "explicit_excluded_reason_counts": {
     "DEBT": 55,
-    "ETF": 1304,
+    "ETF": 1306,
     "FUND": 32,
     "PREFERRED": 103,
-    "RIGHT": 101,
-    "SPAC_BLANK_CHECK": 165,
+    "RIGHT": 102,
+    "SPAC_BLANK_CHECK": 163,
     "TEST_ISSUE": 8,
     "UNIT": 251,
     "WARRANT": 351,
@@ -48,18 +48,18 @@
   },
   "history_price_state_diagnostic_only": {
     "source_counts": {
-      "UNKNOWN_STATIC": 3182
+      "UNKNOWN_STATIC": 3183
     },
     "source_pending_retry": 0,
     "source_status": "IDENTITY_READY_MARKET_GATES_DEFERRED",
-    "source_unknown_count": 3182
+    "source_unknown_count": 3183
   },
   "identity_authority": "NASDAQTRADER_EXPLICIT_TYPE_FILTER_V6_ASOF_IDENTITY_AND_SPAC_PROOF_AT_MASTER",
   "identity_partition_policy": "MASTER_SPAC_OFFICIAL_BLANK_EXCLUDE_V4_EXACT_ASOF_SNAPSHOT_GUARD",
   "identity_ruleset": "V6_ASOF_IDENTITY_AND_SPAC_PROOF_AT_MASTER",
-  "official_footer": "File Creation Time: 1208202621:31|||||||",
-  "pass_count": 3182,
-  "pass_hash": "a2c0c421d22286a9b4e4d93cde28663a7a13f9cfeccd478415f870b9998e1e40",
+  "official_footer": "File Creation Time: 1209202615:41|||||||",
+  "pass_count": 3183,
+  "pass_hash": "31779e1642b20467643c82b1fef9f12ce1b9a7ca0b5aa08cedaeece443199423",
   "pass_symbols": [
     "AACG",
     "AAL",
@@ -2865,6 +2865,7 @@
     "TLS",
     "TLSA",
     "TLSI",
+    "TLWR",
     "TLX",
     "TMC",
     "TMCI",
@@ -3246,25 +3247,25 @@
   ],
   "pending_retry": 0,
   "phase": "MASTER_IDENTITY",
-  "queue_hash": "a2c0c421d22286a9b4e4d93cde28663a7a13f9cfeccd478415f870b9998e1e40",
-  "queue_total": 3182,
-  "queue_unique": 3182,
-  "raw_identity_total": 3225,
+  "queue_hash": "31779e1642b20467643c82b1fef9f12ce1b9a7ca0b5aa08cedaeece443199423",
+  "queue_total": 3183,
+  "queue_unique": 3183,
+  "raw_identity_total": 3229,
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_CURRENT_MASTER_MANIFEST_V1",
   "sec_spac_proof": {
-    "blob_sha": "09ac791f7d6a0f9ad1aa9cc361fb46a68bbb14e1",
-    "count": 521,
-    "path": "nasdaq-xray/master_sec_spac_proof_20261208.json",
-    "symbol_hash": "53d49b1f3d09b5d234e88be5c4a1e2fc9a5279213a10608317cd224e797b37be"
+    "blob_sha": "dafa5ee41868da52385db3b2d4e1fe6f70b4ce25",
+    "count": 517,
+    "path": "nasdaq-xray/master_sec_spac_proof_20261209.json",
+    "symbol_hash": "d901d97d871d082c09f23ab9e3cf9da18208fa0bdb834019ef6556fc1ebb85b4"
   },
-  "source_state_blob_sha": "d33d3ddfc0d73edb9c727a2238d37eb3c77ed3a5",
-  "source_state_hash": "cb17c654d9ea36201f846c183277c75a4b46df52303153265b9e3c87389c5f52",
+  "source_state_blob_sha": "0eef26ffb67e838d36adbb59284714977e6e6978",
+  "source_state_hash": "abb9ec06fb4792506573d2caf6739305d828f76c45b67e5d98345458ce7b978d",
   "source_state_path": "nasdaq-xray/canonical_current_full_state.json",
   "status": "PARTIAL_UNKNOWN",
   "status_semantics": "IDENTITY_PARTITION_EXACT_WITH_UNKNOWN",
   "task_id": "6a825366222081918997094d76e6ae46",
-  "unknown_count": 43,
+  "unknown_count": 46,
   "unknown_detail": {
     "ACAA": {
       "exact_sec_spac_proof": false,
@@ -3293,6 +3294,15 @@
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
+    "AMAN": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Amanat Acquisition Corp - Class A Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
     "ARTC": {
       "exact_sec_spac_proof": false,
       "official_blank_checks_proof": false,
@@ -3308,6 +3318,15 @@
       "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
       "same_asof_nasdaq_industry": "",
       "security_name": "Blue Acquisition Corp. - Class A Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
+    "BHAI": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "BHAV Acquisition Corp II - Class A Ordinary Shares",
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
@@ -3509,6 +3528,15 @@
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
+    "IGAC": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Invest Green Acquisition Corporation - Class A Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
     "INAC": {
       "exact_sec_spac_proof": false,
       "official_blank_checks_proof": false,
@@ -3659,8 +3687,10 @@
     "ACAA",
     "ALIS",
     "AMAC",
+    "AMAN",
     "ARTC",
     "BACC",
+    "BHAI",
     "BID",
     "BLRK",
     "BSAA",
@@ -3683,6 +3713,7 @@
     "GUAC",
     "HCAC",
     "IBAC",
+    "IGAC",
     "INAC",
     "LPAA",
     "MCGA",

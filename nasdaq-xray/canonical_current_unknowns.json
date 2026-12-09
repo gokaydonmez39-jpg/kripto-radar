@@ -1,23 +1,23 @@
 {
-  "asof_et": "2026-12-08",
+  "asof_et": "2026-12-09",
   "by_reason": {
-    "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY": 3182
+    "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY": 3183
   },
   "by_status": {
-    "UNKNOWN_STATIC": 3182
+    "UNKNOWN_STATIC": 3183
   },
   "execution": "NONE",
-  "official_footer": "File Creation Time: 1208202621:31|||||||",
+  "official_footer": "File Creation Time: 1209202615:41|||||||",
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_UNKNOWN_MANIFEST_V2",
   "source_counts": {
-    "UNKNOWN_STATIC": 3182
+    "UNKNOWN_STATIC": 3183
   },
-  "source_queue_hash": "a2c0c421d22286a9b4e4d93cde28663a7a13f9cfeccd478415f870b9998e1e40",
-  "source_state_hash": "cb17c654d9ea36201f846c183277c75a4b46df52303153265b9e3c87389c5f52",
-  "source_unknown_count": 3182,
+  "source_queue_hash": "31779e1642b20467643c82b1fef9f12ce1b9a7ca0b5aa08cedaeece443199423",
+  "source_state_hash": "abb9ec06fb4792506573d2caf6739305d828f76c45b67e5d98345458ce7b978d",
+  "source_unknown_count": 3183,
   "task_id": "6a825366222081918997094d76e6ae46",
-  "unknown_count": 3182,
+  "unknown_count": 3183,
   "unknowns": {
     "AACG": {
       "attempts": 0,
@@ -50489,6 +50489,24 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "TriSalus Life Sciences, Inc. - Common Stock",
+      "status": "UNKNOWN_STATIC"
+    },
+    "TLWR": {
+      "attempts": 0,
+      "discovery": {
+        "country": null,
+        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
+        "industry": null,
+        "screener_market_cap": null,
+        "screener_price": null,
+        "screener_volume": null,
+        "sector": null
+      },
+      "info": {
+        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
+        "source": "MASTER_IDENTITY_ONLY_MODE"
+      },
+      "security_name": "Talawar Tx Inc. - Common stock",
       "status": "UNKNOWN_STATIC"
     },
     "TLX": {
