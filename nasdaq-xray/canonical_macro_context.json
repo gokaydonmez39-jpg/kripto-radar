@@ -4,9 +4,9 @@
   "context_only": true,
   "crosscheck_tolerance_pct_points": 0.01,
   "execution": "NONE",
-  "generated_at_utc": "2026-12-09T06:08:58.762173+00:00",
+  "generated_at_utc": "2026-12-09T21:37:05.170146+00:00",
   "max_age_calendar_days": 7,
-  "observation_date": "2026-12-08",
+  "observation_date": "2026-12-09",
   "real_money": "NO-GO",
   "reason": "FRED_PAIR_UNAVAILABLE_OR_OLDER",
   "same_date_crosscheck": false,
@@ -18,10 +18,10 @@
   ],
   "status": "READY",
   "treasury_zero_key": {
-    "date": "2026-12-08",
-    "dgs10": 5.01,
-    "dgs2": 4.83,
+    "date": "2026-12-09",
+    "dgs10": 4.92,
+    "dgs2": 4.78,
     "source": "US_TREASURY_DAILY_PAR_YIELD_CURVE_XML",
-    "spread_2s10s_pct_points": 0.18
+    "spread_2s10s_pct_points": 0.14
   }
 }
