@@ -1,59 +1,58 @@
 {
-  "asof_et": "2026-12-07",
+  "asof_et": "2026-12-08",
   "chunk_count": 6,
   "chunk_size": 100,
   "chunks": [
     {
-      "blob_sha": "f00dd8ae2aec265bed7f746ae209129973a17f11",
+      "blob_sha": "5b658dcf221b667c3b343b3d488eccc711729da0",
       "chunk_index": 1,
-      "chunk_symbol_hash": "9d8a2d229c1a94c6116b6e2dc1ebe5aa1360ab45fa0a0fa2d40444b9c031ccf4",
+      "chunk_symbol_hash": "b674014ec43766a8db9e368258ff246e2ddec67ce0095d31acf5a7becf0ed479",
       "path": "nasdaq-xray/canonical_current_resolver_chunk_0001.json",
       "symbol_count": 100
     },
     {
-      "blob_sha": "2de0ba611ccc578f5286923050c18f8e2bbc2bef",
+      "blob_sha": "763f612134e18bb57407ce5d5b73ff570202eac8",
       "chunk_index": 2,
-      "chunk_symbol_hash": "dcdd6fff80f43be87b655d2311d6c68b4936fd1915b139031656211f6f6bd2a2",
+      "chunk_symbol_hash": "587fae55634903fc6a159ca2558d31c0851eac39648e66b05fec13aae7e6edbd",
       "path": "nasdaq-xray/canonical_current_resolver_chunk_0002.json",
       "symbol_count": 100
     },
     {
-      "blob_sha": "54d7a4f97365dd3a9f15002beacef4c13f7f0cc0",
+      "blob_sha": "5a77bf7e710ec53f3e505b76a4707122ae75b08b",
       "chunk_index": 3,
-      "chunk_symbol_hash": "a86f5dc706c874a25af447fd82bfdc20c94ae9dd0486c4ba25a4f4e678e87904",
+      "chunk_symbol_hash": "573121b509973be1469a5626e1b3864bf832bfe648038a38c46449c7e81ff506",
       "path": "nasdaq-xray/canonical_current_resolver_chunk_0003.json",
       "symbol_count": 100
     },
     {
-      "blob_sha": "143e476500281d0023178e5638cf23633bf146d5",
+      "blob_sha": "6a53ea813845440371aa905e375bff44a09b775a",
       "chunk_index": 4,
-      "chunk_symbol_hash": "3e201d93889fbb7aa569fc631edb559a3243a9ebf8ac6e200b9f790328ffd61b",
+      "chunk_symbol_hash": "9981b3ab370937f11570f447cc997159b4e9679b2e30206ea4c218b501817888",
       "path": "nasdaq-xray/canonical_current_resolver_chunk_0004.json",
       "symbol_count": 100
     },
     {
-      "blob_sha": "abc1e9e27684af1d03e6d033a648b1fca9565454",
+      "blob_sha": "6b15ce506c994979c60bf610038fa402c4ef281b",
       "chunk_index": 5,
-      "chunk_symbol_hash": "e1403ec2fe266f88e8c284cef2cee6b100e4504aba5c5e24e0b9dc9ecd08ca59",
+      "chunk_symbol_hash": "df380c024c80f3174beccf6d7a6cae3384ada5fc2030dee46bc406c2d40b84fe",
       "path": "nasdaq-xray/canonical_current_resolver_chunk_0005.json",
       "symbol_count": 100
     },
     {
-      "blob_sha": "97c7f0eb24875f9e8b755ceb368721a4d7992e44",
+      "blob_sha": "5765356b824e7c3e5166f451770f6eacccd95a9a",
       "chunk_index": 6,
-      "chunk_symbol_hash": "ce743d4eaea61d99cfc33253d8bc0d7b9f6762f5c1b832e7d83932875ed7cbcb",
+      "chunk_symbol_hash": "1e842a54aeab6385c707232c1ffe5688173887c2e6cb82c4109ff10bc2cf61b2",
       "path": "nasdaq-xray/canonical_current_resolver_chunk_0006.json",
-      "symbol_count": 32
+      "symbol_count": 8
     }
   ],
   "compact_authority": {
-    "asof_et": "2026-12-07",
+    "asof_et": "2026-12-08",
     "compiled_policy_blob_sha": "16c50cc8f887a5234a4be23862d7c8d0e564b0ac",
     "compiled_policy_hash": "68684c130849016dd5148c1afdaa888766dc8070506af892420e493629a92fa4",
     "compiled_policy_version": "C4.17",
     "execution": "NONE",
     "expected30": [
-      "2026-10-26",
       "2026-10-27",
       "2026-10-28",
       "2026-10-29",
@@ -82,7 +81,8 @@
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-08"
     ],
     "global_asof_sentinel_fast_fail": false,
     "master_unknown_count": 43,
@@ -97,13 +97,13 @@
       "dv30": ">=50000000 exact30 median",
       "price": ">=5"
     },
-    "price_unknown_count": 532,
-    "price_unknown_hash": "7096bb013bd78a599802767a53e3168aeb14091b1fc25a8621a3922d4376035c",
+    "price_unknown_count": 508,
+    "price_unknown_hash": "5908a21da50e22dd75732f912554a981ea53a511f6d694826172a14f9b6d589d",
     "real_money": "NO-GO",
-    "request_blob_sha": "b318cf9f69b94a51f655005cb9ee8ea7cec77e7c",
+    "request_blob_sha": "6c1f770dd84aa1a706ee12fb35788d45bc4cc455",
     "request_path": "nasdaq-xray/canonical_current_resolver_request.json",
-    "resolver_symbol_count": 532,
-    "resolver_symbol_hash": "7096bb013bd78a599802767a53e3168aeb14091b1fc25a8621a3922d4376035c",
+    "resolver_symbol_count": 508,
+    "resolver_symbol_hash": "5908a21da50e22dd75732f912554a981ea53a511f6d694826172a14f9b6d589d",
     "schema": "XRAY_RESOLVER_COMPACT_INPUT_AUTHORITY_V1",
     "settlement_required": true,
     "settlement_symbols": [
@@ -111,14 +111,14 @@
       "NVDA",
       "MSFT"
     ],
-    "source_master_blob_sha": "cb27fbacc12060d555a3730b2e14beb45a23b982",
+    "source_master_blob_sha": "b9adbfe0b11832780c5be2b28b940ddf7aca18b8",
     "source_master_path": "nasdaq-xray/canonical_current_master_manifest.json",
-    "source_price_blob_sha": "05b3ff3a6be8bac52021aa6da16b24ff62e19421",
+    "source_price_blob_sha": "e82255d0223ba84b33d2612f259bf16684c5f599",
     "source_price_counts": {
-      "FAIL_DV30": 1229,
-      "FAIL_PRICE": 1413,
-      "FAIL_PRICE_NO_ASOF_BAR": 9,
-      "UNKNOWN": 532
+      "FAIL_DV30": 1249,
+      "FAIL_PRICE": 1424,
+      "FAIL_PRICE_NO_ASOF_BAR": 1,
+      "UNKNOWN": 508
     },
     "source_price_pass_count": 0,
     "source_price_pass_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -131,13 +131,13 @@
   "compiled_policy_version": "C4.17",
   "coverage_complete": true,
   "execution": "NONE",
-  "queue_hash": "87780e0a5ee644287f9f04e05a2f9860b4949e8fb40465a8f5950c934aa17d53",
+  "queue_hash": "a2c0c421d22286a9b4e4d93cde28663a7a13f9cfeccd478415f870b9998e1e40",
   "real_money": "NO-GO",
-  "request_blob_sha": "b318cf9f69b94a51f655005cb9ee8ea7cec77e7c",
+  "request_blob_sha": "6c1f770dd84aa1a706ee12fb35788d45bc4cc455",
   "request_path": "nasdaq-xray/canonical_current_resolver_request.json",
   "schema": "XRAY_RESOLVER_REQUEST_CHUNK_MANIFEST_V1",
-  "symbol_count": 532,
-  "symbol_hash": "7096bb013bd78a599802767a53e3168aeb14091b1fc25a8621a3922d4376035c",
+  "symbol_count": 508,
+  "symbol_hash": "5908a21da50e22dd75732f912554a981ea53a511f6d694826172a14f9b6d589d",
   "task_id": "6a825366222081918997094d76e6ae46",
   "unknown_never_pass": true
 }
