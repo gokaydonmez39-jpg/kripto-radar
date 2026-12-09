@@ -3,7 +3,6 @@
   "authority": "NASDAQTRADER_OFFICIAL_SAFETY_AND_PIT_SUPPORT",
   "candidate_safety": {
     "active_halt_symbols": [
-      "ACRV",
       "BBAI.W",
       "EFTY",
       "HCHL",
@@ -54,7 +53,6 @@
       "WBD"
     ],
     "veto_symbols": [
-      "ACRV",
       "ARBEW",
       "BBAI.W",
       "BBBYW",
@@ -101,7 +99,7 @@
     ]
   },
   "execution": "NONE",
-  "generated_at_utc": "2026-12-09T21:36:52.114518+00:00",
+  "generated_at_utc": "2026-12-09T21:43:24.686698+00:00",
   "real_money": "NO-GO",
   "rules": {
     "halt_poll_min_seconds": 60,
@@ -794,9 +792,8 @@
       "url": "https://www.nasdaqtrader.com/rss.aspx?feed=systemstatus&subject=SELFHELP"
     },
     "trade_halts": {
-      "active_halt_count": 15,
+      "active_halt_count": 14,
       "active_halt_symbols": [
-        "ACRV",
         "BBAI.W",
         "EFTY",
         "HCHL",
@@ -822,11 +819,11 @@
           "IssueSymbol": "ACRV",
           "Market": "NASDAQ",
           "PauseThresholdPrice": "",
-          "ReasonCode": "T2",
-          "ResumptionDate": "",
-          "ResumptionQuoteTime": "",
-          "ResumptionTradeTime": "",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/09/2026                    </td><td valign=\"top\">16:16:43.990</td><td valign=\"top\">ACRV</td><td valign=\"top\">Acrivon Therapeutics, Inc.</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T2</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "ReasonCode": "T3",
+          "ResumptionDate": "12/09/2026",
+          "ResumptionQuoteTime": "16:55:00",
+          "ResumptionTradeTime": "17:00:00",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/09/2026                    </td><td valign=\"top\">16:16:43.990</td><td valign=\"top\">ACRV</td><td valign=\"top\">Acrivon Therapeutics, Inc.</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T3</td><td valign=\"top\"></td><td valign=\"top\">12/09/2026                    </td><td valign=\"top\">16:55:00                      </td><td valign=\"top\">17:00:00                      </td></tr></table>",
           "pubDate": "Wed, 09 Dec 2026 05:00:00 GMT",
           "title": "ACRV"
         },
