@@ -239,6 +239,7 @@ def audit(asof, symbols, daily, weeks, source_blob, fetch, now):
         else:
             consecutive_failures = 0
             for symbol in subset:
+                row_invalid_reason_code = None
                 try:
                     status, count = classify(data[symbol], daily, weeks, asof)
                     need(type(status) is str and
@@ -254,12 +255,22 @@ def audit(asof, symbols, daily, weeks, source_blob, fetch, now):
                         "NO_BAR",
                     }
                     if status not in allowed:
+                        # Only fixed classification labels; never raw rows or exception text.
+                        row_invalid_reason_code = status if status in {
+                            "BAD_PROVIDER_ROWS", "MALFORMED_BAR", "NONFINITE_OHLCV",
+                            "INVALID_OHLCV_OR_ZERO_VOLUME", "DUPLICATE_SESSION",
+                            "FUTURE_LOOKAHEAD", "NON_OFFICIAL_SESSION",
+                            "TIMESTAMP_OR_OHLCV_PARSE_ERROR",
+                        } else "UNRECOGNIZED_CLASSIFIER_STATUS"
                         status, count = "UNKNOWN_SOURCE_ROW_INVALID", 0
                 except (RuntimeError, ValueError, TypeError, KeyError, IndexError):
+                    row_invalid_reason_code = "CLASSIFIER_EXCEPTION_OR_SCHEMA"
                     status, count = "UNKNOWN_SOURCE_ROW_INVALID", 0
                 result[symbol] = {"source_availability": status,
                                   "observed_official_session_count": count,
                                   "canonical_primary": False}
+                if row_invalid_reason_code is not None:
+                    result[symbol]["row_invalid_reason_code"] = row_invalid_reason_code
                 observed += int(status != "UNKNOWN_SOURCE_ROW_INVALID")
         del data
     report["observations"] = result
