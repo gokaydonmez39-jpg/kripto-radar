@@ -1,13 +1,13 @@
 {
-  "asof_et": "2026-12-10",
+  "asof_et": "2026-12-11",
   "asof_identity_proof": {
-    "blob_sha": "43d537757cb6565844a75ad134c99f2dd7741343",
+    "blob_sha": "f3b4049a96208d69733fc7106a030a33356cb6c1",
     "counts": {
       "operating_overrides": 1,
       "remove_from_asof": 0,
       "restore_to_asof": 0
     },
-    "path": "nasdaq-xray/master_asof_identity_proof_20261210.json"
+    "path": "nasdaq-xray/master_asof_identity_proof_20261211.json"
   },
   "completion_proof": {
     "asof_identity_proof_binding": true,
@@ -29,18 +29,18 @@
   },
   "counts": {
     "PASS_IDENTITY": 3181,
-    "UNKNOWN_IDENTITY": 51
+    "UNKNOWN_IDENTITY": 65
   },
   "execution": "NONE",
-  "explicit_excluded_count": 2370,
-  "explicit_excluded_hash": "e21147afb6ead262cd907bacecca9addf541c173c610703a72ec4e67b4b12222",
+  "explicit_excluded_count": 2358,
+  "explicit_excluded_hash": "7c14839fa4db4f5f6ea4a1afc4e391d46610e7e524d93c3ae5cf2acda20af4c7",
   "explicit_excluded_reason_counts": {
     "DEBT": 55,
-    "ETF": 1311,
+    "ETF": 1313,
     "FUND": 32,
     "PREFERRED": 103,
     "RIGHT": 101,
-    "SPAC_BLANK_CHECK": 157,
+    "SPAC_BLANK_CHECK": 143,
     "TEST_ISSUE": 8,
     "UNIT": 250,
     "WARRANT": 351,
@@ -57,7 +57,7 @@
   "identity_authority": "NASDAQTRADER_EXPLICIT_TYPE_FILTER_V6_ASOF_IDENTITY_AND_SPAC_PROOF_AT_MASTER",
   "identity_partition_policy": "MASTER_SPAC_OFFICIAL_BLANK_EXCLUDE_V4_EXACT_ASOF_SNAPSHOT_GUARD",
   "identity_ruleset": "V6_ASOF_IDENTITY_AND_SPAC_PROOF_AT_MASTER",
-  "official_footer": "File Creation Time: 1210202621:31|||||||",
+  "official_footer": "File Creation Time: 1211202617:01|||||||",
   "pass_count": 3181,
   "pass_hash": "e0f0f4f1d417cc50e7efeaf58f3828b16b188f3284cd39e311c442f9e08abde1",
   "pass_symbols": [
@@ -3248,23 +3248,32 @@
   "queue_hash": "e0f0f4f1d417cc50e7efeaf58f3828b16b188f3284cd39e311c442f9e08abde1",
   "queue_total": 3181,
   "queue_unique": 3181,
-  "raw_identity_total": 3232,
+  "raw_identity_total": 3246,
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_CURRENT_MASTER_MANIFEST_V1",
   "sec_spac_proof": {
-    "blob_sha": "bfdd6b30992b2146706a9d66ff7e461fd5e88932",
-    "count": 505,
-    "path": "nasdaq-xray/master_sec_spac_proof_20261210.json",
-    "symbol_hash": "5d8f7ff35eaa581fd7068d78c3140c5e0991272dcbef1be359457e50e70475bd"
+    "blob_sha": "8d5897d6b79769b6df3d2dd1ebd49041795b9e89",
+    "count": 479,
+    "path": "nasdaq-xray/master_sec_spac_proof_20261211.json",
+    "symbol_hash": "93340f1c8f4742a2c4011b9371d861ec267e5256034d120f830f024827b89cf0"
   },
-  "source_state_blob_sha": "b8bed7ee2de56501c780a0be8999e821edbd9c85",
-  "source_state_hash": "52a657a4f7eb73510ba71a3f84e632f7d8751dcf8a521ef686dca000abaf2343",
+  "source_state_blob_sha": "b12cff739e266a85624ccdcdff2bffd0ae6c55c9",
+  "source_state_hash": "18cd955ed4bfd8013794dba9b4834c5a05fbfdd5f2fc201401cdea5c5b6b1a5b",
   "source_state_path": "nasdaq-xray/canonical_current_full_state.json",
   "status": "PARTIAL_UNKNOWN",
   "status_semantics": "IDENTITY_PARTITION_EXACT_WITH_UNKNOWN",
   "task_id": "6a825366222081918997094d76e6ae46",
-  "unknown_count": 51,
+  "unknown_count": 65,
   "unknown_detail": {
+    "AACI": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Armada Acquisition Corp. III - Class A Ordinary Share",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
     "AACO": {
       "exact_sec_spac_proof": false,
       "official_blank_checks_proof": false,
@@ -3280,6 +3289,15 @@
       "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
       "same_asof_nasdaq_industry": "",
       "security_name": "Averin Capital Acquisition Corp. - Class A Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
+    "ACGC": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "ACP Holdings Acquisition Corp. - Class A Ordinary Shares",
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
@@ -3346,6 +3364,24 @@
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
+    "BLUW": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Blue Water Acquisition Corp. III - Class A Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
+    "BPAC": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Blueport Acquisition Ltd - Class A Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
     "BSAA": {
       "exact_sec_spac_proof": false,
       "official_blank_checks_proof": false,
@@ -3388,6 +3424,15 @@
       "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
       "same_asof_nasdaq_industry": "",
       "security_name": "Chenghe Acquisition III Co. - Class A Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
+    "CRAN": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Crane Harbor Acquisition Corp. II - Class A Ordinary Shares",
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
@@ -3442,6 +3487,15 @@
       "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
       "same_asof_nasdaq_industry": "",
       "security_name": "Emmis Acquisition Corp. - Class A Ordinary Share",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
+    "EVOX": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Evolution Global Acquisition Corp - Class A Ordinary Shares",
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
@@ -3553,6 +3607,15 @@
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
+    "IDAC": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Iron Dome Acquisition I Corp. - Class A Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
     "IGAC": {
       "exact_sec_spac_proof": false,
       "official_blank_checks_proof": false,
@@ -3571,6 +3634,15 @@
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
+    "LFAC": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Leapfrog Acquisition Corporation - Class A Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
     "LPAA": {
       "exact_sec_spac_proof": false,
       "official_blank_checks_proof": false,
@@ -3586,6 +3658,15 @@
       "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
       "same_asof_nasdaq_industry": "",
       "security_name": "Yorkville Acquisition Corp. - Class A Ordinary Share",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
+    "MKLY": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "McKinley Acquisition Corporation - Class A Ordinary Shares",
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
@@ -3625,6 +3706,15 @@
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
+    "PLCI": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Pelican Acquisition II Corporation - Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
     "PLMK": {
       "exact_sec_spac_proof": false,
       "official_blank_checks_proof": false,
@@ -3658,6 +3748,15 @@
       "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
       "same_asof_nasdaq_industry": "",
       "security_name": "Siddhi Acquisition Corp - Class A Common stock",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
+    "SSAC": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "SPACSphere Acquisition Corp. - Class A Ordinary Shares",
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
@@ -3697,12 +3796,39 @@
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
+    "TAVI": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Tavia Acquisition Corp. - Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
+    "TCGX": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "TCGX Acquisition Corp. - Class A Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
     "TCXB": {
       "exact_sec_spac_proof": false,
       "official_blank_checks_proof": false,
       "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
       "same_asof_nasdaq_industry": "",
       "security_name": "TCGX Acquisition Corp. II - Class A Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
+    "WLII": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Willow Lane Acquisition Corp. II - Class A Ordinary Shares",
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
@@ -3727,8 +3853,10 @@
   },
   "unknown_never_pass": true,
   "unknown_symbols": [
+    "AACI",
     "AACO",
     "ACAA",
+    "ACGC",
     "AMAC",
     "AMAN",
     "ARTC",
@@ -3736,17 +3864,21 @@
     "BHAI",
     "BID",
     "BLRK",
+    "BLUW",
+    "BPAC",
     "BSAA",
     "CAPN",
     "CAQ",
     "CCII",
     "CHEC",
+    "CRAN",
     "CXII",
     "DAAQ",
     "DBCA",
     "DSAC",
     "DTSQ",
     "EMIS",
+    "EVOX",
     "EWAV",
     "FACT",
     "FDGX",
@@ -3759,23 +3891,31 @@
     "GUAC",
     "HCAC",
     "IBAC",
+    "IDAC",
     "IGAC",
     "INAC",
+    "LFAC",
     "LPAA",
     "MCGA",
+    "MKLY",
     "MLAA",
     "NBRG",
     "OYSE",
     "PAAC",
+    "PLCI",
     "PLMK",
     "RDAC",
     "SAAQ",
     "SDHI",
+    "SSAC",
     "SVAQ",
     "SVIV",
     "SZZL",
     "TACH",
+    "TAVI",
+    "TCGX",
     "TCXB",
+    "WLII",
     "WSTN",
     "WTG"
   ]
