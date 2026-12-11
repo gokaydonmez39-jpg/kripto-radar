@@ -3417,7 +3417,7 @@
     "unknown_never_pass": true,
     "watchlist_digest": "93725c7a92b46208b8976ad083c4f3b940b2ebf5f512111ae3866d7ac7f6e751"
   },
-  "cursor": 3183,
+  "cursor": 3181,
   "downstream_invalidation": {
     "deep_pre_r1_shadow.json": {
       "asof_et": "2026-12-10",
@@ -3455,21 +3455,21 @@
   "history_unknown_reason_counts": {
     "ASOF_BAR_MISSING_NOT_SHORT_HISTORY_PROOF": 39,
     "EXACT30_SESSIONS_INCOMPLETE": 3,
-    "SHORT_HISTORY_REQUIRES_INDEPENDENT_PROOF": 137,
+    "SHORT_HISTORY_REQUIRES_INDEPENDENT_PROOF": 136,
     "STATIC_UNKNOWN_OTHER": 28
   },
   "late_asof_canary_probes_this_run": 0,
   "pending_late_asof_recheck": 0,
   "pending_retry": 0,
-  "queue_hash": "657adc750ead3792b5ccf5cd41539fc2f08b30d3a8fcb3c41d0e7632115233f4",
-  "queue_total": 3183,
+  "queue_hash": "e0f0f4f1d417cc50e7efeaf58f3828b16b188f3284cd39e311c442f9e08abde1",
+  "queue_total": 3181,
   "real_money": "NO-GO",
   "schema": "XRAY_ORCHESTRATOR_V1",
   "status": "PARTIAL_HISTORY",
   "task_id": "6a825366222081918997094d76e6ae46",
-  "unknown_count": 207,
+  "unknown_count": 206,
   "unknown_reason_partition_exact": true,
-  "updated_at_utc": "2026-12-11T03:30:48.827856+00:00",
+  "updated_at_utc": "2026-12-11T03:47:43.192893+00:00",
   "watch_radar": {
     "alert_semantics": "RESEARCH_WATCH_NOT_AL_OR_REGISTERED_R92",
     "all_eligible_candidates_tracked": true,
