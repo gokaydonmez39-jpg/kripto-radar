@@ -1,13 +1,13 @@
 {
-  "asof_et": "2026-12-09",
+  "asof_et": "2026-12-10",
   "asof_identity_proof": {
-    "blob_sha": "1b265c5f1aa38a47e2f0155570e904aca31dc522",
+    "blob_sha": "3e8dddf803c0107af85b1b5451009db3ed5c9a2c",
     "counts": {
       "operating_overrides": 2,
       "remove_from_asof": 0,
       "restore_to_asof": 0
     },
-    "path": "nasdaq-xray/master_asof_identity_proof_20261209.json"
+    "path": "nasdaq-xray/master_asof_identity_proof_20261210.json"
   },
   "completion_proof": {
     "asof_identity_proof_binding": true,
@@ -28,19 +28,19 @@
     "security_names_exact": true
   },
   "counts": {
-    "PASS_IDENTITY": 3183,
-    "UNKNOWN_IDENTITY": 46
+    "PASS_IDENTITY": 3182,
+    "UNKNOWN_IDENTITY": 52
   },
   "execution": "NONE",
-  "explicit_excluded_count": 2373,
-  "explicit_excluded_hash": "f0db6d67f08ab98c9689f3b48e10a2364bc45850ca3e5d7cee1543f531495558",
+  "explicit_excluded_count": 2372,
+  "explicit_excluded_hash": "b51f53e523402b5686511ac0a0bbddfb10a611f5980b5b9590ffacb901e0f918",
   "explicit_excluded_reason_counts": {
     "DEBT": 55,
-    "ETF": 1306,
+    "ETF": 1311,
     "FUND": 32,
     "PREFERRED": 103,
     "RIGHT": 102,
-    "SPAC_BLANK_CHECK": 163,
+    "SPAC_BLANK_CHECK": 157,
     "TEST_ISSUE": 8,
     "UNIT": 251,
     "WARRANT": 351,
@@ -48,18 +48,18 @@
   },
   "history_price_state_diagnostic_only": {
     "source_counts": {
-      "UNKNOWN_STATIC": 3183
+      "UNKNOWN_STATIC": 3182
     },
     "source_pending_retry": 0,
     "source_status": "IDENTITY_READY_MARKET_GATES_DEFERRED",
-    "source_unknown_count": 3183
+    "source_unknown_count": 3182
   },
   "identity_authority": "NASDAQTRADER_EXPLICIT_TYPE_FILTER_V6_ASOF_IDENTITY_AND_SPAC_PROOF_AT_MASTER",
   "identity_partition_policy": "MASTER_SPAC_OFFICIAL_BLANK_EXCLUDE_V4_EXACT_ASOF_SNAPSHOT_GUARD",
   "identity_ruleset": "V6_ASOF_IDENTITY_AND_SPAC_PROOF_AT_MASTER",
-  "official_footer": "File Creation Time: 1209202615:41|||||||",
-  "pass_count": 3183,
-  "pass_hash": "31779e1642b20467643c82b1fef9f12ce1b9a7ca0b5aa08cedaeece443199423",
+  "official_footer": "File Creation Time: 1210202618:01|||||||",
+  "pass_count": 3182,
+  "pass_hash": "6cabdc768b3689047c005e1d0127943ddcc5e3093d5ae3cbc8a33553189a346b",
   "pass_symbols": [
     "AACG",
     "AAL",
@@ -255,6 +255,7 @@
     "ANT",
     "ANTA",
     "ANTX",
+    "AOMC",
     "AOSL",
     "AOUT",
     "APA",
@@ -1972,6 +1973,7 @@
     "MZTI",
     "NA",
     "NAAS",
+    "NACB",
     "NAGE",
     "NAII",
     "NAKA",
@@ -2157,7 +2159,6 @@
     "OMCL",
     "OMDA",
     "OMER",
-    "OMEX",
     "OMSE",
     "OMSW",
     "ON",
@@ -2524,7 +2525,6 @@
     "RPAY",
     "RPD",
     "RPGL",
-    "RPID",
     "RPRX",
     "RR",
     "RRBI",
@@ -2839,7 +2839,6 @@
     "TENX",
     "TER",
     "TFSL",
-    "TGHL",
     "TGTX",
     "TH",
     "THCH",
@@ -3247,26 +3246,35 @@
   ],
   "pending_retry": 0,
   "phase": "MASTER_IDENTITY",
-  "queue_hash": "31779e1642b20467643c82b1fef9f12ce1b9a7ca0b5aa08cedaeece443199423",
-  "queue_total": 3183,
-  "queue_unique": 3183,
-  "raw_identity_total": 3229,
+  "queue_hash": "6cabdc768b3689047c005e1d0127943ddcc5e3093d5ae3cbc8a33553189a346b",
+  "queue_total": 3182,
+  "queue_unique": 3182,
+  "raw_identity_total": 3234,
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_CURRENT_MASTER_MANIFEST_V1",
   "sec_spac_proof": {
-    "blob_sha": "dafa5ee41868da52385db3b2d4e1fe6f70b4ce25",
-    "count": 517,
-    "path": "nasdaq-xray/master_sec_spac_proof_20261209.json",
-    "symbol_hash": "d901d97d871d082c09f23ab9e3cf9da18208fa0bdb834019ef6556fc1ebb85b4"
+    "blob_sha": "428111d53f2966f1b79a89f05b8fb6c9506afab5",
+    "count": 505,
+    "path": "nasdaq-xray/master_sec_spac_proof_20261210.json",
+    "symbol_hash": "5d8f7ff35eaa581fd7068d78c3140c5e0991272dcbef1be359457e50e70475bd"
   },
-  "source_state_blob_sha": "0eef26ffb67e838d36adbb59284714977e6e6978",
-  "source_state_hash": "abb9ec06fb4792506573d2caf6739305d828f76c45b67e5d98345458ce7b978d",
+  "source_state_blob_sha": "72b6b5c7b22c69b2f8b2379eb8b53ad679df9c43",
+  "source_state_hash": "afa8c37b70568231af21b706fd15926a628dec17a48f2dd9f13c57dfa951cc99",
   "source_state_path": "nasdaq-xray/canonical_current_full_state.json",
   "status": "PARTIAL_UNKNOWN",
   "status_semantics": "IDENTITY_PARTITION_EXACT_WITH_UNKNOWN",
   "task_id": "6a825366222081918997094d76e6ae46",
-  "unknown_count": 46,
+  "unknown_count": 52,
   "unknown_detail": {
+    "AACO": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Abony Acquisition Corp. I - Class A Ordinary Share",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
     "ACAA": {
       "exact_sec_spac_proof": false,
       "official_blank_checks_proof": false,
@@ -3366,6 +3374,24 @@
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
+    "CAQ": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Cambridge Acquisition Corp. - Class A Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
+    "CCII": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Cohen Circle Acquisition Corp. II - Class A Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
     "CHEC": {
       "exact_sec_spac_proof": false,
       "official_blank_checks_proof": false,
@@ -3399,6 +3425,15 @@
       "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
       "same_asof_nasdaq_industry": "",
       "security_name": "D. Boral Acquisition I Corp. - Class A Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
+    "DSAC": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Daedalus Special Acquisition Corp. - Class A Ordinary Shares",
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
@@ -3564,6 +3599,15 @@
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
+    "MLAA": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Mountain Lake Acquisition Corp. II - Class A Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
     "NBRG": {
       "exact_sec_spac_proof": false,
       "official_blank_checks_proof": false,
@@ -3579,6 +3623,15 @@
       "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
       "same_asof_nasdaq_industry": "",
       "security_name": "Oyster Enterprises II Acquisition Corp - Class A Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
+    "PAAC": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Proem Acquisition Corp I - Ordinary Shares",
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
@@ -3684,6 +3737,7 @@
   },
   "unknown_never_pass": true,
   "unknown_symbols": [
+    "AACO",
     "ACAA",
     "ALIS",
     "AMAC",
@@ -3695,10 +3749,13 @@
     "BLRK",
     "BSAA",
     "CAPN",
+    "CAQ",
+    "CCII",
     "CHEC",
     "CXII",
     "DAAQ",
     "DBCA",
+    "DSAC",
     "DTSQ",
     "EMIS",
     "EWAV",
@@ -3717,8 +3774,10 @@
     "INAC",
     "LPAA",
     "MCGA",
+    "MLAA",
     "NBRG",
     "OYSE",
+    "PAAC",
     "PLMK",
     "RDAC",
     "SAAQ",

@@ -1,23 +1,23 @@
 {
-  "asof_et": "2026-12-09",
+  "asof_et": "2026-12-10",
   "by_reason": {
-    "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY": 3183
+    "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY": 3182
   },
   "by_status": {
-    "UNKNOWN_STATIC": 3183
+    "UNKNOWN_STATIC": 3182
   },
   "execution": "NONE",
-  "official_footer": "File Creation Time: 1209202615:41|||||||",
+  "official_footer": "File Creation Time: 1210202618:01|||||||",
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_UNKNOWN_MANIFEST_V2",
   "source_counts": {
-    "UNKNOWN_STATIC": 3183
+    "UNKNOWN_STATIC": 3182
   },
-  "source_queue_hash": "31779e1642b20467643c82b1fef9f12ce1b9a7ca0b5aa08cedaeece443199423",
-  "source_state_hash": "abb9ec06fb4792506573d2caf6739305d828f76c45b67e5d98345458ce7b978d",
-  "source_unknown_count": 3183,
+  "source_queue_hash": "6cabdc768b3689047c005e1d0127943ddcc5e3093d5ae3cbc8a33553189a346b",
+  "source_state_hash": "afa8c37b70568231af21b706fd15926a628dec17a48f2dd9f13c57dfa951cc99",
+  "source_unknown_count": 3182,
   "task_id": "6a825366222081918997094d76e6ae46",
-  "unknown_count": 3183,
+  "unknown_count": 3182,
   "unknowns": {
     "AACG": {
       "attempts": 0,
@@ -3509,6 +3509,24 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "AN2 Therapeutics, Inc. - Common Stock",
+      "status": "UNKNOWN_STATIC"
+    },
+    "AOMC": {
+      "attempts": 0,
+      "discovery": {
+        "country": null,
+        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
+        "industry": null,
+        "screener_market_cap": null,
+        "screener_price": null,
+        "screener_volume": null,
+        "sector": null
+      },
+      "info": {
+        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
+        "source": "MASTER_IDENTITY_ONLY_MODE"
+      },
+      "security_name": "American Ocean Minerals Corporation - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
     "AOSL": {
@@ -34417,6 +34435,24 @@
       "security_name": "NaaS Technology Inc. - American Depositary Shares",
       "status": "UNKNOWN_STATIC"
     },
+    "NACB": {
+      "attempts": 0,
+      "discovery": {
+        "country": null,
+        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
+        "industry": null,
+        "screener_market_cap": null,
+        "screener_price": null,
+        "screener_volume": null,
+        "sector": null
+      },
+      "info": {
+        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
+        "source": "MASTER_IDENTITY_ONLY_MODE"
+      },
+      "security_name": "National Capital Bancorp, Inc. - Common Stock",
+      "status": "UNKNOWN_STATIC"
+    },
     "NAGE": {
       "attempts": 0,
       "discovery": {
@@ -37745,24 +37781,6 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "Omeros Corporation - Common Stock",
-      "status": "UNKNOWN_STATIC"
-    },
-    "OMEX": {
-      "attempts": 0,
-      "discovery": {
-        "country": null,
-        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
-        "industry": null,
-        "screener_market_cap": null,
-        "screener_price": null,
-        "screener_volume": null,
-        "sector": null
-      },
-      "info": {
-        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
-        "source": "MASTER_IDENTITY_ONLY_MODE"
-      },
-      "security_name": "Odyssey Marine Exploration, Inc. - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
     "OMSE": {
@@ -44353,24 +44371,6 @@
       "security_name": "Republic Power Group Limited - Class A Ordinary Shares",
       "status": "UNKNOWN_STATIC"
     },
-    "RPID": {
-      "attempts": 0,
-      "discovery": {
-        "country": null,
-        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
-        "industry": null,
-        "screener_market_cap": null,
-        "screener_price": null,
-        "screener_volume": null,
-        "sector": null
-      },
-      "info": {
-        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
-        "source": "MASTER_IDENTITY_ONLY_MODE"
-      },
-      "security_name": "Rapid Micro Biosystems, Inc. - Class A Common Stock",
-      "status": "UNKNOWN_STATIC"
-    },
     "RPRX": {
       "attempts": 0,
       "discovery": {
@@ -50021,24 +50021,6 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "TFS Financial Corporation - Common Stock",
-      "status": "UNKNOWN_STATIC"
-    },
-    "TGHL": {
-      "attempts": 0,
-      "discovery": {
-        "country": null,
-        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
-        "industry": null,
-        "screener_market_cap": null,
-        "screener_price": null,
-        "screener_volume": null,
-        "sector": null
-      },
-      "info": {
-        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
-        "source": "MASTER_IDENTITY_ONLY_MODE"
-      },
-      "security_name": "The GrowHub Limited - Class A Ordinary Shares",
       "status": "UNKNOWN_STATIC"
     },
     "TGTX": {
