@@ -1,23 +1,23 @@
 {
   "asof_et": "2026-12-10",
   "by_reason": {
-    "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY": 3183
+    "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY": 3181
   },
   "by_status": {
-    "UNKNOWN_STATIC": 3183
+    "UNKNOWN_STATIC": 3181
   },
   "execution": "NONE",
-  "official_footer": "File Creation Time: 1210202620:41|||||||",
+  "official_footer": "File Creation Time: 1210202621:31|||||||",
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_UNKNOWN_MANIFEST_V2",
   "source_counts": {
-    "UNKNOWN_STATIC": 3183
+    "UNKNOWN_STATIC": 3181
   },
-  "source_queue_hash": "657adc750ead3792b5ccf5cd41539fc2f08b30d3a8fcb3c41d0e7632115233f4",
-  "source_state_hash": "ca0d22aba00e43567a06caa543e2683c5f1a615053e86ddc15e24e1a5ee4b78f",
-  "source_unknown_count": 3183,
+  "source_queue_hash": "e0f0f4f1d417cc50e7efeaf58f3828b16b188f3284cd39e311c442f9e08abde1",
+  "source_state_hash": "f3a5bb9ba13fb1f2e463475da9f965e1845c99aefe9b6efde7d455c3d036815a",
+  "source_unknown_count": 3181,
   "task_id": "6a825366222081918997094d76e6ae46",
-  "unknown_count": 3183,
+  "unknown_count": 3181,
   "unknowns": {
     "AACG": {
       "attempts": 0,
@@ -2393,24 +2393,6 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "Alignment Healthcare, Inc. - Common Stock",
-      "status": "UNKNOWN_STATIC"
-    },
-    "ALIS": {
-      "attempts": 0,
-      "discovery": {
-        "country": null,
-        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
-        "industry": null,
-        "screener_market_cap": null,
-        "screener_price": null,
-        "screener_volume": null,
-        "sector": null
-      },
-      "info": {
-        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
-        "source": "MASTER_IDENTITY_ONLY_MODE"
-      },
-      "security_name": "Goodvision AI Holding Limited - Class A Ordinary shares",
       "status": "UNKNOWN_STATIC"
     },
     "ALKS": {
@@ -22825,6 +22807,24 @@
       "security_name": "Fractyl Health, Inc. - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
+    "GVAI": {
+      "attempts": 0,
+      "discovery": {
+        "country": null,
+        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
+        "industry": null,
+        "screener_market_cap": null,
+        "screener_price": null,
+        "screener_volume": null,
+        "sector": null
+      },
+      "info": {
+        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
+        "source": "MASTER_IDENTITY_ONLY_MODE"
+      },
+      "security_name": "Goodvision AI Holding Limited - Class A Ordinary shares",
+      "status": "UNKNOWN_STATIC"
+    },
     "GVH": {
       "attempts": 0,
       "discovery": {
@@ -26405,24 +26405,6 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "Intrusion Inc. - Common Stock",
-      "status": "UNKNOWN_STATIC"
-    },
-    "INV": {
-      "attempts": 0,
-      "discovery": {
-        "country": null,
-        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
-        "industry": null,
-        "screener_market_cap": null,
-        "screener_price": null,
-        "screener_volume": null,
-        "sector": null
-      },
-      "info": {
-        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
-        "source": "MASTER_IDENTITY_ONLY_MODE"
-      },
-      "security_name": "Innventure, Inc. - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
     "INVA": {
@@ -43253,24 +43235,6 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "Chicago Atlantic Real Estate Finance, Inc. - Common Stock",
-      "status": "UNKNOWN_STATIC"
-    },
-    "REFR": {
-      "attempts": 0,
-      "discovery": {
-        "country": null,
-        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
-        "industry": null,
-        "screener_market_cap": null,
-        "screener_price": null,
-        "screener_volume": null,
-        "sector": null
-      },
-      "info": {
-        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
-        "source": "MASTER_IDENTITY_ONLY_MODE"
-      },
-      "security_name": "Research Frontiers Incorporated - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
     "REG": {
