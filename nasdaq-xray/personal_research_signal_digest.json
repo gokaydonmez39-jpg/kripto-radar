@@ -345,8 +345,8 @@
     "LAMR",
     "CHDN",
     "IRTC",
-    "TTEK",
     "SRRK",
+    "TTEK",
     "IESC",
     "CRUS",
     "SEZL",
@@ -718,16 +718,16 @@
   "research_setup_candidate_count": 0,
   "research_setup_candidate_symbols": [],
   "schema": "XRAY_PERSONAL_EOD_RESEARCH_DIGEST_V1",
-  "source_candidates_sha256": "2aa69cd21a71780c85880de6cb5a97c75535f22b48d3d110b528f3d1ec81636e",
+  "source_candidates_sha256": "ccb5ca028ea1cca8bd130553597f3e2b9c6b05de1a1656552ffbcbe014d0ba65",
   "source_confidence": {
     "grade": "LOW",
     "rationale": "Existing SINA price observations and calendar-bound formula audits; independent original RTH volume, split lineage, primary MC and event clearance unproven",
     "source_quality_not_probability": true
   },
   "source_epoch_blobs": {
-    "master": "1f213068588f73a2b7b4a1f785ab0e9096cb7915",
-    "price": "72e089e0742df6f18ea1706b1b403dcb7dd9e227",
-    "root": "25cf3028c6838a83fb8eac98d8c1519b0060668e"
+    "master": "599c692d6bdbf316686293cf9eb79b6418492896",
+    "price": "c2eead111e01323193308411543e33a0c63d6c63",
+    "root": "13dbe2620f7df0e45ac495ca7e8a5b919b955ee0"
   },
   "status": "PERSONAL_LIQUIDITY_WATCH_AND_REJECTED_TRIGGERS",
   "technical_evaluated_count": 462,
@@ -744,5 +744,5 @@
   },
   "unknown_never_pass": true,
   "watchlist_count": 465,
-  "watchlist_digest": "0dec8b017da4a5fb5c8e4def26691cdf6b7437c7dead6f21a9d7236a5c831971"
+  "watchlist_digest": "93725c7a92b46208b8976ad083c4f3b940b2ebf5f512111ae3866d7ac7f6e751"
 }
