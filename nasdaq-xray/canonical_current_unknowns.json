@@ -1,23 +1,23 @@
 {
   "asof_et": "2026-12-10",
   "by_reason": {
-    "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY": 3182
+    "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY": 3183
   },
   "by_status": {
-    "UNKNOWN_STATIC": 3182
+    "UNKNOWN_STATIC": 3183
   },
   "execution": "NONE",
-  "official_footer": "File Creation Time: 1210202618:01|||||||",
+  "official_footer": "File Creation Time: 1210202620:41|||||||",
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_UNKNOWN_MANIFEST_V2",
   "source_counts": {
-    "UNKNOWN_STATIC": 3182
+    "UNKNOWN_STATIC": 3183
   },
-  "source_queue_hash": "6cabdc768b3689047c005e1d0127943ddcc5e3093d5ae3cbc8a33553189a346b",
-  "source_state_hash": "afa8c37b70568231af21b706fd15926a628dec17a48f2dd9f13c57dfa951cc99",
-  "source_unknown_count": 3182,
+  "source_queue_hash": "657adc750ead3792b5ccf5cd41539fc2f08b30d3a8fcb3c41d0e7632115233f4",
+  "source_state_hash": "ca0d22aba00e43567a06caa543e2683c5f1a615053e86ddc15e24e1a5ee4b78f",
+  "source_unknown_count": 3183,
   "task_id": "6a825366222081918997094d76e6ae46",
-  "unknown_count": 3182,
+  "unknown_count": 3183,
   "unknowns": {
     "AACG": {
       "attempts": 0,
@@ -2393,6 +2393,24 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "Alignment Healthcare, Inc. - Common Stock",
+      "status": "UNKNOWN_STATIC"
+    },
+    "ALIS": {
+      "attempts": 0,
+      "discovery": {
+        "country": null,
+        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
+        "industry": null,
+        "screener_market_cap": null,
+        "screener_price": null,
+        "screener_volume": null,
+        "sector": null
+      },
+      "info": {
+        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
+        "source": "MASTER_IDENTITY_ONLY_MODE"
+      },
+      "security_name": "Goodvision AI Holding Limited - Class A Ordinary shares",
       "status": "UNKNOWN_STATIC"
     },
     "ALKS": {
@@ -44782,7 +44800,7 @@
         "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
-      "security_name": "Ruanyun Edai Technology Inc. - Ordinary shares",
+      "security_name": "Ruanyun Edai Technology Inc. - Class A Ordinary Shares",
       "status": "UNKNOWN_STATIC"
     },
     "RYM": {

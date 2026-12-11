@@ -1,7 +1,7 @@
 {
   "asof_et": "2026-12-10",
   "asof_identity_proof": {
-    "blob_sha": "3e8dddf803c0107af85b1b5451009db3ed5c9a2c",
+    "blob_sha": "b0d019c60e66d61484ea872d8eff92b3e788bd51",
     "counts": {
       "operating_overrides": 2,
       "remove_from_asof": 0,
@@ -28,8 +28,8 @@
     "security_names_exact": true
   },
   "counts": {
-    "PASS_IDENTITY": 3182,
-    "UNKNOWN_IDENTITY": 52
+    "PASS_IDENTITY": 3183,
+    "UNKNOWN_IDENTITY": 51
   },
   "execution": "NONE",
   "explicit_excluded_count": 2372,
@@ -48,18 +48,18 @@
   },
   "history_price_state_diagnostic_only": {
     "source_counts": {
-      "UNKNOWN_STATIC": 3182
+      "UNKNOWN_STATIC": 3183
     },
     "source_pending_retry": 0,
     "source_status": "IDENTITY_READY_MARKET_GATES_DEFERRED",
-    "source_unknown_count": 3182
+    "source_unknown_count": 3183
   },
   "identity_authority": "NASDAQTRADER_EXPLICIT_TYPE_FILTER_V6_ASOF_IDENTITY_AND_SPAC_PROOF_AT_MASTER",
   "identity_partition_policy": "MASTER_SPAC_OFFICIAL_BLANK_EXCLUDE_V4_EXACT_ASOF_SNAPSHOT_GUARD",
   "identity_ruleset": "V6_ASOF_IDENTITY_AND_SPAC_PROOF_AT_MASTER",
-  "official_footer": "File Creation Time: 1210202618:01|||||||",
-  "pass_count": 3182,
-  "pass_hash": "6cabdc768b3689047c005e1d0127943ddcc5e3093d5ae3cbc8a33553189a346b",
+  "official_footer": "File Creation Time: 1210202620:41|||||||",
+  "pass_count": 3183,
+  "pass_hash": "657adc750ead3792b5ccf5cd41539fc2f08b30d3a8fcb3c41d0e7632115233f4",
   "pass_symbols": [
     "AACG",
     "AAL",
@@ -193,6 +193,7 @@
     "ALGS",
     "ALGT",
     "ALHC",
+    "ALIS",
     "ALKS",
     "ALKT",
     "ALLO",
@@ -3246,25 +3247,25 @@
   ],
   "pending_retry": 0,
   "phase": "MASTER_IDENTITY",
-  "queue_hash": "6cabdc768b3689047c005e1d0127943ddcc5e3093d5ae3cbc8a33553189a346b",
-  "queue_total": 3182,
-  "queue_unique": 3182,
+  "queue_hash": "657adc750ead3792b5ccf5cd41539fc2f08b30d3a8fcb3c41d0e7632115233f4",
+  "queue_total": 3183,
+  "queue_unique": 3183,
   "raw_identity_total": 3234,
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_CURRENT_MASTER_MANIFEST_V1",
   "sec_spac_proof": {
-    "blob_sha": "428111d53f2966f1b79a89f05b8fb6c9506afab5",
+    "blob_sha": "dcdca6bd813982d3be9c451421b08e641dcab3b8",
     "count": 505,
     "path": "nasdaq-xray/master_sec_spac_proof_20261210.json",
     "symbol_hash": "5d8f7ff35eaa581fd7068d78c3140c5e0991272dcbef1be359457e50e70475bd"
   },
-  "source_state_blob_sha": "72b6b5c7b22c69b2f8b2379eb8b53ad679df9c43",
-  "source_state_hash": "afa8c37b70568231af21b706fd15926a628dec17a48f2dd9f13c57dfa951cc99",
+  "source_state_blob_sha": "f2e15354e037cec92805056c913c390eda37b09c",
+  "source_state_hash": "ca0d22aba00e43567a06caa543e2683c5f1a615053e86ddc15e24e1a5ee4b78f",
   "source_state_path": "nasdaq-xray/canonical_current_full_state.json",
   "status": "PARTIAL_UNKNOWN",
   "status_semantics": "IDENTITY_PARTITION_EXACT_WITH_UNKNOWN",
   "task_id": "6a825366222081918997094d76e6ae46",
-  "unknown_count": 52,
+  "unknown_count": 51,
   "unknown_detail": {
     "AACO": {
       "exact_sec_spac_proof": false,
@@ -3281,15 +3282,6 @@
       "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
       "same_asof_nasdaq_industry": "",
       "security_name": "Averin Capital Acquisition Corp. - Class A Ordinary Shares",
-      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
-      "unknown_never_pass": true
-    },
-    "ALIS": {
-      "exact_sec_spac_proof": false,
-      "official_blank_checks_proof": false,
-      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
-      "same_asof_nasdaq_industry": "",
-      "security_name": "Calisa Acquisition Corp - Ordinary shares",
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
@@ -3739,7 +3731,6 @@
   "unknown_symbols": [
     "AACO",
     "ACAA",
-    "ALIS",
     "AMAC",
     "AMAN",
     "ARTC",

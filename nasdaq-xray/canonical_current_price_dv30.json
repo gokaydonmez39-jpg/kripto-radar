@@ -140,6 +140,7 @@
     "ALGS",
     "ALGT",
     "ALHC",
+    "ALIS",
     "ALKS",
     "ALKT",
     "ALLO",
@@ -3203,7 +3204,7 @@
   "c417_rallies_primary_post_recovery_veto_count": 0,
   "c417_rallies_primary_post_recovery_veto_symbols": [],
   "counts": {
-    "FAIL_DV30": 1203,
+    "FAIL_DV30": 1204,
     "FAIL_PRICE": 1409,
     "FAIL_PRICE_NO_ASOF_BAR": 9,
     "UNKNOWN": 561
@@ -3264,7 +3265,7 @@
   "historical_halt_terminalized_symbols": [],
   "monotonic_legacy_pass_reuse_count": 0,
   "official_halt_guard_meta": {
-    "content_sha256": "29545d0765aa81e43f74cca1bedb01e6a1cbdf22eae2b73b37833cc300746188",
+    "content_sha256": "01bf343b1f3d6cc157b100d8405264a7de38111900f46eeafea5ee3fbebe76fd",
     "path": "/home/runner/work/kripto-radar/kripto-radar/nasdaq-xray/canonical_official_source_guard.json",
     "source_status": "PASS",
     "status": "PASS"
@@ -3307,7 +3308,7 @@
   "policy_replay_symbols": [],
   "real_money": "NO-GO",
   "redo_deferred_to_bridge": false,
-  "reevaluated_count": 3182,
+  "reevaluated_count": 3183,
   "results": {
     "AACG": {
       "info": {
@@ -5899,6 +5900,27 @@
       "provider_meta": {
         "sina": {
           "usable": 1435
+        }
+      },
+      "status": "FAIL_DV30"
+    },
+    "ALIS": {
+      "info": {
+        "dv30_lower_bound": 32708.2756,
+        "dv30_upper_bound": 36101.0256,
+        "known_session_count": 29,
+        "missing_sessions": [
+          "2026-12-03"
+        ],
+        "no_synthetic_bar": true,
+        "price": 5.2,
+        "proof": "DV30_UPPER_BOUND_LT_GATE",
+        "source": "SINA_US_DAILY"
+      },
+      "provenance": "FULLSTATE_ZERO_DOLLAR_EXACT30",
+      "provider_meta": {
+        "sina": {
+          "usable": 210
         }
       },
       "status": "FAIL_DV30"
@@ -39662,7 +39684,7 @@
           "usable": 2
         },
         "yahoo": {
-          "exchangeName": "OID",
+          "exchangeName": "NGM",
           "usable": 2
         }
       },
@@ -63837,8 +63859,8 @@
   },
   "reused_terminal_count": 0,
   "schema": "XRAY_CANONICAL_PRICE_DV30_V1",
-  "source_master_count": 3182,
-  "source_master_queue_hash": "6cabdc768b3689047c005e1d0127943ddcc5e3093d5ae3cbc8a33553189a346b",
+  "source_master_count": 3183,
+  "source_master_queue_hash": "657adc750ead3792b5ccf5cd41539fc2f08b30d3a8fcb3c41d0e7632115233f4",
   "task_id": "6a825366222081918997094d76e6ae46",
   "thresholds": {
     "dv30": ">=50000000 exact30 median",
