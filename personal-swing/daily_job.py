@@ -5,6 +5,7 @@ Use a persistent private --dir for restart-safe local operation. A GitHub Action
 runner is ephemeral: a later workflow run cannot resume without persisted storage.
 """
 import argparse
+from collections import Counter
 import json
 import sys
 import os
@@ -31,17 +32,30 @@ def run_once(*, asof, symbols, directory, batch_size=10, max_batches=None,
             # Advisory tap reads original provider data exactly once per group.
             # Any shadow setup failure leaves the primary data path unchanged.
             neon_capture=None
-            shadow_reader=read_batch
+            # Only the existing daily EOD path opts in; injected readers stay unchanged.
+            isolated_bar_events=0
+            isolated_bar_subreasons=Counter()
+            def observe_bar_subreason(code):
+                isolated_bar_subreasons[code]+=1
+            def observe_bar_contract():
+                nonlocal isolated_bar_events
+                isolated_bar_events+=1
+            primary_reader=(read_batch if read_batch is not None else
+                            lambda group,day:engine.live_read(group,day,
+                                isolate_symbol_errors=True,
+                                on_bar_contract_error=observe_bar_contract,
+                                on_bar_contract_subreason=observe_bar_subreason))
+            shadow_reader=primary_reader
             if neon_shadow:
                 try:
                     import neon_shadow_v3
                     neon_capture=neon_shadow_v3.Capture(
-                        read_batch if read_batch is not None else engine.live_read,
+                        primary_reader,
                         symbols, asof)
                     shadow_reader=neon_capture.read
                 except Exception:
                     neon_capture=None
-                    shadow_reader=read_batch
+                    shadow_reader=primary_reader
             snap=runner.scan(asof,symbols,dest,batch_size=batch_size,
                              max_batches=max_batches,read_batch=shadow_reader)
             summary={
@@ -71,6 +85,14 @@ def run_once(*, asof, symbols, directory, batch_size=10, max_batches=None,
                 summary['source_diagnostics_v1']=diagnose(snap,symbols,batch_size,max_batches)
             except Exception:
                 summary['source_diagnostics_v1']={'status':'DIAGNOSTIC_HOLD'}
+            # Observations belong to this invocation, not the persisted scope.
+            # A later group-wide failure can invalidate the whole group. Do not
+            # infer valid coverage, delivery, retry permission or provider calls.
+            if isolated_bar_events:
+                summary['source_diagnostics_v1']['symbol_isolation_v1']={
+                    'unit':'QUARANTINE_EVENTS_THIS_INVOCATION',
+                    'failure_codes':{'ALPACA_BAR_CONTRACT':isolated_bar_events},
+                    'bar_contract_subreasons':dict(sorted(isolated_bar_subreasons.items()))}
             if snap['valid_data_coverage_complete']:
                 state=tracker.process_snapshot(dest/'latest.json',dest/'journal.json',
                                                fetch_followups=followups)
@@ -91,13 +113,25 @@ def run_once(*, asof, symbols, directory, batch_size=10, max_batches=None,
                     'scored':0,'notification_sent':False}
                 if neon_capture is not None and snap['valid_data_coverage_complete']:
                     try:
-                        summary['neon_shadow']=neon_capture.finish(
-                            snap,expected_policy_sha=runner.analysis_fingerprint(),
-                            now_utc=datetime.now(timezone.utc),
-                            source_event=os.environ.get('GITHUB_EVENT_NAME','UNKNOWN'),
-                            output_file=dest/('neon_shadow_v3_'+asof+'.json'))
+                        # A resumed primary checkpoint carries decisions, not the
+                        # original raw bars. A fresh advisory tap may be incomplete.
+                        # Never re-fetch merely to fill the shadow, export raw data,
+                        # or infer that primary FINAL grants shadow authority.
+                        if neon_capture.capture_failed:
+                            summary['neon_shadow']['reason']='RAW_CAPTURE_FAILED'
+                        elif type(neon_capture.raw) is not dict:
+                            summary['neon_shadow']['reason']='RAW_CAPTURE_SCHEMA_HOLD'
+                        elif set(neon_capture.raw)!=set(symbols):
+                            summary['neon_shadow']['reason']='RAW_BAR_UNIVERSE_INCOMPLETE'
+                            summary['neon_shadow']['capture_scope_count']=len(set(neon_capture.raw).intersection(symbols))
+                        else:
+                            summary['neon_shadow']=neon_capture.finish(
+                                snap,expected_policy_sha=runner.analysis_fingerprint(),
+                                now_utc=datetime.now(timezone.utc),
+                                source_event=os.environ.get('GITHUB_EVENT_NAME','UNKNOWN'),
+                                output_file=dest/('neon_shadow_v3_'+asof+'.json'))
                     except Exception:
-                        pass
+                        summary['neon_shadow']['reason']='NEON_FINISH_UNVERIFIED'
             return summary
         finally:
             fcntl.flock(h.fileno(),fcntl.LOCK_UN)

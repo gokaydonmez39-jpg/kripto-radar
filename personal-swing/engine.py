@@ -19,6 +19,9 @@ import os
 from pathlib import Path
 import sys
 import time
+import threading
+from collections import deque
+from email.utils import parsedate_to_datetime
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -151,13 +154,88 @@ def analyze(symbol, bars, asof):
             'reasons':failures,'source':'ALPACA_IEX_DAILY'}
 
 
+class ProviderBudgetHold(RuntimeError):
+    """Bounded provider read cannot safely continue; no response body logged."""
+
+
+class ProviderReadBudget:
+    """Process-local sliding window for every actual Alpaca HTTP attempt.
+
+    Default 180/min is conservative headroom below a 200/min plan, NOT an
+    account-wide quota guarantee. No additional provider API calls are made.
+    """
+    def __init__(self, limit=180, window=60.0, max_wait=120.0, *,
+                 clock=None, sleep=None, wall_clock=None):
+        if type(limit) is not int or not 1 <= limit <= 200 or not 60 <= window <= 120 or not 0 < max_wait <= 120:
+            raise ValueError('INVALID_PROVIDER_BUDGET')
+        self.limit, self.window, self.max_wait = limit, window, max_wait
+        self.clock = clock or time.monotonic
+        self.sleep = sleep or time.sleep
+        self.wall_clock = wall_clock or time.time
+        self.attempts = deque()
+        self.cooldown = 0.0
+        self.lock = threading.Lock()
+
+    def acquire(self):
+        with self.lock:
+            start = self.clock()
+            while True:
+                now = self.clock()
+                if not math.isfinite(now) or now < start:
+                    raise ProviderBudgetHold('PROVIDER_CLOCK_UNVERIFIED')
+                while self.attempts and now-self.attempts[0] >= self.window:
+                    self.attempts.popleft()
+                wait = max(0.0, self.cooldown-now,
+                           self.attempts[0]+self.window-now if len(self.attempts)>=self.limit else 0.0)
+                if wait <= 0:
+                    self.attempts.append(now)
+                    return
+                if now-start+wait > self.max_wait:
+                    raise ProviderBudgetHold('PROVIDER_WAIT_BUDGET_EXCEEDED')
+                self.sleep(wait)
+                if self.clock() <= now:
+                    raise ProviderBudgetHold('PROVIDER_CLOCK_NO_PROGRESS')
+
+    def rate_limited(self, value):
+        # Invalid/missing hints get a conservative full-minute cooldown.
+        # Long hints are NEVER truncated to an earlier retry. The bounded
+        # acquire() will stop the scan rather than wait beyond its budget.
+        delay = 60.0
+        if isinstance(value, str):
+            raw = value.strip()
+            try:
+                if raw.isascii() and raw.isdecimal():
+                    delay = float(raw)  # infinity deliberately blocks bounded acquire
+                else:
+                    stamp = parsedate_to_datetime(raw)
+                    if stamp.tzinfo is not None:
+                        delay = max(0.0, stamp.timestamp()-self.wall_clock())
+            except (ValueError, TypeError, OverflowError):
+                delay = 60.0
+        with self.lock:
+            self.cooldown = max(self.cooldown, self.clock()+max(1.0, delay))
+
+
+_ALPACA_READ_BUDGET = ProviderReadBudget()
+
+
 def get_json(url,headers=None,retries=2):
+    # Limit only the existing data-only host. GitHub watchlist GET behavior
+    # is unchanged. The singleton spans all pages, groups and retries.
+    budget = _ALPACA_READ_BUDGET if urllib.parse.urlsplit(url).hostname == 'data.alpaca.markets' else None
     for i in range(retries+1):
+        if budget is not None:
+            budget.acquire()
         try:
             req=urllib.request.Request(url,headers=headers or {'User-Agent':'XRAY-personal-readonly-v1'})
             with urllib.request.urlopen(req,timeout=30) as res:
                 return json.load(res)
         except urllib.error.HTTPError as exc:
+            if budget is not None and exc.code == 429:
+                budget.rate_limited(exc.headers.get('Retry-After') if exc.headers is not None else None)
+                if i==retries:
+                    raise ProviderBudgetHold('PROVIDER_429_RETRIES_EXHAUSTED') from None
+                continue
             if exc.code not in (429,500,502,503,504) or i==retries:
                 raise
             time.sleep(1+i*2)
@@ -210,7 +288,8 @@ def normalize_alpaca_raw_bar(raw, symbol):
     return clean
 
 
-def live_read(symbols,asof):
+def live_read(symbols,asof, *, isolate_symbol_errors=False, on_bar_contract_error=None,
+              on_bar_contract_subreason=None):
     """Read-only Alpaca IEX REST transport; validated pagination and raw-bar mapping.
 
     No broker, trading, account or order endpoints are invoked.
@@ -229,6 +308,7 @@ def live_read(symbols,asof):
     start_et=dt.datetime.combine(start,dt.time.min,tzinfo=et).isoformat()
     stop_et=dt.datetime.combine(stop,dt.time.min,tzinfo=et).isoformat()
     result={sym:[] for sym in symbols}
+    quarantined=set()
     for k in range(0,len(symbols),10):
         group=symbols[k:k+10]
         token=None
@@ -246,19 +326,60 @@ def live_read(symbols,asof):
             d=get_json(endpoint,headers=headers)
             if not isinstance(d,dict) or not isinstance(d.get('bars'),dict):
                 raise ValueError('ALPACA_INVALID_RESPONSE_SCHEMA')
+            # In EOD isolation mode, fail the entire response on foreign symbols
+            # before retaining any rows. Keep the original strict mode elsewhere.
+            if isolate_symbol_errors and not set(d['bars']).issubset(group):
+                raise ValueError('ALPACA_UNREQUESTED_SYMBOL')
             for sym,observations in d['bars'].items():
                 if sym not in result or sym not in group:
                     raise ValueError('ALPACA_UNREQUESTED_SYMBOL')
-                if not isinstance(observations,list):raise ValueError('ALPACA_BARS_NOT_LIST_'+sym)
-                result[sym].extend(normalize_alpaca_raw_bar(row,sym) for row in observations)
+                if not isolate_symbol_errors:
+                    if not isinstance(observations,list):raise ValueError('ALPACA_BARS_NOT_LIST_'+sym)
+                    result[sym].extend(normalize_alpaca_raw_bar(row,sym) for row in observations)
+                    continue
+                if sym in quarantined:
+                    continue
+                try:
+                    if not isinstance(observations,list):
+                        raise ValueError('ALPACA_BARS_NOT_LIST_'+sym)
+                    validated=[normalize_alpaca_raw_bar(row,sym) for row in observations]
+                except ValueError as exc:
+                    # Isolate only the known local validation failures. An
+                    # unexpected exception retains the existing group failure.
+                    markers = {'ALPACA_BAR_NOT_DICT_', 'ALPACA_BARS_NOT_LIST_',
+                               'ALPACA_INVALID_TIMESTAMP_', 'ALPACA_TIMESTAMP_WITHOUT_TZ_',
+                               'ALPACA_BAD_RANGE_'}
+                    markers.update('ALPACA_MISSING_'+f+'_' for f in
+                                   ('timestamp','open','high','low','close','volume'))
+                    markers.update('ALPACA_INVALID_'+f+'_' for f in
+                                   ('open','high','low','close','volume'))
+                    matched=next((m for m in markers if str(exc)==m+sym),None)
+                    if matched is None:
+                        raise
+                    quarantined.add(sym)
+                    result[sym]=[]
+                    # Fixed event only: no symbol, provider payload or exception.
+                    if on_bar_contract_error is not None:
+                        on_bar_contract_error()
+                    # Derive only from the already validated fixed marker, not
+                    # from a provider payload, symbol or raw exception string.
+                    if on_bar_contract_subreason is not None:
+                        on_bar_contract_subreason(matched[len('ALPACA_'):-1].upper())
+                else:
+                    result[sym].extend(validated)
+            # The natural EOD path requires an explicit provider pagination receipt.
+            # Legacy readers retain absent-field compatibility; malformed non-null
+            # values are rejected in both modes before deciding completion.
+            if isolate_symbol_errors and 'next_page_token' not in d:
+                raise ValueError('ALPACA_MISSING_PAGE_TOKEN')
             next_token=d.get('next_page_token')
-            if not next_token:break
-            if not isinstance(next_token,str) or next_token in seen_tokens:
+            if next_token is None:break
+            if not isinstance(next_token,str) or not next_token.strip() or next_token in seen_tokens:
                 raise ValueError('ALPACA_REPEATED_OR_INVALID_PAGE_TOKEN')
             seen_tokens.add(next_token)
             token=next_token
         else:raise RuntimeError('ALPACA_PAGINATION_OVER_50_PAGES')
-    return result
+    return {sym:rows for sym,rows in result.items() if sym not in quarantined} if isolate_symbol_errors else result
 
 def assemble(rows,asof,scope):
     sortkey={'AL':0,'IZLE':1,'ELE':2,'VERI_YETERSIZ':3}
