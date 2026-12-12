@@ -749,12 +749,14 @@ class BSourceNoteSharedTransportContract(unittest.TestCase):
                 w,"require_source_lastmile_before_private_post"
                 ) as source,patch.object(
                 w,"require_epoch_lease_before_private_post") as lease,patch.object(
+                w,"require_google_epoch_owner_before_downstream_post") as owner,patch.object(
                 w,"urlopen",return_value=io.BytesIO(b'{"replies":[{}]}')
                 ) as google:
             self.assertEqual(api.request(
                 ":batchUpdate",method="POST",body=body)["replies"],[{}])
             source.assert_called_once()
             lease.assert_called_once()
+            owner.assert_called_once_with(api,os.environ,source.return_value)
             google.assert_called_once()
 
     def test_wrong_b_note_run_sha_asof_and_missing_mode_are_zero_post(self):
@@ -2271,6 +2273,131 @@ class CanonicalSheetPostReadOnlyNaturalFence(unittest.TestCase):
             " && github.run_attempt == 1",scan)
         self.assertNotIn("contents: write",remaining)
         self.assertIn("  contents: read\n  actions: read",before)
+
+# P0-R6: mock provider boundary; no live writes or new authority.
+import daily_job as r6_daily_job
+import natural_run_readonly_probe as r6_source
+
+R6_DAY='2026-12-14'
+R6_RUN=910001
+R6_ENV={'GITHUB_EVENT_NAME':'schedule','GITHUB_REPOSITORY':w.EXPECTED_EOD_REPOSITORY,
+     'GITHUB_REF':'refs/heads/main','GITHUB_WORKFLOW_REF':w.EXPECTED_EOD_WORKFLOW_REF,
+     'GITHUB_RUN_ATTEMPT':'1','GITHUB_SHA':'a'*40,'GITHUB_RUN_ID':str(R6_RUN),
+     'XRAY_PERSONAL477_SOURCE_LASTMILE_MODE':'ENFORCE_GET'}
+R6_RECEIPT={'status':r6_source.STATUS,'asof_et':R6_DAY,'source_event':'schedule','run_id':R6_RUN,
+         'writes':0,'orders':False,'ab_release_authorized':False}
+R6_SYMS=['S%03d'%i for i in range(477)]
+R6_CODE='GOOGLE_EPOCH_OWNER_READBACK_UNVERIFIED'
+
+class GoogleEpochOwnerAcceptance(unittest.TestCase):
+    def setUp(self):
+        self.api=object.__new__(w.SheetApi)
+        self.api._post_scope={'scan':1,'candidate':2,'alerts':3,'panel':4}
+        self.api._authenticated_production_client=True
+        self.api.base='https://sheets.googleapis.com/v4/spreadsheets/SYNTHETIC'
+        self.api.token='SYNTHETIC'
+        self.marker=w.epoch_marker(R6_DAY,1)
+        self.row=[R6_DAY,w.RUN_EVENT_LABELS['schedule'],'477','477','477','0','TRUE','0',
+                  'https://github.com/gokaydonmez39-jpg/kripto-radar/actions/runs/'+str(R6_RUN),
+                  'scopeSHA='+'b'*64+';algorithmSHA='+'c'*64+
+                  ';source_event=schedule;NO_ORDERS; SHEETS_READBACK_REQUIRED; NOT_DEVICE_ACK']
+        self.body={'requests':[w.as_cells([['SYNTHETIC']*20],3)]}
+    def verify(self, markers=None, rows=None, receipt=None, env=None, clock=None):
+        if markers is None: markers=[self.marker]
+        if rows is None: rows=[list(w.SCAN_HEADER),self.row]
+        if receipt is None: receipt=R6_RECEIPT
+        if env is None: env=R6_ENV
+        with patch.object(r6_daily_job,'current_completed_session',side_effect=clock or (lambda:R6_DAY)),\
+             patch.object(w.runner,'get_scope',return_value=R6_SYMS),\
+             patch.object(w.runner,'sha_symbols',return_value='b'*64),\
+             patch.object(w.runner,'analysis_fingerprint',return_value='c'*64),\
+             patch.object(self.api,'request',return_value={'namedRanges':markers}) as get,\
+             patch.object(self.api,'read',return_value=rows):
+            result=w.require_google_epoch_owner_before_downstream_post(self.api,env,receipt)
+            self.assertEqual(get.call_count,2)
+            self.assertTrue(all(not x.kwargs.get('method') or x.kwargs['method']=='GET' for x in get.call_args_list))
+            return result
+    def denied(self,**kw):
+        with self.assertRaisesRegex(w.HandoffBlocked,'^'+R6_CODE+'$'): self.verify(**kw)
+    def test_exact_owner(self):
+        self.assertEqual(self.verify()['state'],'GOOGLE_EPOCH_OWNER_READBACK_ONLY')
+    def test_wrong_run_and_manual(self):
+        self.denied(receipt={**R6_RECEIPT,'run_id':R6_RUN+1})
+        self.denied(env={**R6_ENV,'GITHUB_EVENT_NAME':'workflow_dispatch'})
+        wrong=self.row.copy();wrong[8]=wrong[8]+'1'
+        self.denied(rows=[list(w.SCAN_HEADER),wrong])
+    def test_missing_duplicate_and_wrong_marker(self):
+        self.denied(markers=[]);self.denied(markers=[self.marker,self.marker])
+        bad=copy.deepcopy(self.marker);bad['range']['sheetId']=2
+        self.denied(markers=[bad])
+    def test_stale_duplicate_and_malformed_ledger(self):
+        h=list(w.SCAN_HEADER)
+        self.denied(rows=[h,self.row,self.row]);self.denied(rows=[h])
+        bad=self.row.copy();bad[0]='2026-12-11';self.denied(rows=[h,bad])
+    def test_incomplete_source_and_wrong_fingerprint(self):
+        for index,value in [(4,'476'),(7,'478'),(9,self.row[9].replace('c'*64,'d'*64))]:
+            bad=self.row.copy();bad[index]=value
+            self.denied(rows=[list(w.SCAN_HEADER),bad])
+    def test_window_expiry(self):
+        it=iter([R6_DAY,None]);self.denied(clock=lambda:next(it))
+    def test_marker_removed_between_reads(self):
+        with patch.object(r6_daily_job,'current_completed_session',return_value=R6_DAY),\
+             patch.object(w.runner,'get_scope',return_value=R6_SYMS),\
+             patch.object(w.runner,'sha_symbols',return_value='b'*64),\
+             patch.object(w.runner,'analysis_fingerprint',return_value='c'*64),\
+             patch.object(self.api,'request',side_effect=[{'namedRanges':[self.marker]},{'namedRanges':[]}]),\
+             patch.object(self.api,'read',return_value=[list(w.SCAN_HEADER),self.row]):
+            with self.assertRaisesRegex(w.HandoffBlocked,R6_CODE):
+                w.require_google_epoch_owner_before_downstream_post(self.api,R6_ENV,R6_RECEIPT)
+    def test_real_transport_denial_before_post(self):
+        with patch.dict(w.os.environ,R6_ENV,clear=True),\
+             patch.object(w,'require_source_lastmile_before_private_post',return_value=R6_RECEIPT),\
+             patch.object(w,'require_epoch_lease_before_private_post') as lease,\
+             patch.object(w,'require_google_epoch_owner_before_downstream_post',side_effect=w.HandoffBlocked(R6_CODE)) as owner,\
+             patch.object(w,'urlopen') as http:
+            with self.assertRaisesRegex(w.HandoffBlocked,R6_CODE):
+                self.api.request(':batchUpdate',method='POST',body=self.body)
+            lease.assert_called_once();owner.assert_called_once();http.assert_not_called()
+    def test_real_transport_uses_owner_fence_before_one_post(self):
+        class Reply:
+            def __enter__(self):return self
+            def __exit__(self,*_):return False
+            def read(self):return b'{"replies":[]}'
+        with patch.dict(w.os.environ,R6_ENV,clear=True),\
+             patch.object(w,'require_source_lastmile_before_private_post',return_value=R6_RECEIPT),\
+             patch.object(w,'require_epoch_lease_before_private_post'),\
+             patch.object(w,'require_google_epoch_owner_before_downstream_post',return_value={'state':'GOOGLE_EPOCH_OWNER_READBACK_ONLY'}) as owner,\
+             patch.object(w,'urlopen',return_value=Reply()) as http:
+            self.api.request(':batchUpdate',method='POST',body=self.body)
+            owner.assert_called_once();http.assert_called_once()
+            self.assertEqual(http.call_args.args[0].get_method(),'POST')
+    def test_full_transport_gets_owner_before_post_and_wrong_owner_stops(self):
+        import io,json
+        for correct in (True,False):
+            with self.subTest(correct=correct):
+                row=self.row.copy()
+                if not correct:row[8]+='1'
+                sequence=[]
+                def network(req,**kwargs):
+                    method=req.get_method();sequence.append(method)
+                    if method=='POST':return io.BytesIO(b'{"replies":[{}]}')
+                    if 'namedRanges' in req.full_url:return io.BytesIO(json.dumps({'namedRanges':[self.marker]}).encode())
+                    return io.BytesIO(json.dumps({'values':[list(w.SCAN_HEADER),row]}).encode())
+                with patch.dict(w.os.environ,R6_ENV,clear=True),\
+                     patch.object(w,'require_source_lastmile_before_private_post',return_value=R6_RECEIPT),\
+                     patch.object(w,'require_epoch_lease_before_private_post'),\
+                     patch.object(r6_daily_job,'current_completed_session',return_value=R6_DAY),\
+                     patch.object(w.runner,'get_scope',return_value=R6_SYMS),\
+                     patch.object(w.runner,'sha_symbols',return_value='b'*64),\
+                     patch.object(w.runner,'analysis_fingerprint',return_value='c'*64),\
+                     patch.object(w,'urlopen',side_effect=network):
+                    if correct:
+                        self.api.request(':batchUpdate',method='POST',body=self.body)
+                        self.assertEqual(sequence,['GET','GET','GET','POST'])
+                    else:
+                        with self.assertRaisesRegex(w.HandoffBlocked,R6_CODE):
+                            self.api.request(':batchUpdate',method='POST',body=self.body)
+                        self.assertEqual(sequence,['GET','GET'])
 
 if __name__=='__main__':
     unittest.main()
