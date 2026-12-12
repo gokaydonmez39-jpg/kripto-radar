@@ -112,6 +112,7 @@ _PUBLIC_BLOCK_CODES = frozenset({
     'EPOCH_CAS_POST_RECEIPT_UNVERIFIED',
     'EPOCH_CAS_INDEPENDENT_GET_UNVERIFIED',
     'EPOCH_CAS_UNCERTAIN_COMMIT_READBACK_UNVERIFIED',
+    'GOOGLE_EPOCH_OWNER_READBACK_UNVERIFIED',
     'EPOCH_LEASE_MODE_UNRECOGNIZED',
     'EPOCH_LEASE_TOKEN_MISSING',
     'EPOCH_LEASE_CONSUMER_UNVERIFIED',
@@ -479,6 +480,69 @@ def verify_readback(p, candidates, scans):
     return {'status':'PRIVATE_SHEET_READBACK_PASS','asof_et':p['asof_et'],
             'candidates':p['expected_count'],'device_ack':False}
 
+
+
+def require_google_epoch_owner_before_downstream_post(api, environment, source_receipt):
+    """Read-only owner fence for the already committed natural scan.
+
+    The initial scan/candidates still claim the native named range atomically.
+    This function adds no write, no recovery authority and no retry. A mutable
+    Sheets marker is NOT an immutable lease or a transactional downstream CAS.
+    """
+    code = 'GOOGLE_EPOCH_OWNER_READBACK_UNVERIFIED'
+    try:
+        import daily_job
+        import natural_run_readonly_probe as source
+        verify_natural_eod_writer_identity(environment)
+        asof = daily_job.current_completed_session()
+        run_id = int(environment['GITHUB_RUN_ID'])
+        require(canonical_scan_day(asof) and type(source_receipt) is dict and
+                source_receipt.get('status') == source.STATUS and
+                source_receipt.get('source_event') == 'schedule' and
+                type(source_receipt.get('run_id')) is int and
+                source_receipt['run_id'] == run_id and
+                source_receipt.get('asof_et') == asof and
+                source_receipt.get('writes') == 0 and
+                source_receipt.get('orders') is False and
+                source_receipt.get('ab_release_authorized') is False, code)
+        scope = getattr(api, '_post_scope', None)
+        require(type(scope) is dict and type(scope.get('scan')) is int, code)
+        expected = epoch_marker(asof, scope['scan'])
+        def marker_verified():
+            meta = api.request('?fields=namedRanges(namedRangeId,name,range)')
+            named = meta.get('namedRanges') if type(meta) is dict else None
+            require(type(named) is list and all(type(x) is dict for x in named), code)
+            matches = [x for x in named if x.get('namedRangeId') == expected['namedRangeId']
+                       or x.get('name') == expected['name']]
+            require(len(matches) == 1 and _marker_matches(matches[0], expected), code)
+        marker_verified()
+        scans = rows_only(api.read('TARAMA_KAYITLARI', 'J'), SCAN_HEADER)
+        dates = [row[0] for row in scans]
+        require(bool(dates) and all(canonical_scan_day(day) for day in dates) and
+                dates == sorted(set(dates)) and dates[-1] == asof, code)
+        row = scans[-1]
+        require(len(row) == len(SCAN_HEADER) and row[:7] == [asof,
+                RUN_EVENT_LABELS['schedule'], '477', '477', '477', '0', 'TRUE'] and
+                type(row[7]) is str and re.fullmatch(r'0|[1-9][0-9]{0,2}', row[7])
+                is not None and int(row[7]) <= 477 and
+                row[8] == ('https://github.com/gokaydonmez39-jpg/kripto-radar/actions/runs/'
+                           + str(run_id)), code)
+        symbols = runner.get_scope(watchlist_file=str(Path(__file__).with_name(
+            'nasdaq_watchlist_477.json')), asof=asof)
+        scope_sha, policy_sha = runner.sha_symbols(symbols), runner.analysis_fingerprint()
+        require(type(symbols) is list and len(symbols) == len(set(symbols)) == 477 and
+                type(scope_sha) is str and re.fullmatch(r'[0-9a-f]{64}', scope_sha) is not None and
+                type(policy_sha) is str and re.fullmatch(r'[0-9a-f]{64}', policy_sha) is not None and
+                row[9] == ('scopeSHA=' + scope_sha + ';algorithmSHA=' + policy_sha +
+                ';source_event=schedule;NO_ORDERS; SHEETS_READBACK_REQUIRED; NOT_DEVICE_ACK'), code)
+        marker_verified()
+        require(daily_job.current_completed_session() == asof, code)
+    except Exception:
+        # Never disclose private rows or provider error text.
+        raise HandoffBlocked(code) from None
+    return {'state': 'GOOGLE_EPOCH_OWNER_READBACK_ONLY', 'asof_et': asof,
+            'run_id': run_id, 'writes': 0, 'ab_release_authorized': False,
+            'device_ack': 'UNKNOWN'}
 
 
 def require_source_lastmile_before_private_post(
@@ -1112,8 +1176,11 @@ class SheetApi:
                     os.environ.get('XRAY_PERSONAL477_SOURCE_LASTMILE_MODE')
                     == 'ENFORCE_GET',
                     'SOURCE_LASTMILE_MODE_UNRECOGNIZED')
-            require_source_lastmile_before_private_post(os.environ)
+            source_receipt = require_source_lastmile_before_private_post(os.environ)
             require_epoch_lease_before_private_post(os.environ)
+            if (getattr(self, '_authenticated_production_client', False) is True and
+                    'addNamedRange' not in body['requests'][0]):
+                require_google_epoch_owner_before_downstream_post(self, os.environ, source_receipt)
         url=self.base+path
         raw=json.dumps(body,ensure_ascii=False).encode('utf-8') if body is not None else None
         req=Request(url, data=raw, method=method,
