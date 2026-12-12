@@ -86,6 +86,13 @@ PIT_CHECKPOINT_IDENTITY_SHA = (
 )
 
 
+# P0-B candidate: forward-only epoch. Date is provisional until the actual
+# first eligible natural session is reviewed at release; never backdate.
+PIT_P0B_CUTOVER = '2026-12-14'
+PIT_P0B_SHA = (PIT_CHECKPOINT_IDENTITY_SHA[0],
+              'df438deefba671da0c116a8c5fa62c258bde76e00c2a04c41694b2ceea1e0415')
+
+
 class FlightRecorderBlocked(ValueError):
     pass
 
@@ -189,7 +196,10 @@ def inspect(candidate_table, scan_table, event_table, panel_table, *, expected_a
     if cutoff < PIT_CHECKPOINT_IDENTITY_CUTOVER:
         need(latest_fp != PIT_CHECKPOINT_IDENTITY_SHA,
              'FLIGHT_HISTORICAL_ISSUANCE_SHA_DRIFT')
-    if cutoff >= PIT_CHECKPOINT_IDENTITY_CUTOVER:
+    if cutoff >= PIT_P0B_CUTOVER:
+        need(latest_fp == PIT_P0B_SHA,
+             'FLIGHT_HISTORICAL_ISSUANCE_SHA_DRIFT')
+    elif cutoff >= PIT_CHECKPOINT_IDENTITY_CUTOVER:
         need(latest_fp == PIT_CHECKPOINT_IDENTITY_SHA,
              'FLIGHT_HISTORICAL_ISSUANCE_SHA_DRIFT')
     elif cutoff >= PIT_IEX_UTC_CODE_CUTOVER:
@@ -207,8 +217,13 @@ def inspect(candidate_table, scan_table, event_table, panel_table, *, expected_a
         day = value(scan,0)
         note = value(scan,9)
         fp = issuance_fingerprints[day]
+        if day < PIT_P0B_CUTOVER and fp is not None:
+            need(fp[1] != PIT_P0B_SHA[1],
+                 'FLIGHT_HISTORICAL_ISSUANCE_SHA_DRIFT')
         if day >= PIT_CHECKPOINT_IDENTITY_CUTOVER:
-            need(fp == PIT_CHECKPOINT_IDENTITY_SHA,
+            epoch_fp = (PIT_P0B_SHA if day >= PIT_P0B_CUTOVER
+                        else PIT_CHECKPOINT_IDENTITY_SHA)
+            need(fp == epoch_fp,
                  'FLIGHT_HISTORICAL_ISSUANCE_SHA_DRIFT')
             need(canonical_natural_scan_source(scan) and
                  VERIFIED_RUN_URL.fullmatch(value(scan,8)) is not None,
@@ -237,8 +252,10 @@ def inspect(candidate_table, scan_table, event_table, panel_table, *, expected_a
                 permitted_fp = PIT_ROKU_REPLACEMENT_SHA
             elif day < PIT_CHECKPOINT_IDENTITY_CUTOVER:
                 permitted_fp = PIT_IEX_UTC_CODE_SHA
-            else:
+            elif day < PIT_P0B_CUTOVER:
                 permitted_fp = PIT_CHECKPOINT_IDENTITY_SHA
+            else:
+                permitted_fp = PIT_P0B_SHA
         elif (cutoff >= PIT_IEX_UTC_CODE_CUTOVER and
                 latest_fp == PIT_IEX_UTC_CODE_SHA):
             if day < PIT_CUTOVER:

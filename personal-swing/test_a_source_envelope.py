@@ -76,7 +76,7 @@ class TestASourceEnvelope(unittest.TestCase):
         self.assertEqual(e.A_CHECKPOINT_CUTOVER,"2026-12-07")
         self.assertEqual(e.A_ALGO_CHECKPOINT,
                          "1d7bace2fca8f60bf74656c5818fe10a27e35c10bf2b261d1f090e046e355ff4")
-        self.assertEqual(runner.analysis_fingerprint(),e.A_ALGO_CHECKPOINT)
+        self.assertEqual(runner.analysis_fingerprint(),e.A_P0B_ALGO)
 
     def test_checkpoint_boundary(self):
         for day,algo in (("2026-12-04",e.A_ALGO_NEXT),
@@ -110,6 +110,39 @@ class TestASourceEnvelope(unittest.TestCase):
     def test_checkpoint_reject_duplicate_scan(self):
         with self.assertRaisesRegex(e.EvidenceError,"A_SOURCE_SCAN"):
             self.witness("2026-12-07",e.A_ALGO_CHECKPOINT,duplicate=True)
+
+
+    def test_p0b_exact_live_code_and_cutover(self):
+        import runner
+        self.assertEqual(e.A_P0B_CUTOVER,"2026-12-14")
+        self.assertEqual(e.A_P0B_ALGO,"df438deefba671da0c116a8c5fa62c258bde76e00c2a04c41694b2ceea1e0415")
+        self.assertEqual(runner.analysis_fingerprint(),e.A_P0B_ALGO)
+
+    def test_p0b_epoch_boundaries(self):
+        for day,algo in (("2026-12-11",e.A_ALGO_CHECKPOINT),
+                         ("2026-12-13",e.A_ALGO_CHECKPOINT),
+                         (e.A_P0B_CUTOVER,e.A_P0B_ALGO),("2026-12-15",e.A_P0B_ALGO)):
+            with self.subTest(day=day):
+                self.assertEqual(e.a_source_algo(day),algo)
+                self.assertEqual(self.witness(day,algo)["schema"],e.A_SCHEMA)
+
+    def test_p0b_reject_backdating_stale_and_unknown(self):
+        for day,algo in (("2026-10-27",e.A_P0B_ALGO),("2026-11-23",e.A_P0B_ALGO),
+                         ("2026-12-11",e.A_P0B_ALGO),("2026-12-13",e.A_P0B_ALGO),
+                         (e.A_P0B_CUTOVER,e.A_ALGO_CHECKPOINT),
+                         (e.A_P0B_CUTOVER,"f"*64)):
+            with self.subTest(day=day):
+                with self.assertRaisesRegex(e.EvidenceError,"A_SOURCE_SCAN"):
+                    self.witness(day,algo)
+
+    def test_p0b_reject_partial_scope_execution_and_duplicate(self):
+        for changes in ({"processed":476},{"valid":476},{"remaining":1},
+                        {"scope_sha256":"f"*64},{"no_execution":False},{"final_ready":False}):
+            with self.subTest(changes=changes):
+                with self.assertRaisesRegex(e.EvidenceError,"A_SOURCE_SCAN"):
+                    self.witness(e.A_P0B_CUTOVER,e.A_P0B_ALGO,changes=changes)
+        with self.assertRaisesRegex(e.EvidenceError,"A_SOURCE_SCAN"):
+            self.witness(e.A_P0B_CUTOVER,e.A_P0B_ALGO,duplicate=True)
 
 
 if __name__ == "__main__":

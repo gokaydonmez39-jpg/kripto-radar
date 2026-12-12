@@ -791,7 +791,7 @@ class CheckpointIdentityPolicyEpochTests(unittest.TestCase):
         import runner
         self.assertEqual(g.PIT_CHECKPOINT_IDENTITY_CUTOVER,self.CUTOVER)
         self.assertEqual(g.PIT_CHECKPOINT_IDENTITY_SHA,self.PAIR)
-        self.assertEqual(runner.analysis_fingerprint(),self.PAIR[1])
+        self.assertEqual(runner.analysis_fingerprint(),g.PIT_P0B_SHA[1])
         self.assertEqual(g.PIT_IEX_UTC_CODE_SHA,self.OLD)
 
     def test_new_epoch_preserves_all_historic_rows_and_missing_dec4(self):
@@ -875,6 +875,100 @@ class CheckpointIdentityPolicyEpochTests(unittest.TestCase):
         with self.assertRaisesRegex(g.FlightRecorderBlocked,
                                     'FLIGHT_CHECKPOINT_EPOCH_NON_NATURAL_SOURCE'):
             g.inspect(*b,expected_asof=self.CUTOVER)
+
+
+
+class P0BForwardEpochTests(unittest.TestCase):
+    CUTOVER = '2026-12-14'
+    PAIR = (CheckpointIdentityPolicyEpochTests.PAIR[0],
+            'df438deefba671da0c116a8c5fa62c258bde76e00c2a04c41694b2ceea1e0415')
+
+    def corpus(self, day=None, pair=None):
+        maker=CheckpointIdentityPolicyEpochTests()
+        b=maker.corpus()
+        b[1].append(maker.row('2026-12-11',maker.PAIR))
+        if day is not None:
+            b[1].append(maker.row(day,self.PAIR if pair is None else pair))
+        b[3][0][1]=b[1][-1][0]
+        return b
+
+    def test_p0b_exact_code_and_scope(self):
+        import runner
+        self.assertEqual(g.PIT_P0B_CUTOVER,self.CUTOVER)
+        self.assertEqual(g.PIT_P0B_SHA,self.PAIR)
+        self.assertEqual(runner.analysis_fingerprint(),self.PAIR[1])
+        scope=runner.get_scope(watchlist_file=str(g.ROOT/'nasdaq_watchlist_477.json'),asof=self.CUTOVER)
+        self.assertEqual(len(scope),477)
+        self.assertEqual(runner.sha_symbols(scope),self.PAIR[0])
+
+    def test_p0b_cross_consumer_epoch_contract(self):
+        import emit_b_source_envelope as e
+        self.assertEqual(e.A_P0B_CUTOVER,g.PIT_P0B_CUTOVER)
+        self.assertEqual(e.A_P0B_ALGO,g.PIT_P0B_SHA[1])
+        self.assertEqual(e.A_SCOPE,g.PIT_P0B_SHA[0])
+        self.assertEqual(e.A_CHECKPOINT_CUTOVER,g.PIT_CHECKPOINT_IDENTITY_CUTOVER)
+        self.assertEqual(e.A_ALGO_CHECKPOINT,g.PIT_CHECKPOINT_IDENTITY_SHA[1])
+        for day,pair in (('2026-11-10',g.PIT_ROKU_REPLACEMENT_SHA),
+                         ('2026-11-22',g.PIT_ROKU_REPLACEMENT_SHA),
+                         ('2026-11-23',g.PIT_IEX_UTC_CODE_SHA),
+                         ('2026-12-06',g.PIT_IEX_UTC_CODE_SHA),
+                         ('2026-12-07',g.PIT_CHECKPOINT_IDENTITY_SHA),
+                         ('2026-12-13',g.PIT_CHECKPOINT_IDENTITY_SHA),
+                         (self.CUTOVER,self.PAIR),('2026-12-15',self.PAIR)):
+            with self.subTest(day=day):
+                self.assertEqual(e.a_source_algo(day),pair[1])
+
+    def test_p0b_forward_preserves_history_and_missing_days(self):
+        for day in (self.CUTOVER,'2026-12-15'):
+            with self.subTest(day=day):
+                b=self.corpus(day); before=deepcopy(b)
+                out=g.inspect(*b,expected_asof=day)
+                self.assertEqual(out['latest_verified_scan_asof'],day)
+                self.assertEqual(out['source_verified_issuance_days'],10)
+                self.assertEqual(out['device_receipts_verified'],0)
+                self.assertFalse(out['writes']); self.assertFalse(out['orders'])
+                self.assertNotIn('2026-12-04',[r[0] for r in b[1][1:]])
+                self.assertEqual(b,before)
+
+    def test_p0b_old_epoch_remains_readable(self):
+        b=self.corpus(); before=deepcopy(b)
+        self.assertEqual(g.inspect(*b,expected_asof='2026-12-11')['latest_verified_scan_asof'],'2026-12-11')
+        self.assertEqual(b,before)
+
+    def test_p0b_reject_old_unknown_and_wrong_scope(self):
+        for pair in (CheckpointIdentityPolicyEpochTests.PAIR,
+                     (self.PAIR[0],'f'*64),('f'*64,self.PAIR[1])):
+            with self.subTest(pair=pair):
+                b=self.corpus(self.CUTOVER,pair)
+                with self.assertRaisesRegex(g.FlightRecorderBlocked,'FLIGHT_HISTORICAL_ISSUANCE_SHA_DRIFT'):
+                    g.inspect(*b,expected_asof=self.CUTOVER)
+
+    def test_p0b_cannot_backdate_even_earliest_legacy(self):
+        for day in ('2026-12-11','2026-12-07','2026-11-23',DAY):
+            with self.subTest(day=day):
+                b=self.corpus(self.CUTOVER)
+                if day==DAY:
+                    b=data(); b[1][1]=CheckpointIdentityPolicyEpochTests.row(DAY,self.PAIR);b[1][1][7]='1'
+                else:
+                    i=next(i for i,r in enumerate(b[1]) if r[0]==day)
+                    b[1][i]=CheckpointIdentityPolicyEpochTests.row(day,self.PAIR)
+                with self.assertRaisesRegex(g.FlightRecorderBlocked,'FLIGHT_HISTORICAL_ISSUANCE_SHA_DRIFT'):
+                    g.inspect(*b)
+
+    def test_p0b_reject_missing_partial_and_nonnatural_history(self):
+        for mode in ('missing','partial','manual','duplicate_origin','bad_url','old'):
+            with self.subTest(mode=mode):
+                b=self.corpus(self.CUTOVER)
+                b[1].append(CheckpointIdentityPolicyEpochTests.row('2026-12-15',self.PAIR))
+                b[3][0][1]='2026-12-15'; r=b[1][-2]
+                if mode=='missing': r[9]=''
+                elif mode=='partial': r[4]='476'
+                elif mode=='manual': r[1]='GitHub workflow_dispatch VERIFIED IEX EOD'
+                elif mode=='duplicate_origin': r[9]+=';source_event=schedule'
+                elif mode=='bad_url': r[8]='private'
+                else: b[1][-2]=CheckpointIdentityPolicyEpochTests.row(self.CUTOVER,CheckpointIdentityPolicyEpochTests.PAIR)
+                with self.assertRaisesRegex(g.FlightRecorderBlocked,'FLIGHT_(HISTORICAL_ISSUANCE_SHA_DRIFT|CHECKPOINT_EPOCH_NOT_FULL_FINAL|CHECKPOINT_EPOCH_NON_NATURAL_SOURCE)'):
+                    g.inspect(*b,expected_asof='2026-12-15')
 
 
 class FlightRecorderMandatoryReleaseGateTests(unittest.TestCase):

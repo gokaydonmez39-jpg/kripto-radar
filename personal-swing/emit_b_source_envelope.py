@@ -163,7 +163,14 @@ A_ALGO_CHECKPOINT = "1d7bace2fca8f60bf74656c5818fe10a27e35c10bf2b261d1f090e046e3
 A_CHECKPOINT_CUTOVER = "2026-12-07"
 
 
+# Candidate-only forward cutover; repin to the reviewed actual release session.
+A_P0B_ALGO = "df438deefba671da0c116a8c5fa62c258bde76e00c2a04c41694b2ceea1e0415"
+A_P0B_CUTOVER = "2026-12-14"
+
+
 def a_source_algo(asof: str) -> str:
+    if asof >= A_P0B_CUTOVER:
+        return A_P0B_ALGO
     if asof >= A_CHECKPOINT_CUTOVER:
         return A_ALGO_CHECKPOINT
     return A_ALGO_NEXT if asof >= "2026-11-23" else A_ALGO
