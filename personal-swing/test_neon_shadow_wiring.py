@@ -26,7 +26,7 @@ def journal_ok(*args,**kw):
 
 
 class NeonWiringTests(unittest.TestCase):
-    def exercise(self, *, shadow, scan=None, provider=None):
+    def exercise(self, *, shadow, scan=None, provider=None, captured_count=2):
         calls=[]
         if provider is None:
             def provider(symbols,asof):
@@ -34,7 +34,7 @@ class NeonWiringTests(unittest.TestCase):
                 return {s:[] for s in symbols}
         def scanner(asof, symbols, directory, *, batch_size, max_batches, read_batch):
             if read_batch is not None:
-                read_batch(symbols[:2],asof)
+                read_batch(symbols[:captured_count],asof)
             if isinstance(scan,Exception):
                 raise scan
             return accepted() if scan is None else scan
@@ -64,11 +64,30 @@ class NeonWiringTests(unittest.TestCase):
     def test_shadow_success_never_changes_primary_outcome(self):
         fake={'status':'NEON_SHADOW_477_READY_PRIVATE_NO_DELIVERY',
               'scored':477,'asof':ASOF,'orders_sent':0,'notification_sent':False}
-        with patch.object(neon_shadow_v3.Capture,'finish',return_value=fake):
-            r,calls=self.exercise(shadow=True)
-        self.assertTrue(r['final_ready'])
+        # A mocked successful finisher is reachable only with full capture.
+        # Empty row lists are wiring fixtures; this is not factor acceptance.
+        primary,primary_calls=self.exercise(shadow=False,captured_count=477)
+        with patch.object(neon_shadow_v3.Capture,'finish',return_value=fake) as finish:
+            r,calls=self.exercise(shadow=True,captured_count=477)
+        finish.assert_called_once()
         self.assertEqual(r['neon_shadow'],fake)
-        self.assertEqual(len(calls),1)
+        self.assertEqual({k:v for k,v in r.items() if k!='neon_shadow'},primary)
+        self.assertTrue(r['final_ready'])
+        self.assertEqual(calls,primary_calls)
+        self.assertEqual(calls,[tuple(MASTER)])
+
+    def test_primary_final_with_partial_capture_never_calls_finisher(self):
+        # One missing symbol must remain HOLD even if primary checkpoint is FINAL.
+        with patch.object(neon_shadow_v3.Capture,'finish') as finish:
+            r,calls=self.exercise(shadow=True,captured_count=476)
+        finish.assert_not_called()
+        self.assertTrue(r['final_ready'])
+        self.assertEqual(r['neon_shadow']['status'],'NEON_SHADOW_HOLD_NO_DELIVERY')
+        self.assertEqual(r['neon_shadow']['reason'],'RAW_BAR_UNIVERSE_INCOMPLETE')
+        self.assertEqual(r['neon_shadow']['capture_scope_count'],476)
+        self.assertEqual(r['neon_shadow']['scored'],0)
+        self.assertFalse(r['neon_shadow']['notification_sent'])
+        self.assertEqual(calls,[tuple(MASTER[:476])])
 
     def test_shadow_constructor_failure_uses_original_reader(self):
         with patch.object(neon_shadow_v3,'Capture',side_effect=RuntimeError('synthetic')):
