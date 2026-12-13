@@ -28,6 +28,7 @@ on:
       - "nasdaq-xray/price_dv30_phase.py"
       - "nasdaq-xray/price_dv30_recover_from_fullstate.py"
       - "nasdaq-xray/price_gral_halt_fail_only.py"
+      - "nasdaq-xray/price_ritr_suspension_fail_only.py"
       - "nasdaq-xray/historical_halt_fail_only.py"
       - "nasdaq-xray/evidence/nasdaq_gral_20260923_full_session_halt_v1.json"
       - "nasdaq-xray/price_dv30_authority_selftest.py"
@@ -133,6 +134,7 @@ jobs:
             nasdaq-xray/price_dv30_phase.py \
             nasdaq-xray/price_dv30_recover_from_fullstate.py \
             nasdaq-xray/price_gral_halt_fail_only.py \
+            nasdaq-xray/price_ritr_suspension_fail_only.py \
             nasdaq-xray/price_dv30_authority_selftest.py \
             nasdaq-xray/price_official_listing_selftest.py \
             nasdaq-xray/price_official_halt_selftest.py \
@@ -431,11 +433,25 @@ jobs:
               except Exception:
                   gral_halt_fail_only_symbols=[]
           gral_halt_fail_only_replay=bool(gral_halt_fail_only_symbols)
+          # Exact-ASOF RITR suspension: an unresolved negative proof is work,
+          # not a healthy frozen-epoch no-op. Evaluate the same production rule.
+          ritr_halt_fail_only_symbols=[]
+          if active_completed_epoch and price_ok:
+              from price_ritr_suspension_fail_only import apply_to_results as ritr_fail_only
+              old_ritr=(px.get("results") or {}).get("RITR")
+              if isinstance(old_ritr,dict) and old_ritr.get("status") in {"UNKNOWN","BLOCK_CURRENT_RUN"}:
+                  sample={"RITR":dict(old_ritr)}
+                  ritr_halt_fail_only_symbols=ritr_fail_only(
+                      sample,latest_completed,list(px.get("expected30") or []),
+                      str(px.get("source_master_queue_hash") or "")
+                  )
+          ritr_halt_fail_only_replay=bool(ritr_halt_fail_only_symbols)
           coverage_repair=bool(
               (active_completed_epoch and price_ok and blocked_count>0 and not block_recovery_attempted)
               or official_listing_fail_only_replay
               or historical_halt_fail_only_replay
               or gral_halt_fail_only_replay
+              or ritr_halt_fail_only_replay
           )
           resolver_refresh=False
           if active_completed_epoch and price_ok and block_recovery_attempted:
@@ -598,6 +614,7 @@ jobs:
               out.write(f"official_listing_fail_only_replay={'true' if official_listing_fail_only_replay else 'false'}\n")
               out.write(f"historical_halt_fail_only_replay={'true' if historical_halt_fail_only_replay else 'false'}\n")
               out.write(f"gral_halt_fail_only_replay={'true' if gral_halt_fail_only_replay else 'false'}\n")
+              out.write(f"ritr_halt_fail_only_replay={'true' if ritr_halt_fail_only_replay else 'false'}\n")
               out.write("gral_halt_fail_only_symbols_csv="+",".join(gral_halt_fail_only_symbols)+"\n")
               out.write("historical_halt_fail_only_symbols_csv="+",".join(historical_halt_fail_only_symbols)+"\n")
               out.write(f"official_listing_fail_only_count={len(official_listing_fail_only_symbols)}\n")
@@ -631,6 +648,8 @@ jobs:
               "coverage_repair":coverage_repair,
               "gral_halt_fail_only_replay":gral_halt_fail_only_replay,
               "gral_halt_fail_only_symbols":gral_halt_fail_only_symbols,
+              "ritr_halt_fail_only_replay":ritr_halt_fail_only_replay,
+              "ritr_halt_fail_only_symbols":ritr_halt_fail_only_symbols,
               "official_listing_fail_only_replay":official_listing_fail_only_replay,
               "official_listing_fail_only_symbols":official_listing_fail_only_symbols,
               "historical_halt_fail_only_replay":historical_halt_fail_only_replay,
@@ -660,6 +679,7 @@ jobs:
                   "RECOVER_FROZEN_COMPLETED_EPOCH" if recover else
                   "REPLAY_OFFICIAL_RECENT_LISTING_FAIL_ONLY" if official_listing_fail_only_replay else
                   "REPLAY_OFFICIAL_HISTORICAL_HALT_FAIL_ONLY" if historical_halt_fail_only_replay else
+                  "REPLAY_OFFICIAL_RITR_SUSPENSION_FAIL_ONLY" if ritr_halt_fail_only_replay else
                   "REPAIR_BLOCKED_PRICE_DV30_COVERAGE" if coverage_repair else
                   "REFRESH_BLOCKED_RESOLVER_REQUEST" if resolver_refresh else
                   "APPLY_TERMINAL_OVERRIDE_BRIDGE" if bridge_refresh else
@@ -855,6 +875,29 @@ jobs:
               assert ev.get("no_synthetic_bar") is True and ev.get("decision_direction")=="FAIL_ONLY_NEVER_PASS"
               assert sym in changed
           print("XRAY_HISTORICAL_HALT_FACTORY_REPLAY=PASS "+",".join(expected))
+          PY
+      - name: Validate exact-ASOF RITR suspension FAIL-only
+        if: steps.identity_gate.outputs.ready == 'true' && steps.rollover.outputs.ritr_halt_fail_only_replay == 'true'
+        run: |
+          python - <<'PY'
+          import json
+          p=json.load(open("nasdaq-xray/canonical_current_price_dv30.json"))
+          row=(p.get("results") or {}).get("RITR") or {}
+          ev=row.get("info") or {}
+          if not (p.get("asof_et")=="2026-12-11"
+                  and row.get("status")=="FAIL_DV30_INSUFFICIENT_SESSIONS"
+                  and row.get("provenance")=="EXACT_20261211_OFFICIAL_RITR_SUSPENSION_FAIL_ONLY"
+                  and ev.get("asof_et")==p.get("asof_et")
+                  and ev.get("source_queue_hash")==p.get("source_master_queue_hash")
+                  and ev.get("decision_direction")=="FAIL_ONLY_NEVER_PASS"
+                  and ev.get("no_synthetic_bar") is True
+                  and ev.get("max_possible_completed_sessions")==4
+                  and ev.get("observed_usable_sessions")==4
+                  and len(ev.get("missing_sessions") or [])==26
+                  and "RITR" in (p.get("historical_halt_terminalized_symbols") or [])
+                  and "RITR" not in (p.get("pass_symbols") or [])):
+              raise RuntimeError("RITR_FAIL_ONLY_REPLAY_NOT_PROVEN")
+          print("XRAY_RITR_SUSPENSION_FACTORY_REPLAY=PASS_FAIL_ONLY")
           PY
       - name: Validate official recent-listing fail-only replay
         if: steps.identity_gate.outputs.ready == 'true' && (steps.rollover.outputs.official_listing_fail_only_replay == 'true')
