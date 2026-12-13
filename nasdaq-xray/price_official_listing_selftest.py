@@ -15,6 +15,13 @@ ROOT=Path(__file__).resolve().parent
 REGISTRY=ROOT/"price_official_listing_registry.json"
 ASOF="2026-10-09"
 EXPECTED_SYMBOLS={"ACCV","ADRX","AIOK","BBCI","CHWM","ETRA","OIG","RTSN","RZAI","TBCV","TRXB","WQEY","XIII"}
+DEC11_ASOF="2026-12-11"
+DEC11_LISTINGS={
+    "ANT":("2026-11-19",16,"NASDAQ_TRADER_PRIMARY","https://www.nasdaqtrader.com/TraderNews.aspx?id=DTN2026-28"),
+    "CLYD":("2026-11-23",14,"NASDAQ_TRADER_PRIMARY","https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-859"),
+    "NACB":("2026-12-09",3,"NASDAQ_TRADER_PRIMARY","https://www.nasdaqtrader.com/TraderNews.aspx?id=DTN2026-30"),
+    "RACV":("2026-12-02",8,"SEC_PRIMARY","https://www.sec.gov/Archives/edgar/data/2137779/000119312526487156/d59242dex991.htm"),
+}
 
 
 def main():
@@ -24,7 +31,8 @@ def main():
     assert registry.get("execution")=="NONE"
     assert registry.get("real_money")=="NO-GO"
     assert registry.get("unknown_never_pass") is True
-    assert set(registry.get("records") or {})==EXPECTED_SYMBOLS
+    if set(registry.get("records") or {})!=EXPECTED_SYMBOLS|set(DEC11_LISTINGS):
+        raise RuntimeError("OFFICIAL_LISTING_REGISTRY_COHORT_MISMATCH")
 
     exp30=expected30(ASOF)
     assert len(exp30)==30 and exp30[-1]==ASOF,exp30
@@ -38,6 +46,24 @@ def main():
         assert ev.get("no_synthetic_bar") is True,ev
         assert 0 < int(ev.get("max_possible_completed_sessions_in_exact30_window",-1)) < 30,ev
         assert ev.get("source_url"),ev
+
+    # Validate the new registry cohort at its own ASOF, without weakening
+    # the historical October cohort or admitting future evidence.
+    dec30=expected30(DEC11_ASOF)
+    if len(dec30)!=30 or dec30[-1]!=DEC11_ASOF or dec30[0]!="2026-10-30":
+        raise RuntimeError("DEC11_EXACT30_CALENDAR_MISMATCH")
+    for sym,(first,count,authority,url) in sorted(DEC11_LISTINGS.items()):
+        rec=registry["records"][sym]
+        ev=official_recent_listing_terminal(registry,sym,DEC11_ASOF,dec30)
+        if (rec.get("first_trade_date"),rec.get("authority"),rec.get("source_url"))!=(first,authority,url):
+            raise RuntimeError("DEC11_LISTING_SOURCE_MISMATCH:"+sym)
+        if not (ev and ev.get("max_possible_completed_sessions_in_exact30_window")==count
+                and ev.get("asof_et")==DEC11_ASOF
+                and ev.get("decision_direction")=="FAIL_ONLY_NEVER_PASS"
+                and ev.get("no_synthetic_bar") is True):
+            raise RuntimeError("DEC11_LISTING_FAIL_ONLY_MISMATCH:"+sym)
+        if official_recent_listing_terminal(registry,sym,ASOF,exp30) is not None:
+            raise RuntimeError("DEC11_LISTING_FUTURE_EVIDENCE:"+sym)
 
     # A symbol absent from the official registry can never be terminalized.
     assert official_recent_listing_terminal(registry,"GRAL",ASOF,exp30) is None
