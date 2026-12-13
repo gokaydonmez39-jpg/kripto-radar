@@ -3203,9 +3203,10 @@
   "c417_rallies_primary_post_recovery_veto_symbols": [],
   "counts": {
     "FAIL_DV30": 1224,
+    "FAIL_DV30_INSUFFICIENT_SESSIONS": 5,
     "FAIL_PRICE": 1413,
     "FAIL_PRICE_NO_ASOF_BAR": 9,
-    "UNKNOWN": 535
+    "UNKNOWN": 530
   },
   "current_baseline_reuse": true,
   "exception_bridge_meta": {
@@ -3257,11 +3258,13 @@
   "global_asof_sentinel_fast_fail": false,
   "gral_same_asof_halt_fail_only_count": 0,
   "gral_same_asof_halt_fail_only_symbols": [],
-  "historical_halt_terminalized_count": 0,
-  "historical_halt_terminalized_symbols": [],
+  "historical_halt_terminalized_count": 1,
+  "historical_halt_terminalized_symbols": [
+    "RITR"
+  ],
   "monotonic_legacy_pass_reuse_count": 0,
   "official_halt_guard_meta": {
-    "content_sha256": "7c1db7d0cb6cbcc47f9301313793e223f5ffd517648fd199fd2e9ff1953ed599",
+    "content_sha256": "a8a38f147140603b592e24677dabddf92b8b168d5152c4057b8d1ce3c6568492",
     "path": "/home/runner/work/kripto-radar/kripto-radar/nasdaq-xray/canonical_official_source_guard.json",
     "source_status": "PASS",
     "status": "PASS"
@@ -3269,13 +3272,18 @@
   "official_halt_terminalized_count": 0,
   "official_halt_terminalized_symbols": [],
   "official_listing_registry_meta": {
-    "content_sha256": "5c0cc4d652a9a175b11c78cc5c15d38f30017ea9f204615e3105f58f239b794b",
+    "content_sha256": "30aa0c9f9fb08ec008b9459b38f233e41f9c002b67f6d1ebdb2ecefd5849372f",
     "path": "/home/runner/work/kripto-radar/kripto-radar/nasdaq-xray/price_official_listing_registry.json",
-    "record_count": 13,
+    "record_count": 17,
     "status": "PASS"
   },
-  "official_listing_terminalized_count": 0,
-  "official_listing_terminalized_symbols": [],
+  "official_listing_terminalized_count": 4,
+  "official_listing_terminalized_symbols": [
+    "ANT",
+    "CLYD",
+    "NACB",
+    "RACV"
+  ],
   "pass_count": 0,
   "pass_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "pass_symbols": [],
@@ -7221,10 +7229,20 @@
     },
     "ANT": {
       "info": {
-        "reason": "AUTHENTICATED_SIP_RESOLVER_BRIDGE_REQUIRED"
+        "asof_et": "2026-12-11",
+        "decision_direction": "FAIL_ONLY_NEVER_PASS",
+        "evidence_kind": "IPO_FIRST_TRADING_DATE",
+        "exact30_window_start": "2026-10-30",
+        "first_trade_date": "2026-11-19",
+        "max_possible_completed_sessions_in_exact30_window": 16,
+        "no_synthetic_bar": true,
+        "proof": "OFFICIAL_FIRST_TRADE_DATE_AFTER_EXACT30_WINDOW_START",
+        "reason": "OFFICIAL_RECENT_LISTING_LT_30_COMPLETED_SESSIONS",
+        "source": "NASDAQ_TRADER_PRIMARY",
+        "source_url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=DTN2026-28"
       },
-      "provenance": "DYNAMIC_BRIDGE_DEFERRED",
-      "status": "UNKNOWN"
+      "provenance": "OFFICIAL_RECENT_LISTING_FAIL_ONLY",
+      "status": "FAIL_DV30_INSUFFICIENT_SESSIONS"
     },
     "ANTA": {
       "info": {
@@ -16730,10 +16748,20 @@
     },
     "CLYD": {
       "info": {
-        "reason": "AUTHENTICATED_SIP_RESOLVER_BRIDGE_REQUIRED"
+        "asof_et": "2026-12-11",
+        "decision_direction": "FAIL_ONLY_NEVER_PASS",
+        "evidence_kind": "CORPORATE_ACTION_EFFECTIVE_FIRST_TRADING_DATE",
+        "exact30_window_start": "2026-10-30",
+        "first_trade_date": "2026-11-23",
+        "max_possible_completed_sessions_in_exact30_window": 14,
+        "no_synthetic_bar": true,
+        "proof": "OFFICIAL_FIRST_TRADE_DATE_AFTER_EXACT30_WINDOW_START",
+        "reason": "OFFICIAL_RECENT_LISTING_LT_30_COMPLETED_SESSIONS",
+        "source": "NASDAQ_TRADER_PRIMARY",
+        "source_url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-859"
       },
-      "provenance": "DYNAMIC_BRIDGE_DEFERRED",
-      "status": "UNKNOWN"
+      "provenance": "OFFICIAL_RECENT_LISTING_FAIL_ONLY",
+      "status": "FAIL_DV30_INSUFFICIENT_SESSIONS"
     },
     "CLYM": {
       "info": {
@@ -42940,10 +42968,20 @@
     },
     "NACB": {
       "info": {
-        "reason": "AUTHENTICATED_SIP_RESOLVER_BRIDGE_REQUIRED"
+        "asof_et": "2026-12-11",
+        "decision_direction": "FAIL_ONLY_NEVER_PASS",
+        "evidence_kind": "NASDAQ_FIRST_TRADE_AFTER_OTC_BUSINESS_COMBINATION",
+        "exact30_window_start": "2026-10-30",
+        "first_trade_date": "2026-12-09",
+        "max_possible_completed_sessions_in_exact30_window": 3,
+        "no_synthetic_bar": true,
+        "proof": "OFFICIAL_FIRST_TRADE_DATE_AFTER_EXACT30_WINDOW_START",
+        "reason": "OFFICIAL_RECENT_LISTING_LT_30_COMPLETED_SESSIONS",
+        "source": "NASDAQ_TRADER_PRIMARY",
+        "source_url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=DTN2026-30"
       },
-      "provenance": "DYNAMIC_BRIDGE_DEFERRED",
-      "status": "UNKNOWN"
+      "provenance": "OFFICIAL_RECENT_LISTING_FAIL_ONLY",
+      "status": "FAIL_DV30_INSUFFICIENT_SESSIONS"
     },
     "NAGE": {
       "info": {
@@ -52513,10 +52551,20 @@
     },
     "RACV": {
       "info": {
-        "reason": "AUTHENTICATED_SIP_RESOLVER_BRIDGE_REQUIRED"
+        "asof_et": "2026-12-11",
+        "decision_direction": "FAIL_ONLY_NEVER_PASS",
+        "evidence_kind": "IPO_FIRST_TRADING_DATE",
+        "exact30_window_start": "2026-10-30",
+        "first_trade_date": "2026-12-02",
+        "max_possible_completed_sessions_in_exact30_window": 8,
+        "no_synthetic_bar": true,
+        "proof": "OFFICIAL_FIRST_TRADE_DATE_AFTER_EXACT30_WINDOW_START",
+        "reason": "OFFICIAL_RECENT_LISTING_LT_30_COMPLETED_SESSIONS",
+        "source": "SEC_PRIMARY",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/2137779/000119312526487156/d59242dex991.htm"
       },
-      "provenance": "DYNAMIC_BRIDGE_DEFERRED",
-      "status": "UNKNOWN"
+      "provenance": "OFFICIAL_RECENT_LISTING_FAIL_ONLY",
+      "status": "FAIL_DV30_INSUFFICIENT_SESSIONS"
     },
     "RADX": {
       "info": {
@@ -53769,10 +53817,66 @@
     },
     "RITR": {
       "info": {
-        "reason": "AUTHENTICATED_SIP_RESOLVER_BRIDGE_REQUIRED"
+        "alpha_authority": false,
+        "asof_et": "2026-12-11",
+        "decision_direction": "FAIL_ONLY_NEVER_PASS",
+        "execution": "NONE",
+        "expected_session_count": 30,
+        "max_possible_completed_sessions": 4,
+        "missing_sessions": [
+          "2026-10-30",
+          "2026-11-02",
+          "2026-11-03",
+          "2026-11-04",
+          "2026-11-05",
+          "2026-11-06",
+          "2026-11-09",
+          "2026-11-10",
+          "2026-11-11",
+          "2026-11-12",
+          "2026-11-13",
+          "2026-11-16",
+          "2026-11-17",
+          "2026-11-18",
+          "2026-11-19",
+          "2026-11-20",
+          "2026-11-23",
+          "2026-11-24",
+          "2026-11-25",
+          "2026-11-27",
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03",
+          "2026-12-04",
+          "2026-12-07"
+        ],
+        "nasdaq_reference_url": "https://www.nasdaqtrader.com/Trader.aspx?from=05%2F21%2F2024&id=nasdaq-security-status-updates&page=325",
+        "no_synthetic_bar": true,
+        "observed_sessions": [
+          "2026-12-08",
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11"
+        ],
+        "observed_usable_sessions": 4,
+        "prior_source_url": "https://www.sec.gov/Archives/edgar/data/1951229/000121390026100503/ea0305520-6k_reitar.htm",
+        "proof": "SEC_FILED_NASDAQ_SUSPENSION_INTERVAL_PLUS_SAME_ASOF_SIP_SESSION_DATES",
+        "real_money": "NO-GO",
+        "reason": "OFFICIAL_NASDAQ_SUSPENSION_EXACT30_INSUFFICIENT_SESSIONS",
+        "resumption_date": "2026-12-08",
+        "schema": "XRAY_PRICE_RITR_20261211_SUSPENSION_FAIL_ONLY_V1",
+        "sip_observation_scope": "INTERACTIVE_CONNECTOR_DATE_COVERAGE_ONLY",
+        "source": "SEC_PRIMARY",
+        "source_queue_hash": "e0f0f4f1d417cc50e7efeaf58f3828b16b188f3284cd39e311c442f9e08abde1",
+        "source_request_git_blob_sha": "43dd717550b2fd9d611952e8106150ce52f5ab65",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1951229/000121390026127057/ea0314665-6k_reitar.htm",
+        "suspension_start_inclusive": "2026-09-17",
+        "symbol": "RITR",
+        "unknown_never_pass": true
       },
-      "provenance": "DYNAMIC_BRIDGE_DEFERRED",
-      "status": "UNKNOWN"
+      "provenance": "EXACT_20261211_OFFICIAL_RITR_SUSPENSION_FAIL_ONLY",
+      "status": "FAIL_DV30_INSUFFICIENT_SESSIONS"
     },
     "RIVN": {
       "info": {
@@ -69145,7 +69249,7 @@
     "dv30": ">=50000000 exact30 median",
     "price": ">=5"
   },
-  "unknown_count": 535,
+  "unknown_count": 530,
   "unknown_never_pass": true,
   "unknown_symbols": [
     "AAL",
@@ -69182,7 +69286,6 @@
     "AMKR",
     "AMZN",
     "ANGH",
-    "ANT",
     "APA",
     "APLD",
     "APP",
@@ -69251,7 +69354,6 @@
     "CIFR",
     "CINF",
     "CLPS",
-    "CLYD",
     "CMCSA",
     "CME",
     "COCO",
@@ -69465,7 +69567,6 @@
     "MWH",
     "MXL",
     "MYRG",
-    "NACB",
     "NAVN",
     "NBIS",
     "NBIX",
@@ -69529,7 +69630,6 @@
     "QCOM",
     "QLYS",
     "QNT",
-    "RACV",
     "RARE",
     "RDIB",
     "RDNT",
@@ -69541,7 +69641,6 @@
     "RGLD",
     "RGTI",
     "RIOT",
-    "RITR",
     "RIVN",
     "RKLB",
     "RLAY",

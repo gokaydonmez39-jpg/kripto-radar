@@ -706,7 +706,7 @@
     "dv30": ">=50000000 exact30 median",
     "price": ">=5"
   },
-  "price_unknown_count": 535,
+  "price_unknown_count": 530,
   "price_unknown_detail": {
     "AAL": {
       "price_result": {
@@ -1047,16 +1047,6 @@
         "status": "UNKNOWN"
       },
       "security_name": "Anghami Inc. - Ordinary Shares"
-    },
-    "ANT": {
-      "price_result": {
-        "info": {
-          "reason": "AUTHENTICATED_SIP_RESOLVER_BRIDGE_REQUIRED"
-        },
-        "provenance": "DYNAMIC_BRIDGE_DEFERRED",
-        "status": "UNKNOWN"
-      },
-      "security_name": "Anthropic, PBC - Class A Common Stock"
     },
     "APA": {
       "price_result": {
@@ -1737,16 +1727,6 @@
         "status": "UNKNOWN"
       },
       "security_name": "CLPS Incorporation - Common Stock"
-    },
-    "CLYD": {
-      "price_result": {
-        "info": {
-          "reason": "AUTHENTICATED_SIP_RESOLVER_BRIDGE_REQUIRED"
-        },
-        "provenance": "DYNAMIC_BRIDGE_DEFERRED",
-        "status": "UNKNOWN"
-      },
-      "security_name": "Clywedog Therapeutics Holdings, Inc. - Common Stock"
     },
     "CMCSA": {
       "price_result": {
@@ -3878,16 +3858,6 @@
       },
       "security_name": "MYR Group, Inc. - Common Stock"
     },
-    "NACB": {
-      "price_result": {
-        "info": {
-          "reason": "AUTHENTICATED_SIP_RESOLVER_BRIDGE_REQUIRED"
-        },
-        "provenance": "DYNAMIC_BRIDGE_DEFERRED",
-        "status": "UNKNOWN"
-      },
-      "security_name": "National Capital Bancorp, Inc. - Common Stock"
-    },
     "NAVN": {
       "price_result": {
         "info": {
@@ -4518,16 +4488,6 @@
       },
       "security_name": "Quantinuum Inc. - Class A Common Stock"
     },
-    "RACV": {
-      "price_result": {
-        "info": {
-          "reason": "AUTHENTICATED_SIP_RESOLVER_BRIDGE_REQUIRED"
-        },
-        "provenance": "DYNAMIC_BRIDGE_DEFERRED",
-        "status": "UNKNOWN"
-      },
-      "security_name": "Research Alliance Corporation V - Ordinary Shares"
-    },
     "RARE": {
       "price_result": {
         "info": {
@@ -4637,16 +4597,6 @@
         "status": "UNKNOWN"
       },
       "security_name": "Riot Platforms, Inc. - Common Stock"
-    },
-    "RITR": {
-      "price_result": {
-        "info": {
-          "reason": "AUTHENTICATED_SIP_RESOLVER_BRIDGE_REQUIRED"
-        },
-        "provenance": "DYNAMIC_BRIDGE_DEFERRED",
-        "status": "UNKNOWN"
-      },
-      "security_name": "Reitar Logtech Holdings Limited - Class A Ordinary Shares"
     },
     "RIVN": {
       "price_result": {
@@ -6059,7 +6009,7 @@
       "security_name": "Zscaler, Inc. - Common Stock"
     }
   },
-  "price_unknown_hash": "d43f3f0a21a55730a159e4863d76b001926269da3e5db7910ce5437a969eba53",
+  "price_unknown_hash": "097746c7d0ad50b24a4faa19d2dd2a656726b1dd8792c402cd1909db01a9521b",
   "price_unknown_symbols": [
     "AAL",
     "AAOI",
@@ -6095,7 +6045,6 @@
     "AMKR",
     "AMZN",
     "ANGH",
-    "ANT",
     "APA",
     "APLD",
     "APP",
@@ -6164,7 +6113,6 @@
     "CIFR",
     "CINF",
     "CLPS",
-    "CLYD",
     "CMCSA",
     "CME",
     "COCO",
@@ -6378,7 +6326,6 @@
     "MWH",
     "MXL",
     "MYRG",
-    "NACB",
     "NAVN",
     "NBIS",
     "NBIX",
@@ -6442,7 +6389,6 @@
     "QCOM",
     "QLYS",
     "QNT",
-    "RACV",
     "RARE",
     "RDIB",
     "RDNT",
@@ -6454,7 +6400,6 @@
     "RGLD",
     "RGTI",
     "RIOT",
-    "RITR",
     "RIVN",
     "RKLB",
     "RLAY",
@@ -6621,12 +6566,13 @@
   "source_overlay_path": "nasdaq-xray/canonical_current_resolution_overlay.json",
   "source_pointer_blob_sha": "11761c589063d28d8795621844c9ce8f965dd911",
   "source_pointer_path": "nasdaq-xray/chatgpt_canonical_state_v2.json",
-  "source_price_blob_sha": "7ea61a13ec282f59628dbf89fe7c40116ef83f53",
+  "source_price_blob_sha": "a203bd9a18cf67d1af51c09538bfd4b3fa183e3d",
   "source_price_counts": {
     "FAIL_DV30": 1224,
+    "FAIL_DV30_INSUFFICIENT_SESSIONS": 5,
     "FAIL_PRICE": 1413,
     "FAIL_PRICE_NO_ASOF_BAR": 9,
-    "UNKNOWN": 535
+    "UNKNOWN": 530
   },
   "source_price_global_asof_sentinel_fast_fail": false,
   "source_price_pass_count": 0,
@@ -6637,8 +6583,8 @@
   "source_unknowns_blob_sha": "f6c99b53517689a97bb298eb7faa1a0b16fbef1d",
   "source_unknowns_path": "nasdaq-xray/canonical_current_unknowns.json",
   "status": "READY",
-  "symbol_count": 535,
-  "symbol_hash": "d43f3f0a21a55730a159e4863d76b001926269da3e5db7910ce5437a969eba53",
+  "symbol_count": 530,
+  "symbol_hash": "097746c7d0ad50b24a4faa19d2dd2a656726b1dd8792c402cd1909db01a9521b",
   "symbols": [
     "AAL",
     "AAOI",
@@ -6674,7 +6620,6 @@
     "AMKR",
     "AMZN",
     "ANGH",
-    "ANT",
     "APA",
     "APLD",
     "APP",
@@ -6743,7 +6688,6 @@
     "CIFR",
     "CINF",
     "CLPS",
-    "CLYD",
     "CMCSA",
     "CME",
     "COCO",
@@ -6957,7 +6901,6 @@
     "MWH",
     "MXL",
     "MYRG",
-    "NACB",
     "NAVN",
     "NBIS",
     "NBIX",
@@ -7021,7 +6964,6 @@
     "QCOM",
     "QLYS",
     "QNT",
-    "RACV",
     "RARE",
     "RDIB",
     "RDNT",
@@ -7033,7 +6975,6 @@
     "RGLD",
     "RGTI",
     "RIOT",
-    "RITR",
     "RIVN",
     "RKLB",
     "RLAY",

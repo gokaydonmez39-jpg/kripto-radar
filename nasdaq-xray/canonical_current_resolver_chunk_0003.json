@@ -1,7 +1,7 @@
 {
   "asof_et": "2026-12-11",
   "chunk_index": 3,
-  "chunk_symbol_hash": "946c4e374a8a88fe48b83ea34d9e637c7791ed439354a87036a64434246da517",
+  "chunk_symbol_hash": "fd62bea9abd0013acab4d3beca1fead3490d35d1c48a498c8dff89b6751ffc8d",
   "chunk_total": 6,
   "compiled_policy_blob_sha": "16c50cc8f887a5234a4be23862d7c8d0e564b0ac",
   "compiled_policy_hash": "68684c130849016dd5148c1afdaa888766dc8070506af892420e493629a92fa4",
@@ -9,14 +9,12 @@
   "execution": "NONE",
   "queue_hash": "e0f0f4f1d417cc50e7efeaf58f3828b16b188f3284cd39e311c442f9e08abde1",
   "real_money": "NO-GO",
-  "request_blob_sha": "43dd717550b2fd9d611952e8106150ce52f5ab65",
+  "request_blob_sha": "2b38f4dedb27d26ba1836bbcbb3a1535ff0b9632",
   "request_path": "nasdaq-xray/canonical_current_resolver_request.json",
   "schema": "XRAY_RESOLVER_REQUEST_CHUNK_V1",
   "symbol_count": 100,
-  "symbol_hash": "d43f3f0a21a55730a159e4863d76b001926269da3e5db7910ce5437a969eba53",
+  "symbol_hash": "097746c7d0ad50b24a4faa19d2dd2a656726b1dd8792c402cd1909db01a9521b",
   "symbols": [
-    "GILD",
-    "GLNG",
     "GLPI",
     "GLXY",
     "GM",
@@ -114,7 +112,9 @@
     "MGNI",
     "MIDD",
     "MIRM",
-    "MKSI"
+    "MKSI",
+    "MKTX",
+    "MMED"
   ],
   "task_id": "6a825366222081918997094d76e6ae46",
   "unknown_never_pass": true
