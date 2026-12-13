@@ -28,6 +28,7 @@ on:
     workflows:
       - "XRAY Canonical Current Pre-MC Factory"
     types: [completed]
+    branches: [main]
   # Independent fallback. Pre-MC can be dispatched by an Actions scheduler:
   # chained workflow_run may not start under GitHub's event/depth limits.
   # Match the existing weekday Pre-MC cron with a later minute.
@@ -81,7 +82,7 @@ jobs:
           python -O nasdaq-xray/personal_research_diagnostics.py --selftest
   publish:
     needs: [offline-regression]
-    if: ${{ github.event_name != 'pull_request' && github.event_name != 'push' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success') }}
+    if: ${{ github.event_name != 'pull_request' && github.event_name != 'push' && (((github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.head_repository.full_name == github.repository && (github.event.workflow_run.event == 'schedule' || github.event.workflow_run.event == 'push' || github.event.workflow_run.event == 'workflow_dispatch'))) }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
