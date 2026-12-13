@@ -34,6 +34,8 @@ jobs:
   audit:
     runs-on: ubuntu-latest
     timeout-minutes: 4
+    outputs:
+      phoenix_due: ${{ steps.phoenix_calendar.outputs.due }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -43,6 +45,29 @@ jobs:
           python-version: "3.12"
       - name: Install pinned Nasdaq calendar for independent watchdog
         run: python -m pip install --disable-pip-version-check pandas_market_calendars==5.4.0
+      - name: Select existing opening window (no market-data IO)
+        id: phoenix_calendar
+        if: github.event_name == 'schedule' && github.ref == 'refs/heads/main' && github.run_attempt == 1
+        continue-on-error: true
+        run: |
+          python - <<'PY'
+          import os
+          from datetime import datetime, timedelta, timezone
+          from zoneinfo import ZoneInfo
+          import pandas_market_calendars as mcal
+          now = datetime.now(timezone.utc)
+          day = now.astimezone(ZoneInfo('America/New_York')).date()
+          schedule = mcal.get_calendar('NASDAQ').schedule(start_date=day, end_date=day)
+          due = False
+          if len(schedule) == 1:
+              opened = schedule.iloc[0]['market_open'].to_pydatetime()
+              due = opened - timedelta(minutes=90) <= now <= opened + timedelta(minutes=45)
+          elif len(schedule) != 0:
+              raise RuntimeError('PHOENIX_CALENDAR_AMBIGUOUS')
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              out.write('due=' + ('true' if due else 'false') + '\n')
+          print('PHOENIX_OPENING_DUE=' + str(due).lower())
+          PY
       - name: Dated preopen watch retirement, no duplicate trigger chain
         run: python nasdaq-xray/retired_09oct_watch_topology_selftest.py
       - name: Compile and regress failure classes
@@ -59,6 +84,8 @@ jobs:
           python -m unittest discover -s nasdaq-xray -p 'test_root_semantic_stall_circuit.py' -q
           python -O -m unittest discover -s nasdaq-xray -p 'test_root_semantic_stall_circuit.py' -q
       - name: Double-read and dispatch existing root only if stale
+        # A release push is not a natural recovery trigger.
+        if: github.event_name != 'push'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python nasdaq-xray/github_native_root_watchdog.py --out /tmp/xray_native_watchdog.json
@@ -85,3 +112,30 @@ jobs:
             /tmp/xray_native_chain_health.json
           if-no-files-found: ignore
           retention-days: 7
+  phoenix-opening-audit:
+    needs: audit
+    # Missing calendar output is not a closed market; use independent calendar.
+    # Public standard runner only, no new cron and no added artifact/cache storage.
+    if: >-
+      always() && !cancelled() && github.event_name == 'schedule' &&
+      github.ref == 'refs/heads/main' && github.run_attempt == 1 &&
+      github.event.repository.private == false && needs.audit.outputs.phoenix_due != 'false'
+    permissions:
+      contents: read
+      actions: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.12"
+      - name: Install pinned calendars (no cache)
+        run: python -m pip install --disable-pip-version-check --no-cache-dir pandas_market_calendars==5.4.0 exchange_calendars==4.13.1
+      - name: PHOENIX SENTINEL scoped read-only opening receipt
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python nasdaq-xray/phoenix_sentinel.py --out "$RUNNER_TEMP/phoenix_sentinel.json"
