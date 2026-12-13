@@ -7,6 +7,7 @@ from datetime import datetime
 from price_dv30_phase import eval_one, expected30, sina, classify
 from historical_halt_fail_only import apply_to_results as apply_historical_halt_fail_only
 from price_gral_halt_fail_only import apply_to_results as apply_official_gral_same_asof_fail_only
+from price_ritr_suspension_fail_only import apply_to_results as apply_ritr_suspension_fail_only
 
 ROOT=Path(__file__).resolve().parent
 INPUT=Path(os.getenv("XRAY_FULLSTATE_INPUT",str(ROOT/"canonical_full_hard_gate_20260930_state.json")))
@@ -1876,6 +1877,9 @@ def main():
     historical_halt_terminalized=apply_historical_halt_fail_only(
         results,asof,exp30
     )
+    historical_halt_terminalized.extend(apply_ritr_suspension_fail_only(
+        results,asof,exp30,s["queue_hash"]
+    ))
     # Historic Nasdaq GRAL Sep-23 full halt still lies in Oct-09 exact30.
     # Real same-ASOF Sina missing-session observation corroborates the
     # immutable official event. UNKNOWN/BLOCK -> FAIL only; NEVER PASS.
