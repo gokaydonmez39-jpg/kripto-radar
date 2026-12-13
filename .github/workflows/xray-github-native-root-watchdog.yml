@@ -45,7 +45,7 @@ jobs:
           python-version: "3.12"
       - name: Install pinned Nasdaq calendar for independent watchdog
         run: python -m pip install --disable-pip-version-check pandas_market_calendars==5.4.0
-      - name: Select existing opening window (no market-data IO)
+      - name: Select existing full-session window (no market-data IO)
         id: phoenix_calendar
         if: github.event_name == 'schedule' && github.ref == 'refs/heads/main' && github.run_attempt == 1
         continue-on-error: true
@@ -61,12 +61,15 @@ jobs:
           due = False
           if len(schedule) == 1:
               opened = schedule.iloc[0]['market_open'].to_pydatetime()
-              due = opened - timedelta(minutes=90) <= now <= opened + timedelta(minutes=45)
+              closed = schedule.iloc[0]['market_close'].to_pydatetime()
+              if closed <= opened:
+                  raise RuntimeError('PHOENIX_CALENDAR_INVALID')
+              due = opened - timedelta(minutes=90) <= now <= closed + timedelta(minutes=150)
           elif len(schedule) != 0:
               raise RuntimeError('PHOENIX_CALENDAR_AMBIGUOUS')
           with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
               out.write('due=' + ('true' if due else 'false') + '\n')
-          print('PHOENIX_OPENING_DUE=' + str(due).lower())
+          print('PHOENIX_SESSION_DUE=' + str(due).lower())
           PY
       - name: Dated preopen watch retirement, no duplicate trigger chain
         run: python nasdaq-xray/retired_09oct_watch_topology_selftest.py
@@ -135,7 +138,7 @@ jobs:
           python-version: "3.12"
       - name: Install pinned calendars (no cache)
         run: python -m pip install --disable-pip-version-check --no-cache-dir pandas_market_calendars==5.4.0 exchange_calendars==4.13.1
-      - name: PHOENIX SENTINEL scoped read-only opening receipt
+      - name: PHOENIX SENTINEL scoped read-only session receipt
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python nasdaq-xray/phoenix_sentinel.py --out "$RUNNER_TEMP/phoenix_sentinel.json"

@@ -11,6 +11,9 @@ on:
       - "nasdaq-xray/test_root_schedule_stall_preflight.py"
       - ".github/workflows/nasdaq-xray-daily.yml"
       - "nasdaq-xray/github_native_root_watchdog.py"
+      - "nasdaq-xray/phoenix_sentinel.py"
+      - "nasdaq-xray/test_prior_epoch.py"
+      - "nasdaq-xray/test_phoenix_sentinel.py"
       - ".github/workflows/xray-github-native-root-watchdog.yml"
       - ".github/workflows/xray-root-semantic-stall-ci.yml"
 
@@ -50,5 +53,74 @@ jobs:
           python -O -m unittest -v test_root_compute_run_provenance
           python -m unittest -v test_root_schedule_stall_preflight
           python -O -m unittest -v test_root_schedule_stall_preflight
+      - name: PHOENIX exact dual-calendar and offline regression gate
+        run: |
+          python -m venv "$RUNNER_TEMP/phoenix-ci"
+          P="$RUNNER_TEMP/phoenix-ci/bin/python"
+          "$P" -m pip install --disable-pip-version-check --no-cache-dir 'pandas==2.2.3' 'PyYAML==6.0.2' 'pandas_market_calendars==5.4.0' 'exchange_calendars==4.13.1'
+          "$P" -m pip check
+          "$P" - <<'PYCODE'
+          import ast
+          import datetime as dt
+          import importlib.metadata as md
+          import os
+          import pathlib
+          import sys
+          import tempfile
+          from unittest.mock import patch
+          import exchange_calendars as ec
+          import pandas_market_calendars as pmc
+          import yaml
+          sys.path.insert(0, 'nasdaq-xray')
+          from phoenix_sentinel import phase_context
+          def need(ok, reason):
+              if not ok:
+                  raise RuntimeError(reason)
+          need(md.version('pandas-market-calendars') == '5.4.0', 'PMC_VERSION')
+          need(md.version('exchange-calendars') == '4.13.1', 'EC_VERSION')
+          xnas = ec.get_calendar('XNAS')
+          nasdaq = pmc.get_calendar('NASDAQ')
+          # Fixed regression year, plus current year for forward maintenance.
+          years = sorted({2026, dt.datetime.now(dt.timezone.utc).year})
+          for year in years:
+              first, last = f'{year}-01-01', f'{year}-12-31'
+              actual = nasdaq.schedule(start_date=first, end_date=last)
+              expected = xnas.sessions_in_range(first, last)
+              days = [v.date().isoformat() for v in actual.index]
+              need(days == [v.date().isoformat() for v in expected], 'CALENDAR_SESSION_SET')
+              for day, row in zip(days, actual.itertuples()):
+                  need(row.market_open == xnas.session_open(day), 'CALENDAR_OPEN_' + day)
+                  need(row.market_close == xnas.session_close(day), 'CALENDAR_CLOSE_' + day)
+              print('PHOENIX_DUAL_CALENDAR_YEAR=' + str(year) + ' SESSIONS=' + str(len(days)))
+          # Execute the existing YAML selector, replacing only its wall-clock input.
+          workflow = yaml.load(pathlib.Path('.github/workflows/xray-github-native-root-watchdog.yml').read_text(), Loader=yaml.BaseLoader)
+          selector = [s['run'] for s in workflow['jobs']['audit']['steps'] if s.get('id') == 'phoenix_calendar']
+          need(len(selector) == 1, 'SELECTOR_ID')
+          shell = selector[0].splitlines()
+          need(shell[0] == "python - <<'PY'" and shell[-1] == 'PY', 'SELECTOR_SHAPE')
+          tree = ast.parse('\n'.join(shell[1:-1]))
+          clock = [n for n in tree.body if isinstance(n, ast.Assign) and len(n.targets) == 1 and isinstance(n.targets[0], ast.Name) and n.targets[0].id == 'now']
+          need(len(clock) == 1 and ast.unparse(clock[0].value) == 'datetime.now(timezone.utc)', 'CLOCK_SOURCE')
+          clock[0].value = ast.Name(id='fixture_time', ctx=ast.Load())
+          code = compile(ast.fix_missing_locations(tree), '<exact-selector>', 'exec')
+          points = []
+          for day in ('2026-03-06', '2026-03-09', '2026-10-30', '2026-11-02', '2026-11-27', '2026-12-24'):
+              opened = xnas.session_open(day).to_pydatetime()
+              closed = xnas.session_close(day).to_pydatetime()
+              for edge in (opened-dt.timedelta(minutes=90), opened+dt.timedelta(minutes=45), closed-dt.timedelta(minutes=15), closed+dt.timedelta(minutes=30), closed+dt.timedelta(minutes=90), closed+dt.timedelta(minutes=150)):
+                  points.extend(edge+dt.timedelta(seconds=d) for d in (-1, 0, 1))
+          points += [dt.datetime(2026,12,25,15,tzinfo=dt.timezone.utc), dt.datetime(2026,12,26,15,tzinfo=dt.timezone.utc)]
+          with tempfile.TemporaryDirectory() as temp:
+              output = pathlib.Path(temp) / 'output'
+              with patch.dict(os.environ, {'GITHUB_OUTPUT': str(output)}):
+                  for instant in points:
+                      output.write_text('')
+                      exec(code, {'fixture_time': instant})
+                      expected_due = phase_context(instant, xnas) is not None
+                      need(output.read_text() == 'due=' + str(expected_due).lower() + '\n', 'SELECTOR_ENGINE_MISMATCH_' + instant.isoformat())
+          print('PHOENIX_EXACT_SELECTOR_POINTS=' + str(len(points)) + ' PASS')
+          PYCODE
+          (cd nasdaq-xray && "$P" -m unittest -v test_phoenix_sentinel test_prior_epoch)
+          (cd nasdaq-xray && "$P" -O -m unittest -v test_phoenix_sentinel test_prior_epoch)
       - name: No dispatch, broker, private Sheet or new cron
         run: echo "XRAY_STALLED_ROOT_CIRCUIT_CI=OFFLINE_NO_DISPATCH_NO_MUTATION_NO_CRYPTO"

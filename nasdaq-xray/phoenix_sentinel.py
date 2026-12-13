@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""NASDAQ PHOENIX SENTINEL V1: read-only incident reducer and existing audit adapter.
+"""NASDAQ PHOENIX SENTINEL V2: read-only incident reducer and existing audit adapter.
 Never dispatches, trades, repairs production, writes external state or promotes alpha.
 All acceptance is scoped; missing provenance remains HOLD. Local output only.
 """
@@ -130,6 +130,98 @@ def session_context(now, calendar):
     previous = calendar.previous_session(today).date().isoformat()
     return today, previous
 
+def phase_for_bounds(now, opened, closed):
+    """Calendar-relative windows, never fixed Turkish/UTC wall-clock hours."""
+    if any(t.tzinfo is None or t.utcoffset() is None for t in (now, opened, closed)):
+        raise ValueError('TIMEZONE_REQUIRED')
+    now, opened, closed = (t.astimezone(UTC) for t in (now, opened, closed))
+    if closed <= opened or closed - opened <= timedelta(minutes=60):
+        raise ValueError('SESSION_BOUNDS_INVALID')
+    if now < opened - timedelta(minutes=90) or now > closed + timedelta(minutes=150):
+        return None
+    if now <= opened + timedelta(minutes=45):
+        return 'OPENING'
+    if now < closed - timedelta(minutes=15):
+        return 'INTRADAY'
+    if now <= closed + timedelta(minutes=30):
+        return 'CLOSING'
+    if now < closed + timedelta(minutes=90):
+        return 'EOD_WAIT'
+    return 'EOD'
+
+
+def phase_context(now, calendar):
+    if now.tzinfo is None or now.utcoffset() is None:
+        raise ValueError('TIMEZONE_REQUIRED')
+    session = now.astimezone(NY).date().isoformat()
+    if not calendar.is_session(session):
+        return None
+    phase = phase_for_bounds(now, calendar.session_open(session).to_pydatetime(),
+                             calendar.session_close(session).to_pydatetime())
+    if phase is None:
+        return None
+    return session, calendar.previous_session(session).date().isoformat(), phase
+
+
+def phase_receipt(session, prior, phase, now):
+    return {'schema': SCHEMA, 'project': PROJECT, 'session_et': session,
+            'prior_completed_asof_et': prior, 'phase': phase,
+            'observed_at_utc': now.astimezone(UTC).isoformat(),
+            'full_final': 'HOLD', 'production_release': 'NO-GO',
+            'execution': 'NONE', 'real_money': 'NO-GO', 'unknown_never_pass': True,
+            'external_mutations': 0, 'auto_repair_executed': False}
+
+
+def observe_intraday(reader, session, prior, now, expected_head):
+    """Light metadata observation, NOT a live market-data or signal receipt."""
+    result = phase_receipt(session, prior, 'INTRADAY', now)
+    result.update(scope='PRIOR_SESSION_PUBLICATION_METADATA_ONLY',
+                  status='INTRADAY_METADATA_HOLD', live_feed_verified=False)
+    try:
+        stable, _, files, head = reader.snapshot({
+            'orchestrator': 'orchestrator_state.json',
+            'terminal': 'canonical_current_terminal.json'})
+        bound = stable is True and head == expected_head and SHA.fullmatch(head) is not None
+        root, terminal = files['orchestrator'], files['terminal']
+        result.update(main_sha=head if bound else None, snapshot_bound=bound,
+                      root_prior_asof_exact=root.get('asof_et') == prior,
+                      terminal_prior_asof_exact=terminal.get('asof_et') == prior,
+                      terminal_no_trade=terminal.get('execution') == 'NONE' and terminal.get('real_money') == 'NO-GO')
+        if all(result.get(k) is True for k in ('snapshot_bound', 'root_prior_asof_exact',
+                                               'terminal_prior_asof_exact', 'terminal_no_trade')):
+            result['status'] = 'INTRADAY_METADATA_SCOPED_OK'
+    except Exception:
+        result['status'] = 'INTRADAY_METADATA_HOLD'
+    return result
+
+
+def observe_current_eod(reader, session, prior, phase, now, calendar, receipt, expected_head):
+    """Observe current-session EOD provisionally; never close the original uniqueness gate early."""
+    result = phase_receipt(session, prior, phase, now)
+    result.update(scope='CURRENT_SESSION_EOD_GITHUB_ONLY', eod_asof_et=session,
+                  status='CURRENT_EOD_PENDING_OR_HOLD', eod_window_complete=False,
+                  eod_receipt_observed=False, private_sheet_verified=False, device_ack='UNKNOWN')
+    try:
+        if reader.head() != expected_head:
+            result['diagnostic'] = 'SNAPSHOT_UNVERIFIED'
+            return result
+        witness = audit_prior_eod(session, now, calendar, reader.get, receipt, provisional=True)
+        bound = (reader.head() == expected_head and witness.get('asof_et') == session
+                 and witness.get('status') == 'PRIMARY_EOD_SIX_JOB_PROVEN_GH_ONLY'
+                 and type(witness.get('run_id')) is int and witness['run_id'] > 0
+                 and witness.get('source_event') == 'schedule' and witness.get('orders') is False
+                 and witness.get('ab_release_authorized') is False and witness.get('device_ack') == 'UNKNOWN')
+        if bound:
+            result.update(status='CURRENT_EOD_SIX_JOBS_OBSERVED_PROVISIONAL',
+                          eod_receipt_observed=True, eod_run_id=witness['run_id'], main_sha=expected_head)
+        else:
+            result['diagnostic'] = 'EOD_READ_OR_VALIDATION_UNAVAILABLE'
+    except Exception as exc:
+        allowed = PRIOR_EOD_ERRORS | getattr(receipt, 'PUBLIC_ERRORS', frozenset())
+        result['diagnostic'] = str(exc) if str(exc) in allowed else 'EOD_READ_OR_VALIDATION_UNAVAILABLE'
+    return result
+
+
 def unique_json(raw):
     def pairs(items):
         out = {}
@@ -208,7 +300,7 @@ def price_binding(price, resolver, master, blobs):
     except (KeyError, TypeError, ValueError, AttributeError):
         return False
 
-def audit_prior_eod(prior, now, calendar, get, receipt):
+def audit_prior_eod(prior, now, calendar, get, receipt, *, provisional=False):
     """Query the prior XNAS epoch, not a rolling 10-hour preopen lookback.
 
     The existing canonical six-job validator remains the acceptance authority.
@@ -218,10 +310,12 @@ def audit_prior_eod(prior, now, calendar, get, receipt):
         raise ValueError('PRIOR_EOD_SESSION_INVALID')
     start = calendar.session_close(prior).to_pydatetime().astimezone(UTC) + timedelta(minutes=45)
     end = start + timedelta(hours=10)
-    if now < end:
+    if now < start or (now < end and not provisional):
         raise ValueError('PRIOR_EOD_WINDOW_NOT_COMPLETE')
     utc = lambda t: t.strftime('%Y-%m-%dT%H:%M:%SZ')
-    query = urlencode({'per_page': 100, 'created': utc(start)+'..'+utc(end)})
+    # Provisional current-epoch observations cannot prove future uniqueness.
+    query_end = min(now, end) if provisional else end
+    query = urlencode({'per_page': 100, 'created': utc(start)+'..'+utc(query_end)})
     runs = get('/actions/workflows/xray-personal-477-eod.yml/runs?'+query)
     if (type(runs) is not dict or type(runs.get('total_count')) is not int
             or type(runs.get('workflow_runs')) is not list
@@ -252,23 +346,35 @@ def collect(now):
         raise RuntimeError('NATURAL_SCHEDULE_CONTEXT_REQUIRED')
     import exchange_calendars as ec
     calendar = ec.get_calendar('XNAS')
-    context = session_context(now, calendar)
+    context = phase_context(now, calendar)
     if context is None:
         return {'schema': SCHEMA, 'project': PROJECT, 'status': 'OUTSIDE_SESSION_OBSERVE_ONLY',
                 'full_final': 'HOLD', 'execution': 'NONE', 'real_money': 'NO-GO', 'external_mutations': 0}
-    session, prior = context
+    session, prior, phase = context
     token = os.getenv('GITHUB_TOKEN', '')
     if not token:
         raise RuntimeError('READ_TOKEN_UNAVAILABLE')
     if not SHA.fullmatch(os.getenv('GITHUB_SHA', '')) or not re.fullmatch(r'[1-9][0-9]*',os.getenv('GITHUB_RUN_ID','')):
         raise RuntimeError('RUN_METADATA_MISSING')
+    expected_head = os.environ['GITHUB_SHA']
+    def bind_observer(result):
+        result['observer_run_id'] = int(os.environ['GITHUB_RUN_ID'])
+        result['observer_checkout_sha'] = expected_head
+        result['observer_event'] = 'schedule'
+        return result
+    reader = GitHubReadOnly(token)
+    if phase == 'INTRADAY':
+        return bind_observer(observe_intraday(reader, session, prior, now, expected_head))
+    if phase in ('EOD_WAIT', 'EOD'):
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'personal-swing'))
+        import fallback_job_receipt as eod
+        return bind_observer(observe_current_eod(reader, session, prior, phase, now, calendar, eod, expected_head))
     import github_native_chain_health as health
     # Existing stable snapshot pins all source blobs to one main commit.
     obs = {'session_et': session, 'prior_completed_asof_et': prior,
            'observed_at_utc': now.isoformat(), 'main_stable': False,
            'provenance': 'EXISTING_GITHUB_READONLY_VALIDATORS'}
     try:
-        reader = GitHubReadOnly(token)
         mapping = dict(health.FILES, price='canonical_current_price_dv30.json')
         stable, blobs, objects, head = reader.snapshot(mapping)
         if stable and head == os.getenv('GITHUB_SHA'):
@@ -296,10 +402,9 @@ def collect(now):
     except Exception:
         obs['main_stable'] = False
     result = classify(obs)
-    result['observer_run_id'] = int(os.environ['GITHUB_RUN_ID'])
-    result['observer_checkout_sha'] = os.environ['GITHUB_SHA']
-    result['observer_event'] = 'schedule'
-    return result
+    result['phase'] = phase
+    result['scope'] = 'PRIOR_COMPLETED_SESSION_FULL_DIAGNOSTIC'
+    return bind_observer(result)
 
 def main():
     p = argparse.ArgumentParser()
