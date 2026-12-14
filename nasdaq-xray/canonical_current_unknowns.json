@@ -1,23 +1,23 @@
 {
-  "asof_et": "2026-12-11",
+  "asof_et": "2026-12-14",
   "by_reason": {
-    "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY": 3181
+    "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY": 3182
   },
   "by_status": {
-    "UNKNOWN_STATIC": 3181
+    "UNKNOWN_STATIC": 3182
   },
   "execution": "NONE",
-  "official_footer": "File Creation Time: 1211202617:01|||||||",
+  "official_footer": "File Creation Time: 1214202618:01|||||||",
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_UNKNOWN_MANIFEST_V2",
   "source_counts": {
-    "UNKNOWN_STATIC": 3181
+    "UNKNOWN_STATIC": 3182
   },
-  "source_queue_hash": "e0f0f4f1d417cc50e7efeaf58f3828b16b188f3284cd39e311c442f9e08abde1",
-  "source_state_hash": "218f106adf155d178128fe6381d5c9e00eea4d634ae0d335358f91ef86241c8a",
-  "source_unknown_count": 3181,
+  "source_queue_hash": "60e76b960fd2862bbe52a67af8dcdd1176b9a1ba1c24904ef30e09ce7798f8a0",
+  "source_state_hash": "471db1f6d5ebe55c3b83d24833d1fc2e8ff4405e631c51b1057c83c34ceabce1",
+  "source_unknown_count": 3182,
   "task_id": "6a825366222081918997094d76e6ae46",
-  "unknown_count": 3181,
+  "unknown_count": 3182,
   "unknowns": {
     "AACG": {
       "attempts": 0,
@@ -161,6 +161,24 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "Aardvark Therapeutics, Inc. - Common Stock",
+      "status": "UNKNOWN_STATIC"
+    },
+    "AASE": {
+      "attempts": 0,
+      "discovery": {
+        "country": null,
+        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
+        "industry": null,
+        "screener_market_cap": null,
+        "screener_price": null,
+        "screener_volume": null,
+        "sector": null
+      },
+      "info": {
+        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
+        "source": "MASTER_IDENTITY_ONLY_MODE"
+      },
+      "security_name": "Agassi Sports Entertainment Corp. - Common stock",
       "status": "UNKNOWN_STATIC"
     },
     "ABAT": {
@@ -5579,6 +5597,24 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "Anteris Technologies Global Corp. - Common Stock",
+      "status": "UNKNOWN_STATIC"
+    },
+    "AVRX": {
+      "attempts": 0,
+      "discovery": {
+        "country": null,
+        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
+        "industry": null,
+        "screener_market_cap": null,
+        "screener_price": null,
+        "screener_volume": null,
+        "sector": null
+      },
+      "info": {
+        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
+        "source": "MASTER_IDENTITY_ONLY_MODE"
+      },
+      "security_name": "Avere Therapeutics, Inc. - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
     "AVT": {
@@ -19421,6 +19457,24 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "Farmers National Banc Corp. - Common Stock",
+      "status": "UNKNOWN_STATIC"
+    },
+    "FMND": {
+      "attempts": 0,
+      "discovery": {
+        "country": null,
+        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
+        "industry": null,
+        "screener_market_cap": null,
+        "screener_price": null,
+        "screener_volume": null,
+        "sector": null
+      },
+      "info": {
+        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
+        "source": "MASTER_IDENTITY_ONLY_MODE"
+      },
+      "security_name": "Formind Group Inc. - Class A Ordinary Shares",
       "status": "UNKNOWN_STATIC"
     },
     "FMST": {
@@ -37045,24 +37099,6 @@
       "security_name": "Nextpower Inc. - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
-    "NXTC": {
-      "attempts": 0,
-      "discovery": {
-        "country": null,
-        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
-        "industry": null,
-        "screener_market_cap": null,
-        "screener_price": null,
-        "screener_volume": null,
-        "sector": null
-      },
-      "info": {
-        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
-        "source": "MASTER_IDENTITY_ONLY_MODE"
-      },
-      "security_name": "NextCure, Inc. - Common Stock",
-      "status": "UNKNOWN_STATIC"
-    },
     "NXTS": {
       "attempts": 0,
       "discovery": {
@@ -44747,24 +44783,6 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "Ryanair Holdings plc - American Depositary Shares, each representing five Ordinary Shares",
-      "status": "UNKNOWN_STATIC"
-    },
-    "RYET": {
-      "attempts": 0,
-      "discovery": {
-        "country": null,
-        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
-        "industry": null,
-        "screener_market_cap": null,
-        "screener_price": null,
-        "screener_volume": null,
-        "sector": null
-      },
-      "info": {
-        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
-        "source": "MASTER_IDENTITY_ONLY_MODE"
-      },
-      "security_name": "Ruanyun Edai Technology Inc. - Class A Ordinary Shares",
       "status": "UNKNOWN_STATIC"
     },
     "RYM": {
