@@ -79,7 +79,7 @@ READONLY_PROVIDER_SCHEDULED={
 ISSUE_WRITERS=set()
 # Exact reviewed EOD workflow; this is NOT live tag or delivery authority.
 # V167 draft: exact proposed workflow bytes; production review/merge remains separate.
-REVIEWED_EOD_TAG_WORKFLOW_BLOB="6b810def59bdf26d52c45b71bd57ff083c8aa494"
+REVIEWED_EOD_TAG_WORKFLOW_BLOB="cef31ee414add9e9fdea28a90e9393286ef3f836"
 EOD_WRITER_GUARD="github.event_name == 'schedule' && needs.offline-guard.outputs.natural_eod_eligible == 'true'"
 
 def git_blob_sha(source):
