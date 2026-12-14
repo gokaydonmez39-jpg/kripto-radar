@@ -506,5 +506,15 @@
       "history_policy": "NO_ROKU_GNTX_PRICE_HISTORY_JOIN_HISTORICAL_EPISODES_UNCHANGED",
       "status": "OWNER_APPROVED_2026_11_10_FORWARD_ONLY_NO_BACKFILL_NO_REPLAY"
     }
+  ],
+  "point_in_time_symbol_removals": [
+    {
+      "effective_asof_et": "2026-12-14",
+      "symbol": "TECH",
+      "corporate_action_effective_et": "2026-12-02",
+      "provider_corporate_action_id": "1de99a6f-04ea-4548-bc76-f862b75bdd05",
+      "reason": "DELISTED_CASH_MERGER",
+      "status": "OWNER_APPROVED_REMOVE_NO_REPLACEMENT_FORWARD_ONLY_NO_BACKFILL"
+    }
   ]
 }

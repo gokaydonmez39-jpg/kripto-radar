@@ -20,6 +20,7 @@ from private_lifecycle import ALERT_HEADER, EVENT_PENDING
 from alert_ledger_contract import TYPES as REVIEWED_EVENT_CODES, QUARANTINED, SUPPRESSED
 from performance_lab.private_performance_adapter import PrivateSheetReadOnly, _fingerprints
 import daily_job
+import runner
 
 CANDIDATE_KEY = re.compile(r'^([0-9]{4}-[0-9]{2}-[0-9]{2})\|([A-Z][A-Z0-9.]{0,15})$')
 PENDING = frozenset((EVENT_PENDING, 'ALERT_REQUESTED_NOT_DEVICE_ACK'))
@@ -92,6 +93,10 @@ PIT_P0B_CUTOVER = '2026-12-14'
 PIT_P0B_SHA = (PIT_CHECKPOINT_IDENTITY_SHA[0],
               'df438deefba671da0c116a8c5fa62c258bde76e00c2a04c41694b2ceea1e0415')
 
+
+# Owner-approved forward-only delisting; P0B historic constants retained.
+PIT_TECH_CUTOVER='2026-12-14'
+PIT_TECH_SHA=('ea92c3221c1451e30d07ca091503883d10e6926bb308d627820dcaf2273d105f','2eee31d06e4852e4386cfde399766de0558c5b000417957ebbe36e1993b8ed26')
 
 class FlightRecorderBlocked(ValueError):
     pass
@@ -174,9 +179,10 @@ def inspect(candidate_table, scan_table, event_table, panel_table, *, expected_a
     days = [value(s,0) for s in scans]
     need(days == sorted(set(days)), 'FLIGHT_SCAN_DATE_ORDER_OR_DUPLICATE')
     last = scans[-1]
+    n=str(runner.scope_size(days[-1]))
     # Scan log's 477/477/477/0 final is the only known production witness.
     need(all(value(last, i) == n for i,n in
-             ((2,'477'),(3,'477'),(4,'477'),(5,'0'))) and
+             ((2,n),(3,n),(4,n),(5,'0'))) and
          value(last, 6).upper() == 'TRUE', 'FLIGHT_SCAN_NOT_FULL_FINAL')
     cutoff = days[-1]
     if expected_asof is not None:
@@ -196,7 +202,10 @@ def inspect(candidate_table, scan_table, event_table, panel_table, *, expected_a
     if cutoff < PIT_CHECKPOINT_IDENTITY_CUTOVER:
         need(latest_fp != PIT_CHECKPOINT_IDENTITY_SHA,
              'FLIGHT_HISTORICAL_ISSUANCE_SHA_DRIFT')
-    if cutoff >= PIT_P0B_CUTOVER:
+    if cutoff >= PIT_TECH_CUTOVER:
+        need(latest_fp == PIT_TECH_SHA,
+             'FLIGHT_HISTORICAL_ISSUANCE_SHA_DRIFT')
+    elif cutoff >= PIT_P0B_CUTOVER:
         need(latest_fp == PIT_P0B_SHA,
              'FLIGHT_HISTORICAL_ISSUANCE_SHA_DRIFT')
     elif cutoff >= PIT_CHECKPOINT_IDENTITY_CUTOVER:
@@ -218,18 +227,18 @@ def inspect(candidate_table, scan_table, event_table, panel_table, *, expected_a
         note = value(scan,9)
         fp = issuance_fingerprints[day]
         if day < PIT_P0B_CUTOVER and fp is not None:
-            need(fp[1] != PIT_P0B_SHA[1],
+            need(fp[1] not in (PIT_P0B_SHA[1],PIT_TECH_SHA[1]),
                  'FLIGHT_HISTORICAL_ISSUANCE_SHA_DRIFT')
         if day >= PIT_CHECKPOINT_IDENTITY_CUTOVER:
-            epoch_fp = (PIT_P0B_SHA if day >= PIT_P0B_CUTOVER
-                        else PIT_CHECKPOINT_IDENTITY_SHA)
+            epoch_fp = (PIT_TECH_SHA if day >= PIT_TECH_CUTOVER else
+                        PIT_P0B_SHA if day >= PIT_P0B_CUTOVER else PIT_CHECKPOINT_IDENTITY_SHA)
             need(fp == epoch_fp,
                  'FLIGHT_HISTORICAL_ISSUANCE_SHA_DRIFT')
             need(canonical_natural_scan_source(scan) and
                  VERIFIED_RUN_URL.fullmatch(value(scan,8)) is not None,
                  'FLIGHT_CHECKPOINT_EPOCH_NON_NATURAL_SOURCE')
             need(all(value(scan,i)==n for i,n in
-                     ((2,'477'),(3,'477'),(4,'477'),(5,'0'))) and
+                     ((2,str(runner.scope_size(day))),(3,str(runner.scope_size(day))),(4,str(runner.scope_size(day))),(5,'0'))) and
                  value(scan,6).upper()=='TRUE',
                  'FLIGHT_CHECKPOINT_EPOCH_NOT_FULL_FINAL')
         if fp is None:
@@ -255,7 +264,7 @@ def inspect(candidate_table, scan_table, event_table, panel_table, *, expected_a
             elif day < PIT_P0B_CUTOVER:
                 permitted_fp = PIT_CHECKPOINT_IDENTITY_SHA
             else:
-                permitted_fp = PIT_P0B_SHA
+                permitted_fp = PIT_TECH_SHA if day >= PIT_TECH_CUTOVER else PIT_P0B_SHA
         elif (cutoff >= PIT_IEX_UTC_CODE_CUTOVER and
                 latest_fp == PIT_IEX_UTC_CODE_SHA):
             if day < PIT_CUTOVER:

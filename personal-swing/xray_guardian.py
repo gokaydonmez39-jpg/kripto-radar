@@ -74,13 +74,14 @@ def evaluate(candidates, scans, alerts, dashboard, expected_asof,
     ordered = [d[0] for d in days]
     need(ordered == sorted(ordered), "SCAN_ORDER_DRIFT")
     s = days[-1]
+    n = runner.scope_size(expected_asof)
     need(len(s) >= 10 and s[0] == expected_asof,
          "LATEST_SCAN_ASOF_NOT_ACCEPTED")
     need([sheets.numeric(s[i]) for i in (2, 3, 4, 5)] ==
-         [477., 477., 477., 0.], "SCOPE_OR_COVERAGE_DRIFT")
+         [n,n,n,0], "SCOPE_OR_COVERAGE_DRIFT")
     need(str(s[6]).upper() == "TRUE", "FINAL_READY_FALSE")
     need(sheets.numeric(s[7]).is_integer()
-         and 0 <= sheets.numeric(s[7]) <= 477, "AL_COUNT_INVALID")
+         and 0 <= sheets.numeric(s[7]) <= n, "AL_COUNT_INVALID")
     need(EVENT_RUN.fullmatch(str(s[8])) is not None, "UNTRUSTED_RUN_PROOF")
     proof = sheets.scan_source_proof(s[9])
     origins = [part.strip() for part in str(s[9]).split(';')
@@ -91,7 +92,7 @@ def evaluate(candidates, scans, alerts, dashboard, expected_asof,
     universe = runner.get_scope(
         watchlist_file=str(Path(__file__).with_name("nasdaq_watchlist_477.json")),
         asof=expected_asof)
-    need(len(universe) == 477 and
+    need(len(universe) == n and
          proof["scopeSHA"] == runner.sha_symbols(universe) and
          proof["algorithmSHA"] == runner.analysis_fingerprint(),
          "SOURCE_SCOPE_OR_POLICY_SHA_DRIFT")
@@ -155,7 +156,7 @@ def evaluate(candidates, scans, alerts, dashboard, expected_asof,
         "status": "PERSONAL_EOD_AND_AL_LEDGER_VERIFIED",
         "asof_et": expected_asof,
         "source_run_same": True,
-        "valid_symbols": 477,
+        "valid_symbols": n,
         "new_technical_al": len(same_day),
         "alarm_ledger_events": len(events),
         "pending_new_al": pending,

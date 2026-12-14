@@ -18,6 +18,15 @@ import engine
 SCHEMA = 'XRAY_PERSONAL_SWING_V3'
 CHECKPOINT_SCHEMA = 'XRAY_PERSONAL_V3_CHECKPOINT'
 
+TECH_REMOVAL_ASOF = '2026-12-14'
+TECH_REMOVAL = {'effective_asof_et': '2026-12-14', 'symbol': 'TECH', 'corporate_action_effective_et': '2026-12-02', 'provider_corporate_action_id': '1de99a6f-04ea-4548-bc76-f862b75bdd05', 'reason': 'DELISTED_CASH_MERGER', 'status': 'OWNER_APPROVED_REMOVE_NO_REPLACEMENT_FORWARD_ONLY_NO_BACKFILL'}
+
+def scope_size(asof):
+    if type(asof) is not str or date.fromisoformat(asof).isoformat()!=asof:
+        raise ValueError('INVALID_PIT_ASOF')
+    return 476 if asof >= TECH_REMOVAL_ASOF else 477
+
+
 
 def dump_atomic(path, obj):
     path=Path(path)
@@ -108,6 +117,15 @@ def get_scope(symbols=None, repo_watchlist=False, watchlist_file=None, *, asof=N
                     if values.count(old_name)!=1 or new_name in values:
                         raise ValueError('PIT_SYMBOL_IDENTITY_COLLISION')
                     values=[new_name if s==old_name else s for s in values]
+            removals=j.get('point_in_time_symbol_removals')
+            if removals is not None and removals != [TECH_REMOVAL]:
+                raise ValueError('UNREVIEWED_PIT_REMOVAL_REGISTRY')
+            if asof>=TECH_REMOVAL_ASOF:
+                if removals != [TECH_REMOVAL] or values.count('TECH')!=1:
+                    raise ValueError('PIT_TECH_REMOVAL_NOT_VERIFIED')
+                values=[s for s in values if s!='TECH']
+            if len(values)!=scope_size(asof):
+                raise ValueError('PIT_SCOPE_COUNT_MISMATCH')
     elif symbols:
         values=[s.strip() for s in symbols.split(',')]
     elif repo_watchlist:

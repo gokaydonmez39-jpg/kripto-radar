@@ -143,7 +143,7 @@ def make_shadow(snapshot, watchlist, guard):
     # engine.assemble sorts completed EOD rows by decision/RVOL, not watchlist.
     # A receipt must preserve the validated exact EOD snapshot order.
     source_order = [row["symbol"] for row in snapshot["rows"]]
-    demand(len(source_order) == 477 and set(source_order) == set(symbols),
+    demand(len(source_order) == len(symbols) and set(source_order) == set(symbols),
            "EOD_SOURCE_ORDER_INVALID")
     cutoff = cutoff_for_session(snapshot["asof_et"])
     veto = validate_safety_witness(guard)
@@ -173,7 +173,7 @@ def make_shadow(snapshot, watchlist, guard):
             "may_place_order": False,
             "may_write_sheet": False,
         })
-    demand(len(rows) == 477 and len({r["symbol"] for r in rows}) == 477,
+    demand(len(rows) == len(symbols) and len({r["symbol"] for r in rows}) == len(symbols),
            "SHADOW_SCOPE_DRIFT")
     demand(sha(snapshot) == before, "SOURCE_SNAPSHOT_MUTATED")
     return {
@@ -186,11 +186,11 @@ def make_shadow(snapshot, watchlist, guard):
         "analysis_fingerprint_sha256": runner.analysis_fingerprint(),
         "private_eod_snapshot_sha256": before,
         "nasdaq_witness_sha256": sha(guard),
-        "rows_count": 477,
+        "rows_count": len(symbols),
         "nasdaq_veto_events_observed": observed,
-        "nasdaq_unknown": 477 - observed,
-        "sec_unknown": 477,
-        "corporate_actions_unknown": 477,
+        "nasdaq_unknown": len(symbols) - observed,
+        "sec_unknown": len(symbols),
+        "corporate_actions_unknown": len(symbols),
         "rows": rows,
         "market_clearance_proven": False,
         "historical_pit_proven": False,
@@ -231,10 +231,10 @@ def main(argv=None):
         tmp.write_text(json.dumps(result, sort_keys=True)+"\n", encoding="utf-8")
         os.replace(tmp, out)
         print(json.dumps({
-            "status":result["status"],"rows_count":477,
+            "status":result["status"],"rows_count":result['rows_count'],
             "nasdaq_source_state":result["nasdaq_source_state"],
             "nasdaq_veto_events_observed":result["nasdaq_veto_events_observed"],
-            "sec_unknown":477,"corporate_actions_unknown":477,
+            "sec_unknown":result['sec_unknown'],"corporate_actions_unknown":result['corporate_actions_unknown'],
             "market_clearance_proven":False,"may_modify_al":False,
             "private_ledger_sha256":sha(result),
         },sort_keys=True))

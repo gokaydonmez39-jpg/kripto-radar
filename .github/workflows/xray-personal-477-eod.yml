@@ -124,8 +124,8 @@ jobs:
           python -m unittest -q test_natural_eod_expiry_guard
           python -O -m unittest -q test_natural_eod_expiry_guard
           # Research-only NEON: real 477 PIT master, 52 XNAS bars, no broker/push.
-          python -m unittest -q test_neon_shadow_v3 test_neon_shadow_wiring
-          python -O -m unittest -q test_neon_shadow_v3 test_neon_shadow_wiring
+          python -m unittest -q test_neon_shadow_v3 test_neon_shadow_wiring test_tech_forward_removal
+          python -O -m unittest -q test_neon_shadow_v3 test_neon_shadow_wiring test_tech_forward_removal
           python -m py_compile neon_shadow_v3.py daily_job.py test_neon_shadow_wiring.py
           # NEON 477 full private archive: exact scan/run proof, N/A, dedupe.
           python -m unittest -q test_neon_private_ledger_v3
@@ -240,7 +240,7 @@ jobs:
           handoff_guard.validate_snapshot(snap,symbols,
               scope_sha=runner.sha_symbols(symbols),
               policy_sha=runner.analysis_fingerprint())
-          print('XRAY_PERSONAL_GITHUB_HANDOFF=PASS_477_477_SOURCE_POLICY_SHA_BOUND_PRIVATE')
+          print(f'XRAY_PERSONAL_GITHUB_HANDOFF=PASS_{len(symbols)}_{len(symbols)}_SOURCE_POLICY_SHA_BOUND_PRIVATE')
           PY
       - name: Bounded natural Git protected-tag first-claim canary
         # Advisory: this step is NOT the Sheet lease release. On any unknown
@@ -382,7 +382,8 @@ jobs:
             echo 'OFFICIAL_SHADOW=FAILED_INDEPENDENT_NOT_MARKET_CLEARANCE' >> "$GITHUB_STEP_SUMMARY"
             exit 4
           fi
-          echo 'OFFICIAL_SHADOW=RECEIPT_VERIFIED_RESEARCH_ONLY; ROWS=477; PIT=UNKNOWN; NO_AL_CHANGES; NO_ORDERS; NO_SHEETS; NO_MARKET_PROVIDER_REQUESTS' >> "$GITHUB_STEP_SUMMARY"
+          count=$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["rows_count"])' "$receipt")
+          echo "OFFICIAL_SHADOW=RECEIPT_VERIFIED_RESEARCH_ONLY; ROWS=$count; PIT=UNKNOWN; NO_AL_CHANGES; NO_ORDERS; NO_SHEETS; NO_MARKET_PROVIDER_REQUESTS" >> "$GITHUB_STEP_SUMMARY"
 
   private-sheets-auth-preflight:
     needs: offline-guard

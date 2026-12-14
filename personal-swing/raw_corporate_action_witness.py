@@ -16,6 +16,7 @@ import sys
 
 import exchange_calendars as ec
 import daily_job
+import runner
 import engine
 from private_sheet_writer import CANDIDATE_HEADER, SCAN_HEADER, rows_only, numeric
 from performance_lab.private_performance_adapter import PrivateSheetReadOnly
@@ -64,7 +65,7 @@ def inspect(candidate_values, scan_values, bars, asof):
     need(bool(scans) and scans[-1][0]==asof, 'CURRENT_EOD_SCAN_NOT_PUBLISHED')
     s=scans[-1]
     need(len(s)>=10 and [numeric(s[i]) for i in (2,3,4,5)]==
-         [477.,477.,477.,0.] and str(s[6]).upper()=='TRUE',
+         [runner.scope_size(asof)]*3+[0] and str(s[6]).upper()=='TRUE',
          'EOD_SCAN_NOT_FULL_FINAL')
     need(type(bars) is dict, 'RAW_PROVIDER_SHAPE')
     keys=set()

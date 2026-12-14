@@ -78,21 +78,29 @@ def verify(snapshot, receipt, guard):
     """Require 477 exact ordered rows, source binding and no risk promotion."""
     require(all(type(x) is dict for x in (snapshot, receipt, guard)),
             "EVIDENCE_OBJECT_INVALID")
+    day=snapshot.get('asof_et')
+    require(type(day) is str and ISO_DAY.fullmatch(day) is not None, 'SHADOW_EOD_DATE_INVALID')
+    try:
+        parsed_day = date.fromisoformat(day)
+    except ValueError as exc:
+        raise ReceiptRefused('SHADOW_EOD_DATE_INVALID') from exc
+    require(parsed_day.isoformat() == day, 'SHADOW_EOD_DATE_INVALID')
+    n=476 if day >= '2026-12-14' else 477
     require(receipt.get("schema") == SCHEMA and receipt.get("status") == STATUS,
             "SHADOW_SCHEMA_OR_STATUS_INVALID")
     require(type(receipt.get("rows_count")) is int
-            and receipt["rows_count"] == 477, "SHADOW_ROW_COUNT_INVALID")
+            and receipt["rows_count"] == n, "SHADOW_ROW_COUNT_INVALID")
     rows = receipt.get("rows")
     source_rows = snapshot.get("rows")
     require(type(rows) is list and type(source_rows) is list
-            and len(rows) == len(source_rows) == 477
+            and len(rows) == len(source_rows) == n
             and all(type(x) is dict for x in rows + source_rows),
             "SHADOW_ROWS_INVALID")
     names = [item.get("symbol") for item in rows]
     source_names = [item.get("symbol") for item in source_rows]
     require(all(type(s) is str and SYMBOL.fullmatch(s) is not None
                 for s in names)
-            and len(set(names)) == 477 and names == source_names,
+            and len(set(names)) == n and names == source_names and (n==477 or 'TECH' not in names),
             "SHADOW_SYMBOL_ORDER_OR_SCOPE_DRIFT")
     asof = receipt.get("asof_et")
     require(asof == snapshot.get("asof_et") and type(asof) is str,
@@ -118,9 +126,9 @@ def verify(snapshot, receipt, guard):
             and receipt.get("no_network_calls") is True,
             "UNAUTHORIZED_SHADOW_AUTHORITY")
     require(type(receipt.get("sec_unknown")) is int
-            and receipt["sec_unknown"] == 477
+            and receipt["sec_unknown"] == n
             and type(receipt.get("corporate_actions_unknown")) is int
-            and receipt["corporate_actions_unknown"] == 477,
+            and receipt["corporate_actions_unknown"] == n,
             "UNPROVEN_SOURCE_INCORRECTLY_CLEARED")
     require(all(all(item.get(flag) is False for flag in ROW_FLAGS)
                 and item.get("sec") == "UNKNOWN_NOT_477_PIT_PROVEN"
@@ -149,7 +157,7 @@ def verify(snapshot, receipt, guard):
     require(type(receipt.get("nasdaq_veto_events_observed")) is int
             and receipt["nasdaq_veto_events_observed"] == flagged
             and type(receipt.get("nasdaq_unknown")) is int
-            and receipt["nasdaq_unknown"] == 477 - flagged
+            and receipt["nasdaq_unknown"] == n - flagged
             and (state == CURRENT or flagged == 0),
             "NASDAQ_REVIEW_COUNT_OR_ASOF_DRIFT")
     return "RESEARCH_LEDGER_READBACK_PASS_NO_MARKET_CLEARANCE"

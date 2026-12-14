@@ -87,7 +87,7 @@ def source_proof(scans, asof, url, master_sha, policy_sha):
     r=hits[0]
     need(r[8] == url and RUN.fullmatch(r[8]) is not None and
          [str(r[i]).upper() for i in (2,3,4,5,6)] ==
-         ["477","477","477","0","TRUE"], "SCAN_NOT_FINAL_477_OR_WRONG_RUN")
+         [str(runner.scope_size(asof))]*3+["0","TRUE"], "SCAN_NOT_FINAL_477_OR_WRONG_RUN")
     note=original.scan_source_proof(r[9])
     # Substring membership accepts forged values such as 'scheduled' and
     # duplicate conflicting origin tokens. Only the exact natural producer
@@ -141,7 +141,9 @@ def previous_archive(existing, asof, master):
              "LEDGER_PROVENANCE_INVALID")
         found.add((d,s))
         day_rows.setdefault(d,{})[s]=row
-    need(all(len(items)==477 for items in day_rows.values()),
+    need(all(len(items)==runner.scope_size(day) and
+             (runner.scope_size(day)==477 or 'TECH' not in items)
+             for day,items in day_rows.items()),
          "LEDGER_PARTIAL_ASOF")
     for rows in day_rows.values():
         need(len({r[19] for r in rows.values()})==1 and
@@ -164,7 +166,7 @@ def previous_archive(existing, asof, master):
         ranks=[r[3] for r in values]
         need(all(type(k) is str and re.fullmatch(r"[1-9][0-9]*",k)
                  for k in ranks) and
-             {int(k) for k in ranks}==set(range(1,478)),
+             {int(k) for k in ranks}==set(range(1,len(values)+1)),
              "LEDGER_RANK_IDENTITY_DRIFT")
         ranked=sorted(values,key=lambda r:int(r[3]))
         last_score=None
@@ -218,9 +220,9 @@ def validated_shadow(payload, asof, master, master_sha, policy_sha):
          "NEON_SHADOW_PROVENANCE_DRIFT")
     counts=payload.get("counts")
     rows=payload.get("rows")
-    need(type(counts) is dict and counts.get("master")==477 and
-         counts.get("scored")==477 and counts.get("na")==0 and
-         type(rows) is list and len(rows)==477,
+    need(type(counts) is dict and counts.get("master")==runner.scope_size(asof) and
+         counts.get("scored")==runner.scope_size(asof) and counts.get("na")==0 and
+         type(rows) is list and len(rows)==runner.scope_size(asof),
          "SHADOW_NOT_477_FULLY_SCORED")
     result={}
     previous_ranked_score=None
@@ -276,12 +278,12 @@ def validated_shadow(payload, asof, master, master_sha, policy_sha):
         need(row.get("spread")=="UNKNOWN" and row.get("gap")=="UNKNOWN" and
              row.get("orders_sent")==0, "RISK_UNKNOWN_CANNOT_BECOME_PASS")
         result[s]=(score,values,row)
-    need(len(result)==477 and set(result)==set(master), "SHADOW_MASTER_COVERAGE")
+    need(len(result)==runner.scope_size(asof) and set(result)==set(master), "SHADOW_MASTER_COVERAGE")
     return result
 
 
 def plan(asof, url, master, policy_sha, scans, existing, shadow):
-    master_sha=neon.scope_digest(master)
+    master_sha=neon.scope_digest(master,asof)
     need(type(policy_sha) is str and HEX64.fullmatch(policy_sha) is not None,
          "INVALID_POLICY_SHA")
     need(type(url) is str and RUN.fullmatch(url) is not None,
@@ -321,7 +323,7 @@ def plan(asof, url, master, policy_sha, scans, existing, shadow):
         rows.append([asof+"|"+s,asof,s,rank,score,prior or "N/A",delta,
                      *factors,corridor,source_dec,status,timestamp,liquid,spread,gap,
                      url,master_sha,policy_sha,VERSION])
-    need(len(rows)==477 and all(len(r)==len(HEADER) for r in rows),
+    need(len(rows)==runner.scope_size(asof) and all(len(r)==len(HEADER) for r in rows),
          "NEON_477_OUTPUT_MALFORMED")
     return {"status":"NEON_PRIVATE_477_NEW_SOURCE_VERIFIED","rows":rows,
             "scored":sum(r[4]!="N/A" for r in rows),
@@ -437,7 +439,7 @@ def main(argv=None):
                 "NEON_ASOF_NOT_CURRENT_NATURAL_SESSION") from None
         master=runner.get_scope(watchlist_file=str(Path(__file__).with_name(
             "nasdaq_watchlist_477.json")),asof=asof)
-        need(snapshot.get("scope_sha256")==neon.scope_digest(master) and
+        need(snapshot.get("scope_sha256")==neon.scope_digest(master,asof) and
              snapshot.get("valid_data_coverage_complete") is True and
              snapshot.get("new_signal_publishable") is True,
              "PRIMARY_SOURCE_NOT_FINAL")

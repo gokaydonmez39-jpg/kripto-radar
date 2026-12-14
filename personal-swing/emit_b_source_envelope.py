@@ -19,6 +19,7 @@ CARRIER = "daily-private-score-acceptance"
 NAMES = ("daily-private-scan", "private-episode-followups", "guardian-acceptance", CARRIER)
 ALL_JOBS = set(NAMES) | {"offline-guard", "private-sheets-auth-preflight"}
 SCAN_MARK = "XRAY_PERSONAL_GITHUB_HANDOFF=PASS_477_477_SOURCE_POLICY_SHA_BOUND_PRIVATE"
+TECH_SCAN_MARK = "XRAY_PERSONAL_GITHUB_HANDOFF=PASS_476_476_SOURCE_POLICY_SHA_BOUND_PRIVATE"
 SCORE_MARK = "XRAY_DAILY_SWING_SCORE=PRIVATE_READBACK_PASS_ASOF_{}_NOT_CHATGPT_DELIVERY"
 SCAN_FIELDS = ("status", "asof_et", "candidates")
 FOLLOW_FIELDS = ("status", "asof_et", "execution", "active_episodes", "scoreable")
@@ -112,7 +113,7 @@ def receipts(log: str, job: dict, asof: str, index: int) -> list[list[str]]:
         if not sep or not STAMP.fullmatch(stamp) or not started <= utc(stamp) < ended + dt.timedelta(seconds=1):
             continue
         data = data.strip()
-        if index == 0 and data == SCAN_MARK:
+        if index == 0 and data == (TECH_SCAN_MARK if asof >= '2026-12-14' else SCAN_MARK):
             exact.append([stamp, data])
         if data.startswith('***"') and data.endswith("***"):
             data = "{" + data[3:-3] + "}"
@@ -127,7 +128,7 @@ def receipts(log: str, job: dict, asof: str, index: int) -> list[list[str]]:
         status = obj.get("status")
         fields = None
         if index == 0 and status == "PRIVATE_SHEET_READBACK_PASS" and obj.get("asof_et") == asof:
-            if count(obj.get("candidates"), 477):
+            if count(obj.get("candidates"), 476 if asof >= '2026-12-14' else 477):
                 fields = SCAN_FIELDS
         if index == 1 and status in ("SWING_SCORE_PRIVATE_READBACK_PASS", "SWING_SCORE_IDEMPOTENT_READBACK_PASS"):
             if (obj.get("asof_et") == asof and obj.get("execution") == "NONE"
@@ -166,9 +167,14 @@ A_CHECKPOINT_CUTOVER = "2026-12-07"
 # Candidate-only forward cutover; repin to the reviewed actual release session.
 A_P0B_ALGO = "df438deefba671da0c116a8c5fa62c258bde76e00c2a04c41694b2ceea1e0415"
 A_P0B_CUTOVER = "2026-12-14"
+A_TECH_REMOVAL_CUTOVER = '2026-12-14'
+A_TECH_SCOPE = 'ea92c3221c1451e30d07ca091503883d10e6926bb308d627820dcaf2273d105f'
+A_TECH_ALGO = '2eee31d06e4852e4386cfde399766de0558c5b000417957ebbe36e1993b8ed26'
 
 
 def a_source_algo(asof: str) -> str:
+    if asof >= A_TECH_REMOVAL_CUTOVER:
+        return A_TECH_ALGO
     if asof >= A_P0B_CUTOVER:
         return A_P0B_ALGO
     if asof >= A_CHECKPOINT_CUTOVER:
@@ -184,7 +190,7 @@ _A_NEON_MASK = re.compile(
 _A_NEON_CHILD = re.compile(
     r'"asof"\s*:\s*"(\d{4}-\d\d-\d\d)"\s*,\s*'
     r'"notification_sent"\s*:\s*false\s*,\s*"orders_sent"\s*:\s*0\s*,\s*'
-    r'"scored"\s*:\s*477\s*,\s*"status"\s*:\s*"NEON_SHADOW_477_READY_PRIVATE_NO_DELIVERY"'
+    r'"scored"\s*:\s*(476|477)\s*,\s*"status"\s*:\s*"NEON_SHADOW_477_READY_PRIVATE_NO_DELIVERY"'
 )
 
 
@@ -201,6 +207,8 @@ def a_receipt_object(text: str):
             if child is None:
                 return None
             child_asof = child.group(1)
+            if int(child.group(2)) != (476 if child_asof >= A_TECH_REMOVAL_CUTOVER else 477):
+                return None
             text = text[:match.start()] + '"neon_shadow": {' + match.group(1) + "}" + text[match.end():]
     if "***" in text or not text.startswith("{") or not text.endswith("}"):
         return None
@@ -227,6 +235,8 @@ def a_log_rows(log: str, job: dict) -> list[tuple[str, dict]]:
 
 
 def a_supplement(jobs: dict, logs: dict[str, str], asof: str, source_proof: list) -> dict:
+    n=476 if asof >= A_TECH_REMOVAL_CUTOVER else 477
+    scope=A_TECH_SCOPE if asof >= A_TECH_REMOVAL_CUTOVER else A_SCOPE
     rows = [a_log_rows(logs[name], jobs[name]) for name in NAMES[:3]]
     scan, follow, guard = rows
     new = json.loads(source_proof[0]["lines"][1][1])["candidates"]
@@ -239,16 +249,16 @@ def a_supplement(jobs: dict, logs: dict[str, str], asof: str, source_proof: list
 
     s, _ = match(scan, lambda o: today(o) and o.get("no_execution") is True
                  and o.get("final_ready") is True
-                 and all(type(o.get(k)) is int and o[k] == 477 for k in ("universe", "processed", "valid"))
+                 and all(type(o.get(k)) is int and o[k] == n for k in ("universe", "processed", "valid"))
                  and all(type(o.get(k)) is int and o[k] == 0 for k in ("invalid_or_missing", "remaining"))
                  and type(o.get("new_entries")) is int and o["new_entries"] == new
-                 and o.get("scope_sha256") == A_SCOPE and o.get("analysis_fingerprint_sha256") == a_source_algo(asof),
+                 and o.get("scope_sha256") == scope and o.get("analysis_fingerprint_sha256") == a_source_algo(asof),
                  "SCAN")
     o, outbox = match(scan, lambda x: today(x) and x.get("status") == "AL_OUTBOX_PENDING_READBACK_PASS"
                       and type(x.get("technical_al")) is int and x["technical_al"] == new
                       and type(x.get("messages_sent")) is int and x["messages_sent"] == 0
-                      and x.get("device_ack") is False and count(x.get("new_pending"), 477)
-                      and count(x.get("new_suppressed"), 477)
+                      and x.get("device_ack") is False and count(x.get("new_pending"), n)
+                      and count(x.get("new_suppressed"), n)
                       and x["new_pending"] + x["new_suppressed"] <= new, "OUTBOX")
     p, _ = match(follow, lambda x: today(x) and x.get("status") == "PANEL_READBACK_PASS"
                  and x.get("device_ack") is False, "PANEL")

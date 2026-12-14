@@ -8,6 +8,7 @@ from collections import Counter
 from datetime import date
 import math
 import re
+import runner
 
 ALLOWED=frozenset(('AL','IZLE','ELE'))
 HEX64=re.compile(r'^[0-9a-f]{64}$')
@@ -24,7 +25,12 @@ def require(ok,code):
 
 def validate_snapshot(snap,symbols,*,scope_sha,policy_sha):
     require(isinstance(snap,dict),'SNAPSHOT_NOT_OBJECT')
-    require(isinstance(symbols,list) and len(symbols)==len(set(symbols))==477,
+    try:
+        n=runner.scope_size(snap.get('asof_et'))
+    except (ValueError,TypeError):
+        raise HandoffInvalid('HANDOFF_BAD_ASOF') from None
+    require(isinstance(symbols,list) and len(symbols)==len(set(symbols))==n and
+            (n==477 or 'TECH' not in symbols),
             'UNIVERSE_NOT_EXACT_477')
     require(all(isinstance(s,str) and s and s.isascii() and s.upper()==s
                 for s in symbols),'INVALID_SCOPE_SYMBOL')
@@ -34,7 +40,7 @@ def validate_snapshot(snap,symbols,*,scope_sha,policy_sha):
                 'INVALID_EXPECTED_'+name)
         require(snap.get(name)==want,'MISMATCH_'+name)
     for name in ('requested_symbols','processed_symbols','valid_data_symbols'):
-        require(type(snap.get(name)) is int and snap[name]==477,'NOT_477_'+name)
+        require(type(snap.get(name)) is int and snap[name]==n,'NOT_477_'+name)
     for name in ('remaining_symbols','insufficient_data_symbols'):
         require(type(snap.get(name)) is int and snap[name]==0,'NONZERO_'+name)
     for name in ('coverage_complete','valid_data_coverage_complete',
@@ -51,17 +57,17 @@ def validate_snapshot(snap,symbols,*,scope_sha,policy_sha):
     except (ValueError,TypeError) as exc:
         raise HandoffInvalid('HANDOFF_BAD_ASOF') from exc
     rows=snap.get('rows')
-    require(isinstance(rows,list) and len(rows)==477,'ROWS_NOT_EXACT_477')
+    require(isinstance(rows,list) and len(rows)==n,'ROWS_NOT_EXACT_477')
     require(all(isinstance(x,dict) for x in rows),'NONOBJECT_ROW')
     identities=[x.get('symbol') for x in rows]
-    require(len(set(identities))==477 and set(identities)==set(symbols),
+    require(len(set(identities))==n and set(identities)==set(symbols),
             'ROW_SCOPE_OR_DUPLICATE')
     require(all(x.get('asof_et')==day for x in rows),'MIXED_SESSION')
     decisions=[x.get('decision') for x in rows]
     require(all(x in ALLOWED for x in decisions),'UNSAFE_DECISION')
     counts=snap.get('counts')
     require(isinstance(counts,dict),'COUNTS_NOT_OBJECT')
-    expected={'START':477,'TEKNIK_AL_ADAYI':decisions.count('AL'),
+    expected={'START':n,'TEKNIK_AL_ADAYI':decisions.count('AL'),
               'YAKIN_IZLE':decisions.count('IZLE'),
               'ELE':decisions.count('ELE'),'VERI_YETERSIZ':0}
     for k,v in expected.items():
@@ -91,6 +97,6 @@ def validate_snapshot(snap,symbols,*,scope_sha,policy_sha):
         require(abs(x['atr_risk_pct']-200*atr/close)<=0.03,
                 'AL_RISK_ATR_INCONSISTENT')
         require(abs(target-(close+2*(close-stop)))<=0.005,'AL_NOT_2R')
-    return {'asof_et':day,'universe_valid':477,'new_signal_count':expected['TEKNIK_AL_ADAYI'],
+    return {'asof_et':day,'universe_valid':n,'new_signal_count':expected['TEKNIK_AL_ADAYI'],
             'policy_sha256':policy_sha,'scope_sha256':scope_sha,
             'safe_to_use_privately':True,'device_ack':False}
