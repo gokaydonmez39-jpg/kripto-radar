@@ -160,7 +160,7 @@ def verified_terminal_eod_run(scans, asof):
     require(len(latest)==1 and dates[-1]==asof,
             'LIFECYCLE_CURRENT_FINAL_SCAN_MISSING')
     row=latest[0]
-    require(len(row)>=10 and row[2:7]==['477','477','477','0','TRUE'],
+    require(len(row)>=10 and row[2:7]==[str(runner.scope_size(asof))]*3+['0','TRUE'],
             'LIFECYCLE_EOD_NOT_FINAL_477')
     url=row[8]
     require(isinstance(url,str) and VERIFIED_RUN_URL.fullmatch(url) is not None,
@@ -169,7 +169,7 @@ def verified_terminal_eod_run(scans, asof):
     scope=runner.get_scope(
         watchlist_file=str(Path(__file__).with_name('nasdaq_watchlist_477.json')),
         asof=asof)
-    require(len(scope)==477 and
+    require(len(scope)==runner.scope_size(asof) and
             proof['scopeSHA']==runner.sha_symbols(scope) and
             proof['algorithmSHA']==runner.analysis_fingerprint(),
             'LIFECYCLE_SOURCE_SHA_MISMATCH')

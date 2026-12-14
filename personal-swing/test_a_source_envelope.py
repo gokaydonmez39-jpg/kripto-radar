@@ -5,12 +5,13 @@ import emit_b_source_envelope as e
 
 
 def receipt(asof, algo):
+    n=476 if asof>=e.A_TECH_REMOVAL_CUTOVER else 477
     return dict(asof_et=asof, no_execution=True, final_ready=True,
-                universe=477, processed=477, valid=477,
-                invalid_or_missing=0, remaining=0, scope_sha256=e.A_SCOPE,
+                universe=n, processed=n, valid=n,
+                invalid_or_missing=0, remaining=0, scope_sha256=e.A_TECH_SCOPE if n==476 else e.A_SCOPE,
                 analysis_fingerprint_sha256=algo,
                 neon_shadow=dict(asof=asof, notification_sent=False,
-                                 orders_sent=0, scored=477,
+                                 orders_sent=0, scored=n,
                                  status="NEON_SHADOW_477_READY_PRIVATE_NO_DELIVERY"),
                 new_entries=1)
 
@@ -76,7 +77,7 @@ class TestASourceEnvelope(unittest.TestCase):
         self.assertEqual(e.A_CHECKPOINT_CUTOVER,"2026-12-07")
         self.assertEqual(e.A_ALGO_CHECKPOINT,
                          "1d7bace2fca8f60bf74656c5818fe10a27e35c10bf2b261d1f090e046e355ff4")
-        self.assertEqual(runner.analysis_fingerprint(),e.A_P0B_ALGO)
+        self.assertEqual(runner.analysis_fingerprint(),e.A_TECH_ALGO)
 
     def test_checkpoint_boundary(self):
         for day,algo in (("2026-12-04",e.A_ALGO_NEXT),
@@ -100,7 +101,7 @@ class TestASourceEnvelope(unittest.TestCase):
                     self.witness("2026-12-07",algo)
 
     def test_checkpoint_reject_partial_scope_or_execution(self):
-        for changes in ({"processed":476},{"valid":476},{"remaining":1},
+        for changes in ({"processed":475},{"valid":475},{"remaining":1},
                         {"scope_sha256":"f"*64},{"no_execution":False},
                         {"final_ready":False}):
             with self.subTest(changes=changes):
@@ -116,12 +117,12 @@ class TestASourceEnvelope(unittest.TestCase):
         import runner
         self.assertEqual(e.A_P0B_CUTOVER,"2026-12-14")
         self.assertEqual(e.A_P0B_ALGO,"df438deefba671da0c116a8c5fa62c258bde76e00c2a04c41694b2ceea1e0415")
-        self.assertEqual(runner.analysis_fingerprint(),e.A_P0B_ALGO)
+        self.assertEqual(runner.analysis_fingerprint(),e.A_TECH_ALGO)
 
     def test_p0b_epoch_boundaries(self):
         for day,algo in (("2026-12-11",e.A_ALGO_CHECKPOINT),
                          ("2026-12-13",e.A_ALGO_CHECKPOINT),
-                         (e.A_P0B_CUTOVER,e.A_P0B_ALGO),("2026-12-15",e.A_P0B_ALGO)):
+                         (e.A_TECH_REMOVAL_CUTOVER,e.A_TECH_ALGO),("2026-12-15",e.A_TECH_ALGO)):
             with self.subTest(day=day):
                 self.assertEqual(e.a_source_algo(day),algo)
                 self.assertEqual(self.witness(day,algo)["schema"],e.A_SCHEMA)
@@ -129,20 +130,20 @@ class TestASourceEnvelope(unittest.TestCase):
     def test_p0b_reject_backdating_stale_and_unknown(self):
         for day,algo in (("2026-10-27",e.A_P0B_ALGO),("2026-11-23",e.A_P0B_ALGO),
                          ("2026-12-11",e.A_P0B_ALGO),("2026-12-13",e.A_P0B_ALGO),
-                         (e.A_P0B_CUTOVER,e.A_ALGO_CHECKPOINT),
+                         (e.A_P0B_CUTOVER,e.A_ALGO_CHECKPOINT),(e.A_P0B_CUTOVER,e.A_P0B_ALGO),
                          (e.A_P0B_CUTOVER,"f"*64)):
             with self.subTest(day=day):
                 with self.assertRaisesRegex(e.EvidenceError,"A_SOURCE_SCAN"):
                     self.witness(day,algo)
 
     def test_p0b_reject_partial_scope_execution_and_duplicate(self):
-        for changes in ({"processed":476},{"valid":476},{"remaining":1},
+        for changes in ({"processed":475},{"valid":475},{"remaining":1},
                         {"scope_sha256":"f"*64},{"no_execution":False},{"final_ready":False}):
             with self.subTest(changes=changes):
                 with self.assertRaisesRegex(e.EvidenceError,"A_SOURCE_SCAN"):
-                    self.witness(e.A_P0B_CUTOVER,e.A_P0B_ALGO,changes=changes)
+                    self.witness(e.A_TECH_REMOVAL_CUTOVER,e.A_TECH_ALGO,changes=changes)
         with self.assertRaisesRegex(e.EvidenceError,"A_SOURCE_SCAN"):
-            self.witness(e.A_P0B_CUTOVER,e.A_P0B_ALGO,duplicate=True)
+            self.witness(e.A_TECH_REMOVAL_CUTOVER,e.A_TECH_ALGO,duplicate=True)
 
 
 if __name__ == "__main__":

@@ -55,8 +55,9 @@ def plan(panel, candidate_table, scan_table):
     require(scan_days == sorted(scan_days), 'PANEL_SCAN_ORDER_DRIFT')
     s = scans[-1]
     day = s[0]
+    n = runner.scope_size(day)
     require([numeric(s[i]) for i in (2, 3, 4, 5)] ==
-            [477., 477., 477., 0.] and str(s[6]).upper() == 'TRUE',
+            [n,n,n,0] and str(s[6]).upper() == 'TRUE',
             'PANEL_LATEST_NOT_477_FINAL')
     require(RUN_RE.fullmatch(str(s[8])) is not None,
             'PANEL_UNTRUSTED_PROVENANCE_LINK')
@@ -71,11 +72,11 @@ def plan(panel, candidate_table, scan_table):
     universe = runner.get_scope(
         watchlist_file=str(Path(__file__).with_name('nasdaq_watchlist_477.json')),
         asof=day)
-    require(len(universe) == 477 and
+    require(len(universe) == n and
             proof['scopeSHA'] == runner.sha_symbols(universe) and
             proof['algorithmSHA'] == runner.analysis_fingerprint(),
             'PANEL_SOURCE_SHA_CONFLICT')
-    require(numeric(s[7]).is_integer() and 0 <= numeric(s[7]) <= 477,
+    require(numeric(s[7]).is_integer() and 0 <= numeric(s[7]) <= n,
             'PANEL_BAD_NEW_COUNT')
     identities = []
     matches = 0
@@ -96,7 +97,7 @@ def plan(panel, candidate_table, scan_table):
     # user-owned notes outside this agreed source-of-truth summary rectangle.
     values = {
         8: [day,
-            'Alpaca IEX tarama · 477/477 geçerli · 0 eksik · tarama hazır · '
+            f'Alpaca IEX tarama · {n}/{n} geçerli · 0 eksik · tarama hazır · '
             +str(matches)+' yeni teknik AL; XNAS '+day],
         9: [str(s[8]),
             'GitHub EOD kaynak kanıtı · özel Sheet readback ayrı · '
@@ -107,7 +108,7 @@ def plan(panel, candidate_table, scan_table):
              'Tek borsa IEX · teorik risk · gerçek fill yok · '
              'ChatGPT teslim makbuzu ayrıca doğrulanır'],
         12: ['KİŞİSEL ARAŞTIRMA START AKTİF · CHATGPT TESLİMİ AYRI',
-             day+' · IEX 477/477 geçerli · 0 eksik · 52 ardışık XNAS; '
+             day+f' · IEX {n}/{n} geçerli · 0 eksik · 52 ardışık XNAS; '
              'teknik araştırma aktif; planlı ChatGPT mesaj teslimi ayrı kabul'],
         13: ['IEX TARAMA PASS · EOD KABULÜ AYRI · CANONICAL NO-GO',
              day+' · tarama hazır · '+str(matches)+

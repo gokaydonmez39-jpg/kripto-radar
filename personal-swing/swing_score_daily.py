@@ -64,7 +64,7 @@ def build(candidate_values, scan_values, alert_values, asof, read_batch):
     writer.require(writer.canonical_natural_scan_source(scan),
                    "SWING_SCORE_NON_NATURAL_SOURCE")
     writer.require(len(scan) >= 10 and
-                   [writer.numeric(scan[i]) for i in (2, 3, 4, 5)] == [477, 477, 477, 0] and
+                   [writer.numeric(scan[i]) for i in (2, 3, 4, 5)] == [runner.scope_size(asof)]*3+[0] and
                    str(scan[6]).upper() == "TRUE" and
                    str(scan[8]).startswith(SLUG),
                    "SWING_SCORE_SCAN_NOT_FINAL_477")

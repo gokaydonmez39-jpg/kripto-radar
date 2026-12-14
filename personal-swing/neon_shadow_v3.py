@@ -19,6 +19,7 @@ from bisect import bisect_left, bisect_right
 from statistics import mean, stdev
 
 import exchange_calendars as ec
+import runner
 
 WEIGHTS = {"trend": ".30", "momentum": ".25", "relative_strength": ".20",
            "volatility_safety": ".15", "continuity": ".10"}
@@ -43,9 +44,10 @@ def clamp(x):
     return min(100., max(0., x))
 
 
-def scope_digest(master):
-    require(type(master) is list and len(master) == 477 and
-            len(set(master)) == 477 and
+def scope_digest(master, asof=None):
+    n=477 if asof is None else runner.scope_size(asof)
+    require(type(master) is list and len(master) == n and
+            len(set(master)) == n and (n==477 or 'TECH' not in master) and
             all(type(s) is str and SYMBOL.fullmatch(s) for s in master),
             "MASTER_NOT_EXACT_477")
     return hashlib.sha256(("\n".join(master) + "\n").encode("ascii")).hexdigest()
@@ -151,7 +153,12 @@ def compare_snapshot(row, m):
 
 def evaluate(snapshot, master, raw_by_symbol, *, expected_policy_sha, now_utc, source_event):
     """Pure fail-closed computation. A score cannot create a new AL event."""
-    scope_sha = scope_digest(master)
+    asof = snapshot.get('asof_et') if isinstance(snapshot,dict) else None
+    try:
+        n=runner.scope_size(asof)
+    except (ValueError,TypeError):
+        raise NeonHold('BAD_ASOF') from None
+    scope_sha = scope_digest(master, asof)
     require(type(expected_policy_sha) is str and SHA.fullmatch(expected_policy_sha),
             "EXPECTED_POLICY_SHA_INVALID")
     require(type(snapshot) is dict and snapshot.get("schema") == "XRAY_PERSONAL_SWING_V3" and
@@ -167,7 +174,7 @@ def evaluate(snapshot, master, raw_by_symbol, *, expected_policy_sha, now_utc, s
             snapshot.get("orders_sent") == 0 and
             snapshot.get("failed_groups") == [], "SNAPSHOT_NOT_FINAL_SAFE")
     for key in ("requested_symbols", "processed_symbols", "valid_data_symbols"):
-        require(type(snapshot.get(key)) is int and snapshot[key] == 477,
+        require(type(snapshot.get(key)) is int and snapshot[key] == n,
                 "SNAPSHOT_COVERAGE_NOT_477")
     require(snapshot.get("remaining_symbols") == 0 and
             snapshot.get("insufficient_data_symbols") == 0, "SNAPSHOT_MISSING_ROWS")
@@ -176,18 +183,18 @@ def evaluate(snapshot, master, raw_by_symbol, *, expected_policy_sha, now_utc, s
     require(type(raw_by_symbol) is dict and set(raw_by_symbol) == set(master),
             "RAW_BAR_UNIVERSE_INCOMPLETE")
     originals = snapshot.get("rows")
-    require(type(originals) is list and len(originals) == 477 and
+    require(type(originals) is list and len(originals) == n and
             all(type(r) is dict and r.get("asof_et") == asof and
                 r.get("decision") in ("AL", "IZLE", "ELE") for r in originals),
             "SNAPSHOT_ROWS_INVALID")
     counts = snapshot.get("counts")
-    require(type(counts) is dict and counts.get("START") == 477 and
+    require(type(counts) is dict and counts.get("START") == n and
             counts.get("TEKNIK_AL_ADAYI") == sum(r["decision"] == "AL" for r in originals) and
             counts.get("YAKIN_IZLE") == sum(r["decision"] == "IZLE" for r in originals) and
             counts.get("ELE") == sum(r["decision"] == "ELE" for r in originals) and
             counts.get("VERI_YETERSIZ") == 0, "SNAPSHOT_COUNTS_DRIFT")
     by_symbol = {r.get("symbol"):r for r in originals}
-    require(len(by_symbol) == 477 and set(by_symbol) == set(master),
+    require(len(by_symbol) == n and set(by_symbol) == set(master),
             "SNAPSHOT_ROWS_DUPLICATE_OR_MISSING")
     measures = {}
     for symbol in master:
@@ -201,7 +208,7 @@ def evaluate(snapshot, master, raw_by_symbol, *, expected_policy_sha, now_utc, s
         m, source = measures[symbol], by_symbol[symbol]
         rel = 100*(bisect_left(returns, m["return20"]) +
                    (bisect_right(returns, m["return20"]) -
-                    bisect_left(returns, m["return20"]) - 1)/2)/(477-1)
+                    bisect_left(returns, m["return20"]) - 1)/2)/(n-1)
         factors = {"trend": 25. * sum((m["close"] > m["sma20"],
                                        m["sma20"] > m["sma50"],
                                        m["sma20"] > m["older_sma20"],
@@ -230,13 +237,13 @@ def evaluate(snapshot, master, raw_by_symbol, *, expected_policy_sha, now_utc, s
     ranked = sorted(output, key=lambda r: (-Decimal(r["score"]), r["symbol"]))
     for i, row in enumerate(ranked,1):
         row["rank"] = i
-    require(len(ranked) == 477 and len({r["symbol"] for r in ranked}) == 477,
+    require(len(ranked) == n and len({r["symbol"] for r in ranked}) == n,
             "SCORE_ROW_LOSS")
     return {"schema":"XRAY_NASDAQ_NEON_V3_EPHEMERAL_SHADOW_V1",
             "asof_et":asof, "scope_sha256":scope_sha,
             "policy_sha256":expected_policy_sha, "source_event":source_event,
             "model":"UNVALIDATED_5_FACTORS_30_25_20_15_10",
-            "counts":{"master":477, "scored":477, "na":0,
+            "counts":{"master":n, "scored":n, "na":0,
                       "source_al_not_authorized_to_send":sum(r["source_decision"]=="AL" for r in ranked)},
             "source_attribution":"ORIGINAL_IEX_READ_BATCH_NO_NEW_NETWORK_CALL",
             "external_source_receipt":"NOT_INDEPENDENTLY_ATTESTED",
@@ -255,7 +262,7 @@ def risk_cohort_counts(master, raw_by_symbol, *, asof, now_utc):
     attribution remain UNKNOWN. The illustrative 60/10 percent thresholds
     are NOT a calibrated model, order gate, or ranking input.
     """
-    scope_digest(master)
+    scope_digest(master,asof)
     dates = session_dates(asof, now_utc)
     require(len(dates) == 52, "RISK_CALENDAR_CONTRACT")
     require(type(raw_by_symbol) is dict and set(raw_by_symbol) == set(master),
@@ -281,7 +288,7 @@ def risk_cohort_counts(master, raw_by_symbol, *, asof, now_utc):
     # Never emit symbol classifications, OHLCV, candidate IDs or trade levels.
     return {"schema": "XRAY_477_RISK_COUNTS_SHADOW_V1",
             "status": "COHORT_COUNTS_READY_RESEARCH_ONLY",
-            "asof_et": asof, "symbols": 477, "sessions": len(dates),
+            "asof_et": asof, "symbols": len(master), "sessions": len(dates),
             "high_vol20_count": high, "low_vol20_count": low,
             "negative_open_close_discontinuity_10_count": discontinuity,
             "vol20_thresholds": "ANNUALIZED_SAMPLE_STD_GE_0.60_LE_0.10",
@@ -295,7 +302,7 @@ class Capture:
     """A tap on the existing provider call. Does not add a market-data request."""
     def __init__(self, provider, symbols, asof):
         require(callable(provider), "SOURCE_NOT_CALLABLE")
-        scope_digest(symbols)
+        scope_digest(symbols,asof)
         self.provider, self.master, self.symbols, self.asof = provider, list(symbols), set(symbols), asof
         self.raw = {}
         self.capture_failed = False

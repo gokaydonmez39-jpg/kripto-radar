@@ -320,7 +320,7 @@ def plan(snapshot, candidates, scans, run_url, run_event='schedule'):
         existing = matching_scans[0]
         require(len(existing) >= 8, 'EXISTING_SCAN_INCOMPLETE')
         actual = [numeric(existing[i]) for i in (2,3,4,5,7)]
-        require(actual == [477.,477.,477.,0.,float(len(all_al))] and
+        require(actual == [float(len(symbols))]*3+[0.,float(len(all_al))] and
                 str(existing[6]).upper() == 'TRUE',
                 'EXISTING_SCAN_EPOCH_CONFLICT')
         require(len(existing) >= 10,
@@ -343,7 +343,7 @@ def plan(snapshot, candidates, scans, run_url, run_event='schedule'):
                 'EXISTING_SCAN_SOURCE_SHA_CONFLICT')
     else:
         appended_scans = [[
-            asof, RUN_EVENT_LABELS[run_event], '477', '477', '477', '0',
+            asof, RUN_EVENT_LABELS[run_event], *([str(len(symbols))]*3), '0',
             'TRUE', str(len(all_al)), run_url,
             'scopeSHA=' + snapshot['scope_sha256'] +
             ';algorithmSHA=' + snapshot['analysis_fingerprint_sha256'] +
@@ -882,6 +882,10 @@ def _valid_private_batch_targets(body, scope):
             return False
         compact=marker['name'][-8:]
         asof=compact[:4]+'-'+compact[4:6]+'-'+compact[6:8]
+        try:
+            n=runner.scope_size(asof)
+        except (ValueError,TypeError):
+            return False
         source=requests[1]['appendCells']
         if (source['sheetId'] != scope['scan'] or
                 len(source['rows']) != 1 or
@@ -905,9 +909,9 @@ def _valid_private_batch_targets(body, scope):
         proof=source_fields[9]
         if (source_fields[:7] != [
                 asof,RUN_EVENT_LABELS['schedule'],
-                '477','477','477','0','TRUE'] or
+                *([str(n)]*3),'0','TRUE'] or
                 source_fields[7] != str(candidate_count) or
-                candidate_count > 477 or
+                candidate_count > n or
                 VERIFIED_RUN_URL.fullmatch(source_fields[8]) is None or
                 re.fullmatch(
                     r'scopeSHA=[0-9a-f]{64};algorithmSHA=[0-9a-f]{64};'
@@ -1082,8 +1086,8 @@ class SheetApi:
                     source_note=body['requests'][1]['appendCells']['rows'][0][
                         'values'][9]['userEnteredValue']['stringValue']
                     fingerprints_ok=(
-                        type(symbols) is list and len(symbols)==477 and
-                        len(set(symbols))==477 and
+                        type(symbols) is list and len(symbols)==runner.scope_size(current) and
+                        len(set(symbols))==runner.scope_size(current) and
                         type(expected_scope) is str and
                         re.fullmatch(r'[0-9a-f]{64}',expected_scope) is not None and
                         type(expected_policy) is str and

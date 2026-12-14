@@ -791,7 +791,7 @@ class CheckpointIdentityPolicyEpochTests(unittest.TestCase):
         import runner
         self.assertEqual(g.PIT_CHECKPOINT_IDENTITY_CUTOVER,self.CUTOVER)
         self.assertEqual(g.PIT_CHECKPOINT_IDENTITY_SHA,self.PAIR)
-        self.assertEqual(runner.analysis_fingerprint(),g.PIT_P0B_SHA[1])
+        self.assertEqual(runner.analysis_fingerprint(),g.PIT_TECH_SHA[1])
         self.assertEqual(g.PIT_IEX_UTC_CODE_SHA,self.OLD)
 
     def test_new_epoch_preserves_all_historic_rows_and_missing_dec4(self):
@@ -880,25 +880,29 @@ class CheckpointIdentityPolicyEpochTests(unittest.TestCase):
 
 class P0BForwardEpochTests(unittest.TestCase):
     CUTOVER = '2026-12-14'
-    PAIR = (CheckpointIdentityPolicyEpochTests.PAIR[0],
+    ORIGINAL_P0B_PAIR=(CheckpointIdentityPolicyEpochTests.PAIR[0],
             'df438deefba671da0c116a8c5fa62c258bde76e00c2a04c41694b2ceea1e0415')
+    PAIR=('ea92c3221c1451e30d07ca091503883d10e6926bb308d627820dcaf2273d105f','2eee31d06e4852e4386cfde399766de0558c5b000417957ebbe36e1993b8ed26')
 
     def corpus(self, day=None, pair=None):
         maker=CheckpointIdentityPolicyEpochTests()
         b=maker.corpus()
         b[1].append(maker.row('2026-12-11',maker.PAIR))
         if day is not None:
-            b[1].append(maker.row(day,self.PAIR if pair is None else pair))
+            row=maker.row(day,self.PAIR if pair is None else pair)
+            if day>=self.CUTOVER:row[2:5]=['476']*3
+            b[1].append(row)
         b[3][0][1]=b[1][-1][0]
         return b
 
     def test_p0b_exact_code_and_scope(self):
         import runner
         self.assertEqual(g.PIT_P0B_CUTOVER,self.CUTOVER)
-        self.assertEqual(g.PIT_P0B_SHA,self.PAIR)
+        self.assertEqual(g.PIT_P0B_SHA,self.ORIGINAL_P0B_PAIR)
+        self.assertEqual(g.PIT_TECH_SHA,self.PAIR)
         self.assertEqual(runner.analysis_fingerprint(),self.PAIR[1])
         scope=runner.get_scope(watchlist_file=str(g.ROOT/'nasdaq_watchlist_477.json'),asof=self.CUTOVER)
-        self.assertEqual(len(scope),477)
+        self.assertEqual(len(scope),476)
         self.assertEqual(runner.sha_symbols(scope),self.PAIR[0])
 
     def test_p0b_cross_consumer_epoch_contract(self):
@@ -906,6 +910,7 @@ class P0BForwardEpochTests(unittest.TestCase):
         self.assertEqual(e.A_P0B_CUTOVER,g.PIT_P0B_CUTOVER)
         self.assertEqual(e.A_P0B_ALGO,g.PIT_P0B_SHA[1])
         self.assertEqual(e.A_SCOPE,g.PIT_P0B_SHA[0])
+        self.assertEqual((e.A_TECH_SCOPE,e.A_TECH_ALGO),g.PIT_TECH_SHA)
         self.assertEqual(e.A_CHECKPOINT_CUTOVER,g.PIT_CHECKPOINT_IDENTITY_CUTOVER)
         self.assertEqual(e.A_ALGO_CHECKPOINT,g.PIT_CHECKPOINT_IDENTITY_SHA[1])
         for day,pair in (('2026-11-10',g.PIT_ROKU_REPLACEMENT_SHA),
@@ -936,7 +941,7 @@ class P0BForwardEpochTests(unittest.TestCase):
         self.assertEqual(b,before)
 
     def test_p0b_reject_old_unknown_and_wrong_scope(self):
-        for pair in (CheckpointIdentityPolicyEpochTests.PAIR,
+        for pair in (CheckpointIdentityPolicyEpochTests.PAIR,self.ORIGINAL_P0B_PAIR,
                      (self.PAIR[0],'f'*64),('f'*64,self.PAIR[1])):
             with self.subTest(pair=pair):
                 b=self.corpus(self.CUTOVER,pair)
@@ -959,10 +964,10 @@ class P0BForwardEpochTests(unittest.TestCase):
         for mode in ('missing','partial','manual','duplicate_origin','bad_url','old'):
             with self.subTest(mode=mode):
                 b=self.corpus(self.CUTOVER)
-                b[1].append(CheckpointIdentityPolicyEpochTests.row('2026-12-15',self.PAIR))
+                row=CheckpointIdentityPolicyEpochTests.row('2026-12-15',self.PAIR);row[2:5]=['476']*3;b[1].append(row)
                 b[3][0][1]='2026-12-15'; r=b[1][-2]
                 if mode=='missing': r[9]=''
-                elif mode=='partial': r[4]='476'
+                elif mode=='partial': r[4]='475'
                 elif mode=='manual': r[1]='GitHub workflow_dispatch VERIFIED IEX EOD'
                 elif mode=='duplicate_origin': r[9]+=';source_event=schedule'
                 elif mode=='bad_url': r[8]='private'

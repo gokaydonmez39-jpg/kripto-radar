@@ -11,7 +11,8 @@ import os
 import re
 from urllib.error import HTTPError, URLError
 
-EXPECTED_UNIVERSE = 477
+EXPECTED_UNIVERSE = 477  # legacy fixture/identity label; live count is ASOF-specific
+from runner import scope_size
 HEX = re.compile(r'^[0-9a-f]{64}$')
 SYMBOL = re.compile(r'^[A-Z0-9.]{1,16}$')
 SOURCE_RUN_URL = re.compile(r'^https://github[.]com/gokaydonmez39-jpg/'
@@ -166,8 +167,8 @@ def source_proof(note):
 
 
 def validate_scope_and_scan(symbols, scans, asof, scope_sha, algorithm_sha):
-    need(type(symbols) is list and len(symbols) == EXPECTED_UNIVERSE
-         and len(set(symbols)) == EXPECTED_UNIVERSE
+    need(type(symbols) is list and len(symbols) == scope_size(asof)
+         and len(set(symbols)) == scope_size(asof)
          and all(type(s) is str and SYMBOL.fullmatch(s) for s in symbols),
          'EXACT_477_SCOPE_MISMATCH')
     need(type(scans) is list and len(scans) >= 2,
@@ -192,7 +193,7 @@ def validate_scope_and_scan(symbols, scans, asof, scope_sha, algorithm_sha):
     latest = scans[-1]
     need(latest[0] == asof, 'LATEST_COMPLETED_SCAN_NOT_READY')
     need(len(latest) >= 10 and latest[2:7] ==
-         ['477', '477', '477', '0', 'TRUE'],
+         [str(scope_size(asof))]*3+['0','TRUE'],
          'SCAN_NOT_FINAL_477')
     count = str(latest[7])
     need(re.fullmatch(r'(?:0|[1-9][0-9]*)', count),
@@ -567,7 +568,7 @@ def main():
         need(type(result) is dict and
              result.get('state') == 'CORE_PREOPEN_PASS_DEVICE_ACK_UNKNOWN' and
              type(result.get('covered')) is int and
-             result['covered'] == EXPECTED_UNIVERSE and
+             result['covered'] == scope_size(result['asof_et']) and
              result.get('device_ack') is False and
              result.get('writes') is False and
              result.get('orders') is False and
