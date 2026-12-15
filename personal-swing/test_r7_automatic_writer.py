@@ -4,6 +4,7 @@ from unittest.mock import patch
 import r7_automatic_writer as a
 import r7_panel_stage as stage
 import runner
+from test_r7_visibility import VisibilityCases
 
 # Historical public synthetic fixture only: analysis_fingerprint of
 # a237de14ac05a0afbe66e34e05ba3d45a2603001, not current production authority.
@@ -18,7 +19,7 @@ class Fake:
     def apply_once(self,raw):
         self.attempts+=1
         if self.fail: raise TimeoutError()
-class Tests(unittest.TestCase):
+class Tests(VisibilityCases, unittest.TestCase):
     def historical_run(self, provider, **kwargs):
         # Keep the historical test isolated; runtime capture() must continue
         # rejecting current/unknown policy drift before any provider access.
@@ -90,7 +91,7 @@ class Tests(unittest.TestCase):
         with self.assertRaises(a.Hold): self.historical_run(p)
         self.assertEqual(p.attempts,0)
     def test_lost_response_reconciles_once(self):
-        p=Fake([(a.DEADLINE-timedelta(seconds=2),pending),(a.DEADLINE,row)],fail=True)
+        p=Fake([(a.DEADLINE-timedelta(seconds=2),pending),(a.DEADLINE-timedelta(microseconds=1),row)],fail=True)
         self.assertEqual(self.historical_run(p,allow_apply=True)['status'],'EXACT_SYNTHETIC_COMMIT_READBACK');self.assertEqual(p.attempts,1)
     def test_lost_response_without_commit_holds(self):
         p=Fake([(a.DEADLINE-timedelta(seconds=2),pending),(a.DEADLINE,pending)],fail=True)

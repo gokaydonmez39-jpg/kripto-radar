@@ -70,9 +70,15 @@ class Provider:
         with self.observer_factory() as c:
             with c.transaction():
                 c.execute('SET TRANSACTION ISOLATION LEVEL REPEATABLE READ READ ONLY')
-                now=self._identity(c,OBSERVER,True)
+                before=self._identity(c,OBSERVER,True)
                 rows=c.execute('SELECT * FROM r7_fixture.observe_actual_r6_panel(%s,%s)',(KEY,ENV)).fetchall()
                 require(len(rows)==1,'RECEIPT_CARDINALITY')
+                # Same fresh read-only snapshot; sample the provider clock only
+                # AFTER the receipt has been materialized by the observer.
+                clock=c.execute('SELECT clock_timestamp() AS observed_at').fetchall()
+                require(len(clock)==1,'OBSERVATION_CLOCK_CARDINALITY')
+                now=utc(clock[0].get('observed_at'))
+                require(before<=now,'OBSERVATION_CLOCK_REGRESSION')
                 return now,rows[0]
     def apply_once(self,raw):
         require(self.writer_factory is not None and self.attempts==0,'WRITER_NOT_AUTHORIZED_OR_ALREADY_ATTEMPTED')
@@ -86,20 +92,31 @@ class Provider:
                 require(len(rows)==1 and rows[0]['verdict'] in ('RECEIPT_PENDING_COMMIT','READBACK_REQUIRED'),'PROVIDER_REJECTED')
         # No final status based on the writer response alone.
 
+def timely_visibility(row, observed_at):
+    # This is a conservative visibility witness, NOT a physical commit timestamp.
+    require(check_receipt(row)=='COMMITTED','COMMIT_UNCONFIRMED_NO_RETRY')
+    observed=utc(observed_at)
+    require(utc(row['accepted_at'])<=observed,'RECEIPT_AFTER_OBSERVATION')
+    return observed<DEADLINE
+
+
 def run(provider, *, allow_apply=False):
     raw=capture()
-    now,row=provider.observe(); state=check_receipt(row)
+    now,row=provider.observe(); now=utc(now); state=check_receipt(row)
     if state=='COMMITTED':
-        return {'status':'ALREADY_COMMITTED_READBACK_ONLY','writer_attempts':0,'google_posts':0,'production_authority':False,'full_final':'HOLD'}
-    require(allow_apply is True and utc(now)<DEADLINE,'PENDING_NOT_AUTHORIZED_OR_EXPIRED')
+        return {'status':'ALREADY_COMMITTED_READBACK_ONLY','writer_attempts':0,'google_posts':0,'production_authority':False,'full_final':'HOLD',
+                'timely_visibility_proven':timely_visibility(row,now)}
+    require(allow_apply is True and now<DEADLINE,'PENDING_NOT_AUTHORIZED_OR_EXPIRED')
     try:
         provider.apply_once(raw)
     except Exception:
         # Ambiguous response: only independent readback, never another apply.
         pass
-    _,row=provider.observe()
-    require(check_receipt(row)=='COMMITTED','COMMIT_UNCONFIRMED_NO_RETRY')
-    return {'status':'EXACT_SYNTHETIC_COMMIT_READBACK','writer_attempts':1,'google_posts':0,'production_authority':False,'full_final':'HOLD'}
+    observed,row=provider.observe(); observed=utc(observed)
+    require(now<=observed,'OBSERVATION_CLOCK_REGRESSION')
+    require(timely_visibility(row,observed),'TIMELY_COMMIT_VISIBILITY_UNPROVEN_NO_RETRY')
+    return {'status':'EXACT_SYNTHETIC_COMMIT_READBACK','writer_attempts':1,'google_posts':0,'production_authority':False,'full_final':'HOLD',
+            'timely_visibility_proven':True}
 
 
 # Public review is intentionally offline. Keep real connection settings in
