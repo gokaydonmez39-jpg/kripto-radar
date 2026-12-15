@@ -517,6 +517,7 @@ class PrivateNeonLedgerTests(unittest.TestCase):
             row[0]="2026-11-18|"+row[2]
             row[1]="2026-11-18"
             row[4]="70.00"
+            row[12]="BEKLE"
             for j in range(7,12):
                 row[j]="70.00"
         p=self.calculate(old=[list(ledger.HEADER)]+older)
@@ -529,6 +530,7 @@ class PrivateNeonLedgerTests(unittest.TestCase):
             row[0]="2026-11-18|"+row[2]
             row[1]="2026-11-18"
             row[4]="70.00"
+            row[12]="BEKLE"
             for j in range(7,12):
                 row[j]="70.00"
             row[20]="a"*64
@@ -545,6 +547,7 @@ class PrivateNeonLedgerTests(unittest.TestCase):
             row[0]="2026-11-18|"+row[2]
             row[1]="2026-11-18"
             row[4]="70.00"
+            row[12]="BEKLE"
             for j in range(7,12):
                 row[j]="70.00"
         first=[list(ledger.HEADER)]+older
@@ -604,6 +607,7 @@ class PrivateNeonLedgerTests(unittest.TestCase):
             row[0]="2026-11-18|"+row[2]
             row[1]="2026-11-18"
             row[4]="70.00"
+            row[12]="BEKLE"
             for j in range(7,12):
                 row[j]="70.00"
             row[21]="a"*64
@@ -706,6 +710,83 @@ class PrivateNeonLedgerTests(unittest.TestCase):
         self.assertEqual(len(p["rows"]),477)
         self.assertTrue(all(x[19].startswith("https://github.com/gokaydonmez39-jpg/kripto-radar/actions/runs/")
                             for x in p["rows"]))
+
+
+    def _exact_score_fixture(self, asof, expected, supplied):
+        master=runner.get_scope(watchlist_file=str(Path(__file__).with_name("nasdaq_watchlist_477.json")),asof=asof)
+        p=fixture()
+        p["asof_et"]=asof
+        p["scope_sha256"]=neon.scope_digest(master,asof)
+        p["counts"]={"master":len(master),"scored":len(master),"na":0}
+        p["rows"]=[dict(r) for r in p["rows"] if r["symbol"] in master]
+        for i,r in enumerate(p["rows"],1):
+            r.update(rank=i,score=supplied,factors={k:float(expected) for k in neon.WEIGHTS},
+                     bar_asof=asof,last_valid_bar_time=asof+"T21:00:00+00:00",
+                     decision_corridor="YAKINDAN_IZLE" if Decimal(supplied)>=75 else "BEKLE")
+        return master,p
+
+    def _exact_archive_fixture(self, asof, expected, supplied):
+        master,p=self._exact_score_fixture(asof,expected,supplied)
+        rows=[]
+        for r in p["rows"]:
+            s=r["symbol"]
+            rows.append([asof+"|"+s,asof,s,str(r["rank"]),supplied,"N/A","N/A",
+                         *([expected]*5),r["decision_corridor"],"ELE","RESEARCH_SCORE_UNVALIDATED",
+                         r["last_valid_bar_time"],"PASS_IEX_SINGLE_VENUE","UNKNOWN","UNKNOWN",RUN,
+                         p["scope_sha256"],POLICY,ledger.VERSION])
+        return master,p,[list(ledger.HEADER)]+rows
+
+    def test_exact_shadow_score_threshold_crossings(self):
+        cases=(("74.98","75.00"),("74.99","75.00"),("74.99","75.01"),
+               ("75.00","74.98"),("75.00","74.99"),("75.01","74.99"))
+        for asof in ("2026-11-19","2026-12-14"):
+            for expected,supplied in cases:
+                with self.subTest(asof=asof,expected=expected,supplied=supplied):
+                    master,p=self._exact_score_fixture(asof,expected,supplied)
+                    with self.assertRaisesRegex(ledger.NeonLedgerHold,"SHADOW_SCORE_MATH_DRIFT"):
+                        ledger.validated_shadow(p,asof,master,p["scope_sha256"],POLICY)
+
+    def test_exact_archive_score_threshold_crossings(self):
+        cases=(("74.98","75.00"),("74.99","75.00"),("74.99","75.01"),
+               ("75.00","74.98"),("75.00","74.99"),("75.01","74.99"))
+        for asof in ("2026-11-19","2026-12-14"):
+            for expected,supplied in cases:
+                with self.subTest(asof=asof,expected=expected,supplied=supplied):
+                    master,p,rows=self._exact_archive_fixture(asof,expected,supplied)
+                    with self.assertRaisesRegex(ledger.NeonLedgerHold,"LEDGER_SCORE_FACTOR_DRIFT"):
+                        ledger.previous_archive(rows,asof,master)
+
+    def test_exact_score_valid_boundaries(self):
+        for asof in ("2026-11-19","2026-12-14"):
+            for score in ("0.00","74.98","74.99","75.00","75.01","75.02","100.00"):
+                with self.subTest(asof=asof,score=score):
+                    master,p,rows=self._exact_archive_fixture(asof,score,score)
+                    self.assertEqual(len(ledger.validated_shadow(p,asof,master,p["scope_sha256"],POLICY)),len(master))
+                    self.assertEqual(ledger.previous_archive(rows,asof,master)[1],"EXISTS")
+
+    def test_exact_archive_invalid_source_and_corridor(self):
+        for asof in ("2026-11-19","2026-12-14"):
+            for score,source,corridor,reason in (
+                ("74.99","ELE","YAKINDAN_IZLE","LEDGER_SCORE_CORRIDOR_DRIFT"),
+                ("75.00","IZLE","BEKLE","LEDGER_SCORE_CORRIDOR_DRIFT"),
+                ("75.00","AL","YAKINDAN_IZLE","LEDGER_SCORE_CORRIDOR_DRIFT"),
+                ("75.00","UNKNOWN","BEKLE","LEDGER_SOURCE_DECISION_DRIFT")):
+                with self.subTest(asof=asof,source=source,corridor=corridor):
+                    master,p,rows=self._exact_archive_fixture(asof,score,score)
+                    rows[1][12]=corridor
+                    rows[1][13]=source
+                    with self.assertRaisesRegex(ledger.NeonLedgerHold,reason):
+                        ledger.previous_archive(rows,asof,master)
+
+    def test_exact_archive_al_remains_non_delivery(self):
+        for asof in ("2026-11-19","2026-12-14"):
+            with self.subTest(asof=asof):
+                master,p,rows=self._exact_archive_fixture(asof,"75.00","75.00")
+                rows[1][12]="HOLD_OUTBOX_NOT_ATTESTED"
+                rows[1][13]="AL"
+                p["rows"][0].update(source_decision="AL",signal_status="SOURCE_AL_NOT_DELIVERY_AUTHORITY",decision_corridor="HOLD_OUTBOX_NOT_ATTESTED")
+                self.assertEqual(ledger.previous_archive(rows,asof,master)[1],"EXISTS")
+                self.assertEqual(ledger.validated_shadow(p,asof,master,p["scope_sha256"],POLICY)[master[0]][2]["decision_corridor"],"HOLD_OUTBOX_NOT_ATTESTED")
 
 
 if __name__=="__main__":
