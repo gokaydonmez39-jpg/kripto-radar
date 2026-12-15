@@ -659,7 +659,7 @@ class PrivateSheetHandoffTests(unittest.TestCase):
         workflow=Path(__file__).resolve().parent.parent/'.github/workflows/xray-personal-477-eod.yml'
         source=workflow.read_text(encoding='utf-8')
         start=source.index('      - name: Private Google Sheets writer')
-        end=source.index('      - name: Reserve verified new AL events PENDING',start)
+        end=source.index('\n      - name: ',start)
         writer=source[start:end]
         self.assertIn('BLOCKED_NO_AUTH_OR_PRIVATE_ID_NOT_A_DELIVERY_PASS',writer)
         self.assertIn('exit 3',writer)
