@@ -177,10 +177,16 @@ def previous_archive(existing, asof, master):
                           for value,weight in zip(factors,neon.WEIGHTS.values())),
                          Decimal(0)).quantize(Decimal(".01"),
                                                rounding=ROUND_HALF_UP)
-            need(abs(score-expected)<=Decimal(".02"),
+            need(score==expected,
                  "LEDGER_SCORE_FACTOR_DRIFT")
             need(last_score is None or score<=last_score,
                  "LEDGER_RANK_SCORE_ORDER_DRIFT")
+            source_decision=r[13]
+            need(source_decision in ("AL","IZLE","ELE"),
+                 "LEDGER_SOURCE_DECISION_DRIFT")
+            expected_corridor=("HOLD_OUTBOX_NOT_ATTESTED" if source_decision=="AL" else
+                               "YAKINDAN_IZLE" if expected>=Decimal("75") else "BEKLE")
+            need(r[12]==expected_corridor,"LEDGER_SCORE_CORRIDOR_DRIFT")
             last_score=score
     # The immutable archive is itself a consumer-facing score history.
     # Validate recorded prior date and delta before idempotent success or
@@ -257,7 +263,7 @@ def validated_shadow(payload, asof, master, master_sha, policy_sha):
         previous_ranked_score=score
         expected=sum((values[k]*Decimal(w) for k,w in neon.WEIGHTS.items()),
                      Decimal(0)).quantize(Decimal(".01"), rounding=ROUND_HALF_UP)
-        need(abs(score-expected)<=Decimal(".02"), "SHADOW_SCORE_MATH_DRIFT")
+        need(score==expected, "SHADOW_SCORE_MATH_DRIFT")
         need(row.get("source_decision") in ("AL","IZLE","ELE") and
              row.get("signal_status") in ("SOURCE_AL_NOT_DELIVERY_AUTHORITY","NO_NEW_AL"),
              "SHADOW_AL_AUTHORITY_DRIFT")
