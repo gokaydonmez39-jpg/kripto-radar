@@ -1,23 +1,23 @@
 {
-  "asof_et": "2026-12-14",
+  "asof_et": "2026-12-15",
   "by_reason": {
-    "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY": 3182
+    "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY": 3181
   },
   "by_status": {
-    "UNKNOWN_STATIC": 3182
+    "UNKNOWN_STATIC": 3181
   },
   "execution": "NONE",
-  "official_footer": "File Creation Time: 1214202618:01|||||||",
+  "official_footer": "File Creation Time: 1215202620:32|||||||",
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_UNKNOWN_MANIFEST_V2",
   "source_counts": {
-    "UNKNOWN_STATIC": 3182
+    "UNKNOWN_STATIC": 3181
   },
-  "source_queue_hash": "60e76b960fd2862bbe52a67af8dcdd1176b9a1ba1c24904ef30e09ce7798f8a0",
-  "source_state_hash": "6aa76c4cb3c5cbd73afb54aaab643dc67b775e33e2c600d4294f46ddb007432e",
-  "source_unknown_count": 3182,
+  "source_queue_hash": "dcc4df72ec68b9b3eb32399055193201d0b8cc5e5ec2b57b2024e68767c2b087",
+  "source_state_hash": "3253af89a5971b8c21993108236c849afcc70f6945d238b4212c38aaa2d39628",
+  "source_unknown_count": 3181,
   "task_id": "6a825366222081918997094d76e6ae46",
-  "unknown_count": 3182,
+  "unknown_count": 3181,
   "unknowns": {
     "AACG": {
       "attempts": 0,
@@ -15427,24 +15427,6 @@
       "security_name": "DarkHorse Technologies Inc. - Common Shares",
       "status": "UNKNOWN_STATIC"
     },
-    "DRMA": {
-      "attempts": 0,
-      "discovery": {
-        "country": null,
-        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
-        "industry": null,
-        "screener_market_cap": null,
-        "screener_price": null,
-        "screener_volume": null,
-        "sector": null
-      },
-      "info": {
-        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
-        "source": "MASTER_IDENTITY_ONLY_MODE"
-      },
-      "security_name": "Dermata Therapeutics, Inc. - Common Stock",
-      "status": "UNKNOWN_STATIC"
-    },
     "DRS": {
       "attempts": 0,
       "discovery": {
@@ -20411,24 +20393,6 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "BitFuFu Inc. - Class A Ordinary Shares",
-      "status": "UNKNOWN_STATIC"
-    },
-    "FULC": {
-      "attempts": 0,
-      "discovery": {
-        "country": null,
-        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
-        "industry": null,
-        "screener_market_cap": null,
-        "screener_price": null,
-        "screener_volume": null,
-        "sector": null
-      },
-      "info": {
-        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
-        "source": "MASTER_IDENTITY_ONLY_MODE"
-      },
-      "security_name": "Fulcrum Therapeutics, Inc. - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
     "FULT": {
@@ -47105,6 +47069,24 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "Solesence, Inc. - Common stock",
+      "status": "UNKNOWN_STATIC"
+    },
+    "SLTE": {
+      "attempts": 0,
+      "discovery": {
+        "country": null,
+        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
+        "industry": null,
+        "screener_market_cap": null,
+        "screener_price": null,
+        "screener_volume": null,
+        "sector": null
+      },
+      "info": {
+        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
+        "source": "MASTER_IDENTITY_ONLY_MODE"
+      },
+      "security_name": "Slate Medicines, Inc. - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
     "SLXN": {
