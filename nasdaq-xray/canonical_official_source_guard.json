@@ -7,6 +7,7 @@
       "HCHL",
       "LAWR",
       "MAGH",
+      "MEDS",
       "MGN",
       "NTAQ",
       "NTAQU",
@@ -70,6 +71,7 @@
       "LESL",
       "MAGH",
       "MAMK",
+      "MEDS",
       "MGN",
       "NHPBP",
       "NSTS",
@@ -99,7 +101,7 @@
     ]
   },
   "execution": "NONE",
-  "generated_at_utc": "2026-12-16T06:07:12.267375+00:00",
+  "generated_at_utc": "2026-12-16T12:47:22.474175+00:00",
   "real_money": "NO-GO",
   "rules": {
     "halt_poll_min_seconds": 60,
@@ -761,12 +763,13 @@
       "url": "https://www.nasdaqtrader.com/rss.aspx?feed=systemstatus&subject=SELFHELP"
     },
     "trade_halts": {
-      "active_halt_count": 14,
+      "active_halt_count": 15,
       "active_halt_symbols": [
         "EFTY",
         "HCHL",
         "LAWR",
         "MAGH",
+        "MEDS",
         "MGN",
         "NTAQ",
         "NTAQU",
@@ -779,8 +782,38 @@
         "UCFIW"
       ],
       "active_state_rule": "EXPLICIT_EMPTY_RESUMPTION_FIELDS_ONLY",
-      "item_count": 14,
+      "item_count": 16,
       "items": [
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "07:35:00.000",
+          "IssueName": "DataMeds AI Cmn",
+          "IssueSymbol": "MEDS",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "T2",
+          "ResumptionDate": "",
+          "ResumptionQuoteTime": "",
+          "ResumptionTradeTime": "",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">07:35:00.000</td><td valign=\"top\">MEDS</td><td valign=\"top\">DataMeds AI Cmn</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T2</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "MEDS"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "06:55:00.000",
+          "IssueName": "Xenon Pharmaceuticals Cm Sh",
+          "IssueSymbol": "XENE",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "T3",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "07:25:00",
+          "ResumptionTradeTime": "07:30:00",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">06:55:00.000</td><td valign=\"top\">XENE</td><td valign=\"top\">Xenon Pharmaceuticals Cm Sh</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T3</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">07:25:00                      </td><td valign=\"top\">07:30:00                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "XENE"
+        },
         {
           "HaltDate": "12/15/2026",
           "HaltTime": "20:56:00.006",
