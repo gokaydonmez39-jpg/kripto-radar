@@ -273,31 +273,6 @@ jobs:
           fi
           python -m pip install 'google-auth>=2.35,<3' 'requests>=2.31,<3' >/dev/null
           python private_sheet_writer.py --snapshot "$path"
-      - name: Reserve verified new AL events PENDING in private outbox (NO PUSH)
-        working-directory: personal-swing
-        shell: bash
-        env:
-          XRAY_PRIVATE_SHEET_SERVICE_ACCOUNT_JSON: ${{ secrets.XRAY_PRIVATE_SHEET_SERVICE_ACCOUNT_JSON }}
-          XRAY_PRIVATE_SPREADSHEET_ID: ${{ secrets.XRAY_PRIVATE_SPREADSHEET_ID }}
-        run: |
-          set -euo pipefail
-          path="$RUNNER_TEMP/xray-private-data/latest.json"
-          if [[ ! -f "$path" ]]; then
-            echo 'AL_OUTBOX=SKIPPED_NO_COMPLETED_SESSION'
-            exit 0
-          fi
-          if [[ -z "$XRAY_PRIVATE_SHEET_SERVICE_ACCOUNT_JSON" || -z "$XRAY_PRIVATE_SPREADSHEET_ID" ]]; then
-            echo 'AL_OUTBOX=BLOCKED_NO_PRIVATE_AUTH; NO_DEVICE_ACK'
-            exit 3
-          fi
-          # Only an overdue prior episode triggers the existing lifecycle
-          # before AL reservation. Normal sessions make no extra vendor call.
-          # A missing/failed prior history must stop this reservation.
-          asof="$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["asof_et"])' "$path")"
-          python private_lifecycle.py --asof "$asof" --before-al-reservation
-          python alert_outbox_producer.py --snapshot "$path"
-      - name: No public delivery of private signals
-        run: echo 'Only authenticated Google Sheets API can persist private candidate rows; private writer readback is independent of GitHub success; no push/device ACK is claimed.'
       - name: Private NEON 477 full-row archive (advisory; NEVER AL, order or push)
         id: neon_private_archive
         if: github.event_name == 'schedule'
@@ -341,6 +316,31 @@ jobs:
           else
             echo 'NEON_PRIVATE_ARCHIVE=HOLD_UNVERIFIED_OUTCOME; DELIVERY=UNKNOWN' >> "$GITHUB_STEP_SUMMARY"
           fi
+      - name: Reserve verified new AL events PENDING in private outbox (NO PUSH)
+        working-directory: personal-swing
+        shell: bash
+        env:
+          XRAY_PRIVATE_SHEET_SERVICE_ACCOUNT_JSON: ${{ secrets.XRAY_PRIVATE_SHEET_SERVICE_ACCOUNT_JSON }}
+          XRAY_PRIVATE_SPREADSHEET_ID: ${{ secrets.XRAY_PRIVATE_SPREADSHEET_ID }}
+        run: |
+          set -euo pipefail
+          path="$RUNNER_TEMP/xray-private-data/latest.json"
+          if [[ ! -f "$path" ]]; then
+            echo 'AL_OUTBOX=SKIPPED_NO_COMPLETED_SESSION'
+            exit 0
+          fi
+          if [[ -z "$XRAY_PRIVATE_SHEET_SERVICE_ACCOUNT_JSON" || -z "$XRAY_PRIVATE_SPREADSHEET_ID" ]]; then
+            echo 'AL_OUTBOX=BLOCKED_NO_PRIVATE_AUTH; NO_DEVICE_ACK'
+            exit 3
+          fi
+          # Only an overdue prior episode triggers the existing lifecycle
+          # before AL reservation. Normal sessions make no extra vendor call.
+          # A missing/failed prior history must stop this reservation.
+          asof="$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["asof_et"])' "$path")"
+          python private_lifecycle.py --asof "$asof" --before-al-reservation
+          python alert_outbox_producer.py --snapshot "$path"
+      - name: No public delivery of private signals
+        run: echo 'Only authenticated Google Sheets API can persist private candidate rows; private writer readback is independent of GitHub success; no push/device ACK is claimed.'
       - name: Optional official 477 PIT-aware shadow ledger (NO AL, no market provider HTTP, no Sheet)
         # This sidecar is strictly after normal private Sheet readback.
         # No completed EOD => explicit SKIP, never a false 477-shadow PASS.
