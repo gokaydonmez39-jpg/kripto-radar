@@ -7,11 +7,7 @@
       "HCHL",
       "LAWR",
       "MAGH",
-      "MEDS",
       "MGN",
-      "NTAQ",
-      "NTAQU",
-      "NTAQW",
       "OST",
       "PC",
       "SVA",
@@ -71,13 +67,9 @@
       "LESL",
       "MAGH",
       "MAMK",
-      "MEDS",
       "MGN",
       "NHPBP",
       "NSTS",
-      "NTAQ",
-      "NTAQU",
-      "NTAQW",
       "NVNI",
       "NVNIW",
       "OST",
@@ -101,7 +93,7 @@
     ]
   },
   "execution": "NONE",
-  "generated_at_utc": "2026-12-16T12:47:22.474175+00:00",
+  "generated_at_utc": "2026-12-16T17:35:42.486730+00:00",
   "real_money": "NO-GO",
   "rules": {
     "halt_poll_min_seconds": 60,
@@ -117,31 +109,13 @@
       "row_count": 50,
       "rows": [
         {
-          "CompanyName": "ATA Creativity Global American Depositary Shares",
+          "CompanyName": "Bradbury Capital Inc. Ordinary Shares",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-07",
-          "IssueEvent": "Financial Status Changes",
-          "NewFinancialStatus": "D-Deficient",
-          "OldFinancialStatus": "N-Normal",
-          "Symbol": "AACG"
-        },
-        {
-          "CompanyName": "AfterNext Acquisition I Corp. Unit",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-07",
-          "IssueEvent": "Anticipated Security Additions",
+          "IssueEvent": "Security Additions",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "AFNXU"
-        },
-        {
-          "CompanyName": "Arbe Robotics Ltd. Warrant",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-07",
-          "IssueEvent": "Issue Suspensions",
-          "NewFinancialStatus": "",
-          "OldFinancialStatus": "",
-          "Symbol": "ARBEW"
+          "Symbol": "BBCI"
         },
         {
           "CompanyName": "Neighborhood Intelligence, Inc. Warrants",
@@ -153,37 +127,28 @@
           "Symbol": "BBBYW"
         },
         {
-          "CompanyName": "Bradbury Capital Inc. Ordinary Shares",
+          "CompanyName": "ATA Creativity Global American Depositary Shares",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-07",
-          "IssueEvent": "Anticipated Security Additions",
-          "NewFinancialStatus": "",
-          "OldFinancialStatus": "",
-          "Symbol": "BBCI"
+          "IssueEvent": "Financial Status Changes",
+          "NewFinancialStatus": "D-Deficient",
+          "OldFinancialStatus": "N-Normal",
+          "Symbol": "AACG"
         },
         {
-          "CompanyName": "Bradbury Capital Inc. Ordinary Shares",
+          "CompanyName": "Triller Group Inc. Warrant",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-07",
-          "IssueEvent": "Security Additions",
+          "IssueEvent": "Issue Suspensions",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "BBCI"
-        },
-        {
-          "CompanyName": "Bradbury Capital Inc. Warrants",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-07",
-          "IssueEvent": "Anticipated Security Additions",
-          "NewFinancialStatus": "",
-          "OldFinancialStatus": "",
-          "Symbol": "BBCIW"
+          "Symbol": "ILLRW"
         },
         {
           "CompanyName": "Bradbury Capital Inc. Warrants",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-07",
-          "IssueEvent": "Security Additions",
+          "IssueEvent": "Anticipated Security Additions",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
           "Symbol": "BBCIW"
@@ -198,13 +163,40 @@
           "Symbol": "BBGI"
         },
         {
-          "CompanyName": "BioLife Solutions, Inc. Common Stock",
+          "CompanyName": "Arbe Robotics Ltd. Warrant",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-07",
           "IssueEvent": "Issue Suspensions",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "BLFS"
+          "Symbol": "ARBEW"
+        },
+        {
+          "CompanyName": "AfterNext Acquisition I Corp. Unit",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-07",
+          "IssueEvent": "Anticipated Security Additions",
+          "NewFinancialStatus": "",
+          "OldFinancialStatus": "",
+          "Symbol": "AFNXU"
+        },
+        {
+          "CompanyName": "Bradbury Capital Inc. Warrants",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-07",
+          "IssueEvent": "Security Additions",
+          "NewFinancialStatus": "",
+          "OldFinancialStatus": "",
+          "Symbol": "BBCIW"
+        },
+        {
+          "CompanyName": "Bradbury Capital Inc. Ordinary Shares",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-07",
+          "IssueEvent": "Anticipated Security Additions",
+          "NewFinancialStatus": "",
+          "OldFinancialStatus": "",
+          "Symbol": "BBCI"
         },
         {
           "CompanyName": "Triller Group Inc. Common Stock",
@@ -216,13 +208,13 @@
           "Symbol": "ILLR"
         },
         {
-          "CompanyName": "Triller Group Inc. Warrant",
+          "CompanyName": "Simulations Plus, Inc. Common Stock",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-07",
           "IssueEvent": "Issue Suspensions",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "ILLRW"
+          "Symbol": "SLP"
         },
         {
           "CompanyName": "Outdoor Holding Company Common Stock",
@@ -234,31 +226,31 @@
           "Symbol": "POWW"
         },
         {
-          "CompanyName": "Outdoor Holding Company 8.75% Series A Cumulative Redeemable Perpetual Preferred Stock",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-07",
-          "IssueEvent": "Name/Symbol Changes",
-          "NewFinancialStatus": "",
-          "OldFinancialStatus": "",
-          "Symbol": "POWWP"
-        },
-        {
-          "CompanyName": "Real Messenger Corporation Warrants",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-07",
-          "IssueEvent": "Financial Status Changes",
-          "NewFinancialStatus": "N-Normal",
-          "OldFinancialStatus": "D-Deficient",
-          "Symbol": "RMSGW"
-        },
-        {
-          "CompanyName": "Simulations Plus, Inc. Common Stock",
+          "CompanyName": "Spark I Acquisition Corp. Unit",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-07",
           "IssueEvent": "Issue Suspensions",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "SLP"
+          "Symbol": "SPKLU"
+        },
+        {
+          "CompanyName": "SCWorx Corp. Common Stock",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-07",
+          "IssueEvent": "Anticipated Security Additions",
+          "NewFinancialStatus": "",
+          "OldFinancialStatus": "",
+          "Symbol": "WORX"
+        },
+        {
+          "CompanyName": "BioLife Solutions, Inc. Common Stock",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-07",
+          "IssueEvent": "Issue Suspensions",
+          "NewFinancialStatus": "",
+          "OldFinancialStatus": "",
+          "Symbol": "BLFS"
         },
         {
           "CompanyName": "Solesence, Inc. Common Stock",
@@ -270,6 +262,15 @@
           "Symbol": "SLSN"
         },
         {
+          "CompanyName": "Real Messenger Corporation Warrants",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-07",
+          "IssueEvent": "Financial Status Changes",
+          "NewFinancialStatus": "N-Normal",
+          "OldFinancialStatus": "D-Deficient",
+          "Symbol": "RMSGW"
+        },
+        {
           "CompanyName": "Spark I Acquisition Corp. Class A Ordinary Share",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-07",
@@ -279,13 +280,13 @@
           "Symbol": "SPKL"
         },
         {
-          "CompanyName": "Spark I Acquisition Corp. Unit",
+          "CompanyName": "Outdoor Holding Company 8.75% Series A Cumulative Redeemable Perpetual Preferred Stock",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-07",
-          "IssueEvent": "Issue Suspensions",
+          "IssueEvent": "Name/Symbol Changes",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "SPKLU"
+          "Symbol": "POWWP"
         },
         {
           "CompanyName": "Spark I Acquisition Corp. Warrant",
@@ -313,15 +314,6 @@
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
           "Symbol": "WBD"
-        },
-        {
-          "CompanyName": "SCWorx Corp. Common Stock",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-07",
-          "IssueEvent": "Anticipated Security Additions",
-          "NewFinancialStatus": "",
-          "OldFinancialStatus": "",
-          "Symbol": "WORX"
         },
         {
           "CompanyName": "SCWorx Corp. Common Stock",
@@ -369,13 +361,22 @@
           "Symbol": "NCPL"
         },
         {
-          "CompanyName": "Palladyne AI Corp Warrants",
+          "CompanyName": "Southern Cross Acquisition II Corp. Ordinary Shares",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-08",
-          "IssueEvent": "Issue Deletions",
+          "IssueEvent": "Security Additions",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "PDYNW"
+          "Symbol": "SCAT"
+        },
+        {
+          "CompanyName": "Southern Cross Acquisition II Corp. Rights",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-08",
+          "IssueEvent": "Anticipated Security Additions",
+          "NewFinancialStatus": "",
+          "OldFinancialStatus": "",
+          "Symbol": "SCATR"
         },
         {
           "CompanyName": "Purple Innovation, Inc. Common Stock",
@@ -387,6 +388,33 @@
           "Symbol": "PRPL"
         },
         {
+          "CompanyName": "Southern Cross Acquisition II Corp. Rights",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-08",
+          "IssueEvent": "Security Additions",
+          "NewFinancialStatus": "",
+          "OldFinancialStatus": "",
+          "Symbol": "SCATR"
+        },
+        {
+          "CompanyName": "Southern Cross Acquisition II Corp. Ordinary Shares",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-08",
+          "IssueEvent": "Anticipated Security Additions",
+          "NewFinancialStatus": "",
+          "OldFinancialStatus": "",
+          "Symbol": "SCAT"
+        },
+        {
+          "CompanyName": "Southern Cross Acquisition II Corp. Warrants",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-08",
+          "IssueEvent": "Anticipated Security Additions",
+          "NewFinancialStatus": "",
+          "OldFinancialStatus": "",
+          "Symbol": "SCATW"
+        },
+        {
           "CompanyName": "BRC Group Holdings, Inc. 6.50% Senior Notes Due 2026",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-08",
@@ -396,58 +424,22 @@
           "Symbol": "RILYN"
         },
         {
-          "CompanyName": "Southern Cross Acquisition II Corp. Ordinary Shares",
+          "CompanyName": "Palladyne AI Corp Warrants",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-08",
-          "IssueEvent": "Anticipated Security Additions",
+          "IssueEvent": "Issue Deletions",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "SCAT"
+          "Symbol": "PDYNW"
         },
         {
-          "CompanyName": "Southern Cross Acquisition II Corp. Ordinary Shares",
+          "CompanyName": "Texas Capital Bancshares, Inc. Common Stock",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-08",
-          "IssueEvent": "Security Additions",
+          "IssueEvent": "Issue Suspensions",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "SCAT"
-        },
-        {
-          "CompanyName": "Southern Cross Acquisition II Corp. Rights",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-08",
-          "IssueEvent": "Anticipated Security Additions",
-          "NewFinancialStatus": "",
-          "OldFinancialStatus": "",
-          "Symbol": "SCATR"
-        },
-        {
-          "CompanyName": "Southern Cross Acquisition II Corp. Rights",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-08",
-          "IssueEvent": "Security Additions",
-          "NewFinancialStatus": "",
-          "OldFinancialStatus": "",
-          "Symbol": "SCATR"
-        },
-        {
-          "CompanyName": "Southern Cross Acquisition II Corp. Warrants",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-08",
-          "IssueEvent": "Anticipated Security Additions",
-          "NewFinancialStatus": "",
-          "OldFinancialStatus": "",
-          "Symbol": "SCATW"
-        },
-        {
-          "CompanyName": "Southern Cross Acquisition II Corp. Warrants",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-08",
-          "IssueEvent": "Security Additions",
-          "NewFinancialStatus": "",
-          "OldFinancialStatus": "",
-          "Symbol": "SCATW"
+          "Symbol": "TCBI"
         },
         {
           "CompanyName": "SKYX Platforms Corp. Common Stock",
@@ -459,13 +451,13 @@
           "Symbol": "SKYX"
         },
         {
-          "CompanyName": "Texas Capital Bancshares, Inc. Common Stock",
+          "CompanyName": "Southern Cross Acquisition II Corp. Warrants",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-08",
-          "IssueEvent": "Issue Suspensions",
+          "IssueEvent": "Security Additions",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "TCBI"
+          "Symbol": "SCATW"
         },
         {
           "CompanyName": "Texas Capital Bancshares, Inc. Depositary Shares 5.75% Fixed Rate Non-Cumulative Perpetual Preferred Stock Series B",
@@ -486,22 +478,22 @@
           "Symbol": "VTIX"
         },
         {
-          "CompanyName": "AI OKTO CORP. Common Stock",
+          "CompanyName": "Nexpu Ltd. Class A Ordinary Shares",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-09",
-          "IssueEvent": "Anticipated Security Additions",
+          "IssueEvent": "Name/Symbol Changes",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "AIOK"
+          "Symbol": "DPU"
         },
         {
-          "CompanyName": "AI OKTO CORP. Common Stock",
+          "CompanyName": "Nvni Group Limited Warrants",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-09",
-          "IssueEvent": "Security Additions",
+          "IssueEvent": "Issue Suspensions",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "AIOK"
+          "Symbol": "NVNIW"
         },
         {
           "CompanyName": "Biddance AI Systems, Inc. Class A Ordinary Share",
@@ -513,13 +505,40 @@
           "Symbol": "BDAI"
         },
         {
-          "CompanyName": "Nexpu Ltd. Class A Ordinary Shares",
+          "CompanyName": "AI OKTO CORP. Common Stock",
           "DowngradeReason": "",
           "EffectiveDate": "2026-10-09",
-          "IssueEvent": "Name/Symbol Changes",
+          "IssueEvent": "Security Additions",
           "NewFinancialStatus": "",
           "OldFinancialStatus": "",
-          "Symbol": "DPU"
+          "Symbol": "AIOK"
+        },
+        {
+          "CompanyName": "AI OKTO CORP. Common Stock",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-09",
+          "IssueEvent": "Anticipated Security Additions",
+          "NewFinancialStatus": "",
+          "OldFinancialStatus": "",
+          "Symbol": "AIOK"
+        },
+        {
+          "CompanyName": "Retension Pharmaceuticals, Inc. Common Stock",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-09",
+          "IssueEvent": "Security Additions",
+          "NewFinancialStatus": "",
+          "OldFinancialStatus": "",
+          "Symbol": "RTSN"
+        },
+        {
+          "CompanyName": "MaxsMaking Inc. Class A Ordinary Shares",
+          "DowngradeReason": "",
+          "EffectiveDate": "2026-10-09",
+          "IssueEvent": "Issue Suspensions",
+          "NewFinancialStatus": "",
+          "OldFinancialStatus": "",
+          "Symbol": "MAMK"
         },
         {
           "CompanyName": "Gauzy Ltd. Ordinary Shares",
@@ -538,33 +557,6 @@
           "NewFinancialStatus": "D-Deficient",
           "OldFinancialStatus": "N-Normal",
           "Symbol": "HCTI"
-        },
-        {
-          "CompanyName": "MaxsMaking Inc. Class A Ordinary Shares",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-09",
-          "IssueEvent": "Issue Suspensions",
-          "NewFinancialStatus": "",
-          "OldFinancialStatus": "",
-          "Symbol": "MAMK"
-        },
-        {
-          "CompanyName": "Nvni Group Limited Ordinary Shares",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-09",
-          "IssueEvent": "Issue Suspensions",
-          "NewFinancialStatus": "",
-          "OldFinancialStatus": "",
-          "Symbol": "NVNI"
-        },
-        {
-          "CompanyName": "Nvni Group Limited Warrants",
-          "DowngradeReason": "",
-          "EffectiveDate": "2026-10-09",
-          "IssueEvent": "Issue Suspensions",
-          "NewFinancialStatus": "",
-          "OldFinancialStatus": "",
-          "Symbol": "NVNIW"
         }
       ],
       "status": "PASS",
@@ -751,8 +743,59 @@
       "url": "https://www.nasdaqtrader.com/Trader.aspx?id=nasdaq-security-status-updates&from=10/07/2026&to=12/16/2026"
     },
     "system_status_ipo": {
-      "item_count": 0,
-      "items": [],
+      "item_count": 5,
+      "items": [
+        {
+          "Market": "NASDAQ",
+          "Message": "<p>IPO Notice Update: The initial public offering of company LIS Technologies Inc. (LIS) has officially opened for trading.</p>\n<p>Time: 11:45:39<br>\nPrice: $&nbsp;6.50<br>\nShares: 261,951</p>\n<p>For additional information please contact Nasdaq Trading Services at (212) 231-5180.<br>\n<br>\n<br>\n<br>\n</p><br><br>",
+          "Message_dt": "Wed, 16 Dec 2026 16:47:23 GMT",
+          "SubjectLine": "IPO Notice: LIS is Now Open for Trading",
+          "Time": "11:47:23",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Time</th><th align=\"left\">Market</th><th align=\"left\">Message</th></tr><tr><td valign=\"top\">11:47:23</td><td valign=\"top\">NASDAQ</td><td valign=\"top\"><p>IPO Notice Update: The initial public offering of company LIS Technologies Inc. (LIS) has officially opened for trading.</p>\n<p>Time: 11:45:39<br>\nPrice: $&nbsp;6.50<br>\nShares: 261,951</p>\n<p>For additional information please contact Nasdaq Trading Services at (212) 231-5180.<br>\n<br>\n<br>\n<br>\n</p><br><br></td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 16:47:23 GMT",
+          "title": "IPO Notice: LIS is Now Open for Trading"
+        },
+        {
+          "Market": "NASDAQ",
+          "Message": "IPO Notice Update: The initial public offering of security, LIS Technologies Inc. (LIS) remains in Pre-Launch status pending additional price discovery and is anticipated to open for trading shortly. All NASDAQ systems are fully operational. Please refer to the NOII \u2013 Net Order Imbalance Indicator for updates on indicated price and cross volume. For additional information you can contact the Trading Services desk at 212 231-5100. Reminder: Trading is prohibited during quote-only period of IPOs. <br><br><br><br>",
+          "Message_dt": "Wed, 16 Dec 2026 16:39:55 GMT",
+          "SubjectLine": "LIS-IPO Pre-Launch Period in Progress",
+          "Time": "11:39:55",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Time</th><th align=\"left\">Market</th><th align=\"left\">Message</th></tr><tr><td valign=\"top\">11:39:55</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">IPO Notice Update: The initial public offering of security, LIS Technologies Inc. (LIS) remains in Pre-Launch status pending additional price discovery and is anticipated to open for trading shortly. All NASDAQ systems are fully operational. Please refer to the NOII \u2013 Net Order Imbalance Indicator for updates on indicated price and cross volume. For additional information you can contact the Trading Services desk at 212 231-5100. Reminder: Trading is prohibited during quote-only period of IPOs. <br><br><br><br></td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 16:39:55 GMT",
+          "title": "LIS-IPO Pre-Launch Period in Progress"
+        },
+        {
+          "Market": "NASDAQ",
+          "Message": "IPO Notice Update: The initial public offering of security, LIS Technologies Inc. (LIS) remains in Pre-Launch status pending additional price discovery and is anticipated to open for trading shortly. All NASDAQ systems are fully operational. Please refer to the NOII \u2013 Net Order Imbalance Indicator for updates on indicated price and cross volume. For additional information you can contact the Trading Services desk at 212 231-5100. Reminder: Trading is prohibited during quote-only period of IPOs. <br><br><br><br>",
+          "Message_dt": "Wed, 16 Dec 2026 16:29:07 GMT",
+          "SubjectLine": "LIS-IPO Pre-Launch Period in Progress",
+          "Time": "11:29:07",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Time</th><th align=\"left\">Market</th><th align=\"left\">Message</th></tr><tr><td valign=\"top\">11:29:07</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">IPO Notice Update: The initial public offering of security, LIS Technologies Inc. (LIS) remains in Pre-Launch status pending additional price discovery and is anticipated to open for trading shortly. All NASDAQ systems are fully operational. Please refer to the NOII \u2013 Net Order Imbalance Indicator for updates on indicated price and cross volume. For additional information you can contact the Trading Services desk at 212 231-5100. Reminder: Trading is prohibited during quote-only period of IPOs. <br><br><br><br></td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 16:29:07 GMT",
+          "title": "LIS-IPO Pre-Launch Period in Progress"
+        },
+        {
+          "Market": "NASDAQ",
+          "Message": "IPO Notice Update: The initial public offering of security, LIS Technologies Inc. (LIS) remains in Pre-Launch status pending additional price discovery and is anticipated to open for trading shortly. All NASDAQ systems are fully operational. Please refer to the NOII \u2013 Net Order Imbalance Indicator for updates on indicated price and cross volume. For additional information you can contact the Trading Services desk at 212 231-5100. Reminder: Trading is prohibited during quote-only period of IPOs. <br><br><br><br>",
+          "Message_dt": "Wed, 16 Dec 2026 16:19:17 GMT",
+          "SubjectLine": "LIS-IPO Pre-Launch Period in Progress",
+          "Time": "11:19:17",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Time</th><th align=\"left\">Market</th><th align=\"left\">Message</th></tr><tr><td valign=\"top\">11:19:17</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">IPO Notice Update: The initial public offering of security, LIS Technologies Inc. (LIS) remains in Pre-Launch status pending additional price discovery and is anticipated to open for trading shortly. All NASDAQ systems are fully operational. Please refer to the NOII \u2013 Net Order Imbalance Indicator for updates on indicated price and cross volume. For additional information you can contact the Trading Services desk at 212 231-5100. Reminder: Trading is prohibited during quote-only period of IPOs. <br><br><br><br></td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 16:19:17 GMT",
+          "title": "LIS-IPO Pre-Launch Period in Progress"
+        },
+        {
+          "Market": "NASDAQ",
+          "Message": "IPO Notice: The initial public offering of LIS Technologies Inc. (LIS) will be released on Nasdaq today for quotation at 11:00 a.m. ET and will be eligible for trading at approximately 11:10 a.m. ET. Orders are now being accepted. Please call 877-308-0523 if you have any questions. Reminder: Trading is prohibited during quote-only period of IPOs.<br>\n<br><br>",
+          "Message_dt": "Wed, 16 Dec 2026 13:14:16 GMT",
+          "SubjectLine": "IPO Release Notice: LIS",
+          "Time": "08:14:16",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Time</th><th align=\"left\">Market</th><th align=\"left\">Message</th></tr><tr><td valign=\"top\">08:14:16</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">IPO Notice: The initial public offering of LIS Technologies Inc. (LIS) will be released on Nasdaq today for quotation at 11:00 a.m. ET and will be eligible for trading at approximately 11:10 a.m. ET. Orders are now being accepted. Please call 877-308-0523 if you have any questions. Reminder: Trading is prohibited during quote-only period of IPOs.<br>\n<br><br></td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 13:14:16 GMT",
+          "title": "IPO Release Notice: LIS"
+        }
+      ],
       "status": "PASS",
       "url": "https://www.nasdaqtrader.com/rss.aspx?feed=systemstatus&subject=IPO"
     },
@@ -763,17 +806,13 @@
       "url": "https://www.nasdaqtrader.com/rss.aspx?feed=systemstatus&subject=SELFHELP"
     },
     "trade_halts": {
-      "active_halt_count": 15,
+      "active_halt_count": 11,
       "active_halt_symbols": [
         "EFTY",
         "HCHL",
         "LAWR",
         "MAGH",
-        "MEDS",
         "MGN",
-        "NTAQ",
-        "NTAQU",
-        "NTAQW",
         "OST",
         "PC",
         "SVA",
@@ -782,8 +821,443 @@
         "UCFIW"
       ],
       "active_state_rule": "EXPLICIT_EMPTY_RESUMPTION_FIELDS_ONLY",
-      "item_count": 16,
+      "item_count": 45,
       "items": [
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "12:33:39.146",
+          "IssueName": "Falcons Bynd Glb 11% Ser B Prf",
+          "IssueSymbol": "FBYDP",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "12:33:39",
+          "ResumptionTradeTime": "",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">12:33:39.146</td><td valign=\"top\">FBYDP</td><td valign=\"top\">Falcons Bynd Glb 11% Ser B Prf</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">12:33:39                      </td><td valign=\"top\"></td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "FBYDP"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "11:59:06.163",
+          "IssueName": "LIS Technologies Inc. Com Stk",
+          "IssueSymbol": "LIS",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "11:59:06",
+          "ResumptionTradeTime": "12:04:06",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">11:59:06.163</td><td valign=\"top\">LIS</td><td valign=\"top\">LIS Technologies Inc. Com Stk</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">11:59:06                      </td><td valign=\"top\">12:04:06                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "LIS"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "11:48:59.846",
+          "IssueName": "LIS Technologies Inc. Com Stk",
+          "IssueSymbol": "LIS",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "11:48:59",
+          "ResumptionTradeTime": "11:53:59",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">11:48:59.846</td><td valign=\"top\">LIS</td><td valign=\"top\">LIS Technologies Inc. Com Stk</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">11:48:59                      </td><td valign=\"top\">11:53:59                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "LIS"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "11:29:26.356",
+          "IssueName": "Goodvision AI Hold Lmt Cl A OS",
+          "IssueSymbol": "GVAI",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "11:29:26",
+          "ResumptionTradeTime": "11:34:26",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">11:29:26.356</td><td valign=\"top\">GVAI</td><td valign=\"top\">Goodvision AI Hold Lmt Cl A OS</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">11:29:26                      </td><td valign=\"top\">11:34:26                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "GVAI"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "11:18:31.123",
+          "IssueName": "Cloudastructure, Inc. CL A CS",
+          "IssueSymbol": "CSAI",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "11:18:31",
+          "ResumptionTradeTime": "11:23:31",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">11:18:31.123</td><td valign=\"top\">CSAI</td><td valign=\"top\">Cloudastructure, Inc. CL A CS</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">11:18:31                      </td><td valign=\"top\">11:23:31                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "CSAI"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "11:08:20.046",
+          "IssueName": "MasterBeef Grp Ord",
+          "IssueSymbol": "MB",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "11:08:20",
+          "ResumptionTradeTime": "11:13:20",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">11:08:20.046</td><td valign=\"top\">MB</td><td valign=\"top\">MasterBeef Grp Ord</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">11:08:20                      </td><td valign=\"top\">11:13:20                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "MB"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "11:01:59.426",
+          "IssueName": "MasterBeef Grp Ord",
+          "IssueSymbol": "MB",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "11:01:59",
+          "ResumptionTradeTime": "11:06:59",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">11:01:59.426</td><td valign=\"top\">MB</td><td valign=\"top\">MasterBeef Grp Ord</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">11:01:59                      </td><td valign=\"top\">11:06:59                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "MB"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "10:56:21.530",
+          "IssueName": "CL Workshop Group Limited ADS",
+          "IssueSymbol": "NWGL",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "10:56:21",
+          "ResumptionTradeTime": "11:01:21",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">10:56:21.530</td><td valign=\"top\">NWGL</td><td valign=\"top\">CL Workshop Group Limited ADS</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">10:56:21                      </td><td valign=\"top\">11:01:21                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "NWGL"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "10:55:44.680",
+          "IssueName": "Nexalin Technology, Inc Cm Stk",
+          "IssueSymbol": "NXL",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "10:55:44",
+          "ResumptionTradeTime": "11:00:44",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">10:55:44.680</td><td valign=\"top\">NXL</td><td valign=\"top\">Nexalin Technology, Inc Cm Stk</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">10:55:44                      </td><td valign=\"top\">11:00:44                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "NXL"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "10:44:58.186",
+          "IssueName": "MasterBeef Grp Ord",
+          "IssueSymbol": "MB",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "10:44:58",
+          "ResumptionTradeTime": "10:49:58",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">10:44:58.186</td><td valign=\"top\">MB</td><td valign=\"top\">MasterBeef Grp Ord</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">10:44:58                      </td><td valign=\"top\">10:49:58                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "MB"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "10:28:24.920",
+          "IssueName": "MasterBeef Grp Ord",
+          "IssueSymbol": "MB",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "10:28:24",
+          "ResumptionTradeTime": "10:38:24",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">10:28:24.920</td><td valign=\"top\">MB</td><td valign=\"top\">MasterBeef Grp Ord</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">10:28:24                      </td><td valign=\"top\">10:38:24                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "MB"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "10:25:56.606",
+          "IssueName": "Cloudastructure, Inc. CL A CS",
+          "IssueSymbol": "CSAI",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "T3",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "10:55:00",
+          "ResumptionTradeTime": "11:00:00",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">10:25:56.606</td><td valign=\"top\">CSAI</td><td valign=\"top\">Cloudastructure, Inc. CL A CS</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T3</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">10:55:00                      </td><td valign=\"top\">11:00:00                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "CSAI"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "10:22:39.916",
+          "IssueName": "MasterBeef Grp Ord",
+          "IssueSymbol": "MB",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "10:22:39",
+          "ResumptionTradeTime": "10:27:39",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">10:22:39.916</td><td valign=\"top\">MB</td><td valign=\"top\">MasterBeef Grp Ord</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">10:22:39                      </td><td valign=\"top\">10:27:39                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "MB"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "10:19:21.916",
+          "IssueName": "NewtekOne 8.5% Nts 2031",
+          "IssueSymbol": "NEWTO",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "10:19:21",
+          "ResumptionTradeTime": "10:29:21",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">10:19:21.916</td><td valign=\"top\">NEWTO</td><td valign=\"top\">NewtekOne 8.5% Nts 2031</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">10:19:21                      </td><td valign=\"top\">10:29:21                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "NEWTO"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "10:18:40.153",
+          "IssueName": "Gogoro Inc. ORD",
+          "IssueSymbol": "GGR",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "10:18:40",
+          "ResumptionTradeTime": "10:23:40",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">10:18:40.153</td><td valign=\"top\">GGR</td><td valign=\"top\">Gogoro Inc. ORD</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">10:18:40                      </td><td valign=\"top\">10:23:40                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "GGR"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "10:17:16.100",
+          "IssueName": "MasterBeef Grp Ord",
+          "IssueSymbol": "MB",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "10:17:16",
+          "ResumptionTradeTime": "10:22:16",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">10:17:16.100</td><td valign=\"top\">MB</td><td valign=\"top\">MasterBeef Grp Ord</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">10:17:16                      </td><td valign=\"top\">10:22:16                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "MB"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "10:11:50.143",
+          "IssueName": "MasterBeef Grp Ord",
+          "IssueSymbol": "MB",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "10:11:50",
+          "ResumptionTradeTime": "10:16:50",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">10:11:50.143</td><td valign=\"top\">MB</td><td valign=\"top\">MasterBeef Grp Ord</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">10:11:50                      </td><td valign=\"top\">10:16:50                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "MB"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "10:00:48.003",
+          "IssueName": "MasterBeef Grp Ord",
+          "IssueSymbol": "MB",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "10:00:48",
+          "ResumptionTradeTime": "10:10:48",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">10:00:48.003</td><td valign=\"top\">MB</td><td valign=\"top\">MasterBeef Grp Ord</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">10:00:48                      </td><td valign=\"top\">10:10:48                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "MB"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "09:59:28.196",
+          "IssueName": "Sports Entrtnmt Gmg Glb Cm",
+          "IssueSymbol": "SEGG",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "09:59:28",
+          "ResumptionTradeTime": "10:04:28",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">09:59:28.196</td><td valign=\"top\">SEGG</td><td valign=\"top\">Sports Entrtnmt Gmg Glb Cm</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">09:59:28                      </td><td valign=\"top\">10:04:28                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "SEGG"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "09:54:09.603",
+          "IssueName": "Trinity Biotech PLC ADR",
+          "IssueSymbol": "TRIB",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "09:54:09",
+          "ResumptionTradeTime": "09:59:09",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">09:54:09.603</td><td valign=\"top\">TRIB</td><td valign=\"top\">Trinity Biotech PLC ADR</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">09:54:09                      </td><td valign=\"top\">09:59:09                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "TRIB"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "09:45:59.393",
+          "IssueName": "CL Workshop Group Limited ADS",
+          "IssueSymbol": "NWGL",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "09:45:59",
+          "ResumptionTradeTime": "09:50:59",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">09:45:59.393</td><td valign=\"top\">NWGL</td><td valign=\"top\">CL Workshop Group Limited ADS</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">09:45:59                      </td><td valign=\"top\">09:50:59                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "NWGL"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "09:37:45.520",
+          "IssueName": "Jasper Therapeutics, Inc.",
+          "IssueSymbol": "JSPR",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "09:37:45",
+          "ResumptionTradeTime": "09:47:45",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">09:37:45.520</td><td valign=\"top\">JSPR</td><td valign=\"top\">Jasper Therapeutics, Inc.</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">09:37:45                      </td><td valign=\"top\">09:47:45                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "JSPR"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "09:34:00.870",
+          "IssueName": "Ten-League Intl Hld Ltd Ord",
+          "IssueSymbol": "TLIH",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "09:34:00",
+          "ResumptionTradeTime": "09:39:00",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">09:34:00.870</td><td valign=\"top\">TLIH</td><td valign=\"top\">Ten-League Intl Hld Ltd Ord</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">09:34:00                      </td><td valign=\"top\">09:39:00                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "TLIH"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "09:33:05.330",
+          "IssueName": "MasterBeef Grp Ord",
+          "IssueSymbol": "MB",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "09:33:05",
+          "ResumptionTradeTime": "10:00:25",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">09:33:05.330</td><td valign=\"top\">MB</td><td valign=\"top\">MasterBeef Grp Ord</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">09:33:05                      </td><td valign=\"top\">10:00:25                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "MB"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "09:32:18.103",
+          "IssueName": "Skillsoft Corp. Class A Common Stock",
+          "IssueSymbol": "SKIL",
+          "Market": "NYSE",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "M",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "09:37:28",
+          "ResumptionTradeTime": "09:37:28",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">09:32:18.103</td><td valign=\"top\">SKIL</td><td valign=\"top\">Skillsoft Corp. Class A Common Stock</td><td valign=\"top\">NYSE</td><td valign=\"top\">M</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">09:37:28                      </td><td valign=\"top\">09:37:28                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "SKIL"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "09:31:06.330",
+          "IssueName": "CL Workshop Group Limited ADS",
+          "IssueSymbol": "NWGL",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "09:31:06",
+          "ResumptionTradeTime": "09:41:06",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">09:31:06.330</td><td valign=\"top\">NWGL</td><td valign=\"top\">CL Workshop Group Limited ADS</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">09:31:06                      </td><td valign=\"top\">09:41:06                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "NWGL"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "09:30:28.543",
+          "IssueName": "Federated Hermes International Leaders ETF",
+          "IssueSymbol": "FHIL",
+          "Market": "Non NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "M",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "09:35:28",
+          "ResumptionTradeTime": "09:35:28",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">09:30:28.543</td><td valign=\"top\">FHIL</td><td valign=\"top\">Federated Hermes International Leaders ETF</td><td valign=\"top\">Non NASDAQ</td><td valign=\"top\">M</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">09:35:28                      </td><td valign=\"top\">09:35:28                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "FHIL"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "09:30:16.790",
+          "IssueName": "Processa Pharmaceuticals, Inc.",
+          "IssueSymbol": "PCSA",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "LUDP",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "09:30:16",
+          "ResumptionTradeTime": "09:35:16",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">09:30:16.790</td><td valign=\"top\">PCSA</td><td valign=\"top\">Processa Pharmaceuticals, Inc.</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">LUDP</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">09:30:16                      </td><td valign=\"top\">09:35:16                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "PCSA"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "08:25:00.000",
+          "IssueName": "Reservoir Media, Inc. Cmn",
+          "IssueSymbol": "RSVR",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "T3",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "08:55:00",
+          "ResumptionTradeTime": "09:00:00",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">08:25:00.000</td><td valign=\"top\">RSVR</td><td valign=\"top\">Reservoir Media, Inc. Cmn</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T3</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">08:55:00                      </td><td valign=\"top\">09:00:00                      </td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "RSVR"
+        },
         {
           "HaltDate": "12/16/2026",
           "HaltTime": "07:35:00.000",
@@ -791,11 +1265,11 @@
           "IssueSymbol": "MEDS",
           "Market": "NASDAQ",
           "PauseThresholdPrice": "",
-          "ReasonCode": "T2",
-          "ResumptionDate": "",
-          "ResumptionQuoteTime": "",
-          "ResumptionTradeTime": "",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">07:35:00.000</td><td valign=\"top\">MEDS</td><td valign=\"top\">DataMeds AI Cmn</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T2</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "ReasonCode": "T3",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "08:10:00",
+          "ResumptionTradeTime": "08:15:00",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">07:35:00.000</td><td valign=\"top\">MEDS</td><td valign=\"top\">DataMeds AI Cmn</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T3</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">08:10:00                      </td><td valign=\"top\">08:15:00                      </td></tr></table>",
           "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
           "title": "MEDS"
         },
@@ -822,10 +1296,10 @@
           "Market": "NASDAQ",
           "PauseThresholdPrice": "",
           "ReasonCode": "M1",
-          "ResumptionDate": "",
-          "ResumptionQuoteTime": "",
-          "ResumptionTradeTime": "",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/15/2026                    </td><td valign=\"top\">20:56:00.006</td><td valign=\"top\">NTAQU</td><td valign=\"top\">KRAKacquisition Cp Unit</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">M1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "08:00:00",
+          "ResumptionTradeTime": "08:00:00",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/15/2026                    </td><td valign=\"top\">20:56:00.006</td><td valign=\"top\">NTAQU</td><td valign=\"top\">KRAKacquisition Cp Unit</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">M1</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">08:00:00                      </td><td valign=\"top\">08:00:00                      </td></tr></table>",
           "pubDate": "Tue, 15 Dec 2026 05:00:00 GMT",
           "title": "NTAQU"
         },
@@ -837,10 +1311,10 @@
           "Market": "NASDAQ",
           "PauseThresholdPrice": "",
           "ReasonCode": "M1",
-          "ResumptionDate": "",
-          "ResumptionQuoteTime": "",
-          "ResumptionTradeTime": "",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/15/2026                    </td><td valign=\"top\">20:56:00.090</td><td valign=\"top\">NTAQW</td><td valign=\"top\">KRAKacquisition Corp Wt</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">M1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "08:00:00",
+          "ResumptionTradeTime": "08:00:00",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/15/2026                    </td><td valign=\"top\">20:56:00.090</td><td valign=\"top\">NTAQW</td><td valign=\"top\">KRAKacquisition Corp Wt</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">M1</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">08:00:00                      </td><td valign=\"top\">08:00:00                      </td></tr></table>",
           "pubDate": "Tue, 15 Dec 2026 05:00:00 GMT",
           "title": "NTAQW"
         },
@@ -852,10 +1326,10 @@
           "Market": "NASDAQ",
           "PauseThresholdPrice": "",
           "ReasonCode": "M1",
-          "ResumptionDate": "",
-          "ResumptionQuoteTime": "",
-          "ResumptionTradeTime": "",
-          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/15/2026                    </td><td valign=\"top\">20:56:00.006</td><td valign=\"top\">NTAQ</td><td valign=\"top\">KRAKacquisition Corp Cl A Ord</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">M1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "ResumptionDate": "12/16/2026",
+          "ResumptionQuoteTime": "08:00:00",
+          "ResumptionTradeTime": "08:00:00",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/15/2026                    </td><td valign=\"top\">20:56:00.006</td><td valign=\"top\">NTAQ</td><td valign=\"top\">KRAKacquisition Corp Cl A Ord</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">M1</td><td valign=\"top\"></td><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">08:00:00                      </td><td valign=\"top\">08:00:00                      </td></tr></table>",
           "pubDate": "Tue, 15 Dec 2026 05:00:00 GMT",
           "title": "NTAQ"
         },
