@@ -1,23 +1,23 @@
 {
-  "asof_et": "2026-12-15",
+  "asof_et": "2026-12-16",
   "by_reason": {
-    "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY": 3181
+    "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY": 3182
   },
   "by_status": {
-    "UNKNOWN_STATIC": 3181
+    "UNKNOWN_STATIC": 3182
   },
   "execution": "NONE",
-  "official_footer": "File Creation Time: 1215202620:32|||||||",
+  "official_footer": "File Creation Time: 1216202615:41|||||||",
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_UNKNOWN_MANIFEST_V2",
   "source_counts": {
-    "UNKNOWN_STATIC": 3181
+    "UNKNOWN_STATIC": 3182
   },
-  "source_queue_hash": "dcc4df72ec68b9b3eb32399055193201d0b8cc5e5ec2b57b2024e68767c2b087",
-  "source_state_hash": "3253af89a5971b8c21993108236c849afcc70f6945d238b4212c38aaa2d39628",
-  "source_unknown_count": 3181,
+  "source_queue_hash": "951742b25ded05d5e1da6b598b9ed7ae3b011d8244a6f8ef126ab56fdb9e49c1",
+  "source_state_hash": "a790b65d203a69587e6c5c36b5eea3cc47720ad04a3e2e2b4a6bb9ec92e69392",
+  "source_unknown_count": 3182,
   "task_id": "6a825366222081918997094d76e6ae46",
-  "unknown_count": 3181,
+  "unknown_count": 3182,
   "unknowns": {
     "AACG": {
       "attempts": 0,
@@ -28711,24 +28711,6 @@
       "security_name": "Kiora Pharmaceuticals, Inc.  - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
-    "KRAQ": {
-      "attempts": 0,
-      "discovery": {
-        "country": null,
-        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
-        "industry": null,
-        "screener_market_cap": null,
-        "screener_price": null,
-        "screener_volume": null,
-        "sector": null
-      },
-      "info": {
-        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
-        "source": "MASTER_IDENTITY_ONLY_MODE"
-      },
-      "security_name": "KRAKacquisition Corp - Class A Ordinary Shares",
-      "status": "UNKNOWN_STATIC"
-    },
     "KRKR": {
       "attempts": 0,
       "discovery": {
@@ -30257,6 +30239,24 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "LiqTech International, Inc. - Common Stock",
+      "status": "UNKNOWN_STATIC"
+    },
+    "LIS": {
+      "attempts": 0,
+      "discovery": {
+        "country": null,
+        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
+        "industry": null,
+        "screener_market_cap": null,
+        "screener_price": null,
+        "screener_volume": null,
+        "sector": null
+      },
+      "info": {
+        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
+        "source": "MASTER_IDENTITY_ONLY_MODE"
+      },
+      "security_name": "LIS Technologies Inc. - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
     "LITE": {
@@ -36233,6 +36233,24 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "NetApp, Inc. - Common Stock",
+      "status": "UNKNOWN_STATIC"
+    },
+    "NTAQ": {
+      "attempts": 0,
+      "discovery": {
+        "country": null,
+        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
+        "industry": null,
+        "screener_market_cap": null,
+        "screener_price": null,
+        "screener_volume": null,
+        "sector": null
+      },
+      "info": {
+        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
+        "source": "MASTER_IDENTITY_ONLY_MODE"
+      },
+      "security_name": "KRAKacquisition Corp - Class A Ordinary Shares",
       "status": "UNKNOWN_STATIC"
     },
     "NTCL": {

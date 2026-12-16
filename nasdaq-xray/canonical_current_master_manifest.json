@@ -1,13 +1,13 @@
 {
-  "asof_et": "2026-12-15",
+  "asof_et": "2026-12-16",
   "asof_identity_proof": {
-    "blob_sha": "a7fa294c54bb6e67b243732f2be8b22a74a682ae",
+    "blob_sha": "19e124cbcf64ccfefec098b5a73ebaf414912932",
     "counts": {
       "operating_overrides": 1,
       "remove_from_asof": 0,
       "restore_to_asof": 0
     },
-    "path": "nasdaq-xray/master_asof_identity_proof_20261215.json"
+    "path": "nasdaq-xray/master_asof_identity_proof_20261216.json"
   },
   "completion_proof": {
     "asof_identity_proof_binding": true,
@@ -28,19 +28,19 @@
     "security_names_exact": true
   },
   "counts": {
-    "PASS_IDENTITY": 3181,
-    "UNKNOWN_IDENTITY": 131
+    "PASS_IDENTITY": 3182,
+    "UNKNOWN_IDENTITY": 134
   },
   "execution": "NONE",
-  "explicit_excluded_count": 2281,
-  "explicit_excluded_hash": "0e2964a70adb13b077668bdef7eef76e0eb655fc9a429b12cbc096f0f2b6a547",
+  "explicit_excluded_count": 2277,
+  "explicit_excluded_hash": "59afd858c43a8838e4a3eee6fe204801536a94560725666b55ab8bfa2a275eac",
   "explicit_excluded_reason_counts": {
     "DEBT": 54,
-    "ETF": 1302,
+    "ETF": 1301,
     "FUND": 32,
     "PREFERRED": 103,
     "RIGHT": 101,
-    "SPAC_BLANK_CHECK": 78,
+    "SPAC_BLANK_CHECK": 75,
     "TEST_ISSUE": 8,
     "UNIT": 250,
     "WARRANT": 351,
@@ -48,18 +48,18 @@
   },
   "history_price_state_diagnostic_only": {
     "source_counts": {
-      "UNKNOWN_STATIC": 3181
+      "UNKNOWN_STATIC": 3182
     },
     "source_pending_retry": 0,
     "source_status": "IDENTITY_READY_MARKET_GATES_DEFERRED",
-    "source_unknown_count": 3181
+    "source_unknown_count": 3182
   },
   "identity_authority": "NASDAQTRADER_EXPLICIT_TYPE_FILTER_V6_ASOF_IDENTITY_AND_SPAC_PROOF_AT_MASTER",
   "identity_partition_policy": "MASTER_SPAC_OFFICIAL_BLANK_EXCLUDE_V4_EXACT_ASOF_SNAPSHOT_GUARD",
   "identity_ruleset": "V6_ASOF_IDENTITY_AND_SPAC_PROOF_AT_MASTER",
-  "official_footer": "File Creation Time: 1215202620:32|||||||",
-  "pass_count": 3181,
-  "pass_hash": "dcc4df72ec68b9b3eb32399055193201d0b8cc5e5ec2b57b2024e68767c2b087",
+  "official_footer": "File Creation Time: 1216202615:41|||||||",
+  "pass_count": 3182,
+  "pass_hash": "951742b25ded05d5e1da6b598b9ed7ae3b011d8244a6f8ef126ab56fdb9e49c1",
   "pass_symbols": [
     "AACG",
     "AAL",
@@ -1655,7 +1655,6 @@
     "KOSS",
     "KPLT",
     "KPRX",
-    "KRAQ",
     "KRKR",
     "KRMD",
     "KRNT",
@@ -1741,6 +1740,7 @@
     "LINE",
     "LINK",
     "LIQT",
+    "LIS",
     "LITE",
     "LITS",
     "LIVE",
@@ -2073,6 +2073,7 @@
     "NSSC",
     "NSYS",
     "NTAP",
+    "NTAQ",
     "NTCL",
     "NTCT",
     "NTES",
@@ -3245,25 +3246,25 @@
   ],
   "pending_retry": 0,
   "phase": "MASTER_IDENTITY",
-  "queue_hash": "dcc4df72ec68b9b3eb32399055193201d0b8cc5e5ec2b57b2024e68767c2b087",
-  "queue_total": 3181,
-  "queue_unique": 3181,
-  "raw_identity_total": 3312,
+  "queue_hash": "951742b25ded05d5e1da6b598b9ed7ae3b011d8244a6f8ef126ab56fdb9e49c1",
+  "queue_total": 3182,
+  "queue_unique": 3182,
+  "raw_identity_total": 3316,
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_CURRENT_MASTER_MANIFEST_V1",
   "sec_spac_proof": {
-    "blob_sha": "1786e5b385d9981b3999976c78c034d8708879d8",
-    "count": 283,
-    "path": "nasdaq-xray/master_sec_spac_proof_20261215.json",
-    "symbol_hash": "c517dbdbff3679370d58b54f32b582d9c9fcf841a578eccdb98f56d06ea5c041"
+    "blob_sha": "ec536fd3dd9dcd7a417c095b41016d2dae4122a3",
+    "count": 276,
+    "path": "nasdaq-xray/master_sec_spac_proof_20261216.json",
+    "symbol_hash": "c9b4b73524a99c52304790a97f3ed8ae26c3a816a12bf9f7e9b541c7d7078259"
   },
-  "source_state_blob_sha": "000d8e51a990461d63dc7f3210a95888feedd971",
-  "source_state_hash": "3253af89a5971b8c21993108236c849afcc70f6945d238b4212c38aaa2d39628",
+  "source_state_blob_sha": "d9195ebda4f610456ca62ed4123e6b8d28bb4325",
+  "source_state_hash": "a790b65d203a69587e6c5c36b5eea3cc47720ad04a3e2e2b4a6bb9ec92e69392",
   "source_state_path": "nasdaq-xray/canonical_current_full_state.json",
   "status": "PARTIAL_UNKNOWN",
   "status_semantics": "IDENTITY_PARTITION_EXACT_WITH_UNKNOWN",
   "task_id": "6a825366222081918997094d76e6ae46",
-  "unknown_count": 131,
+  "unknown_count": 134,
   "unknown_detail": {
     "AACI": {
       "exact_sec_spac_proof": false,
@@ -3526,6 +3527,24 @@
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
+    "CRAQ": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Cal Redwood Acquisition Corp. - Class A Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
+    "CTAA": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "ClearThink 1 Acquisition Corp. - Class A Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
     "CXII": {
       "exact_sec_spac_proof": false,
       "official_blank_checks_proof": false,
@@ -3775,6 +3794,15 @@
       "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
       "same_asof_nasdaq_industry": "",
       "security_name": "HCM III Acquisition Corp. - Class A Ordinary Share",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
+    "HLXC": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Helix Acquisition Corp. III - Class A Ordinary Shares",
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
@@ -4476,6 +4504,8 @@
     "CCII",
     "CHEC",
     "CRAN",
+    "CRAQ",
+    "CTAA",
     "CXII",
     "DAAQ",
     "DBCA",
@@ -4504,6 +4534,7 @@
     "HACQ",
     "HCAC",
     "HCMA",
+    "HLXC",
     "IACO",
     "IBAC",
     "IDAC",
