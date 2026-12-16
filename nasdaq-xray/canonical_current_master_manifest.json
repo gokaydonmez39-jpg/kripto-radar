@@ -1,7 +1,7 @@
 {
   "asof_et": "2026-12-16",
   "asof_identity_proof": {
-    "blob_sha": "19e124cbcf64ccfefec098b5a73ebaf414912932",
+    "blob_sha": "9df6e76fd88a8bde90f46ab68114f618720e927c",
     "counts": {
       "operating_overrides": 1,
       "remove_from_asof": 0,
@@ -57,7 +57,7 @@
   "identity_authority": "NASDAQTRADER_EXPLICIT_TYPE_FILTER_V6_ASOF_IDENTITY_AND_SPAC_PROOF_AT_MASTER",
   "identity_partition_policy": "MASTER_SPAC_OFFICIAL_BLANK_EXCLUDE_V4_EXACT_ASOF_SNAPSHOT_GUARD",
   "identity_ruleset": "V6_ASOF_IDENTITY_AND_SPAC_PROOF_AT_MASTER",
-  "official_footer": "File Creation Time: 1216202615:41|||||||",
+  "official_footer": "File Creation Time: 1216202618:01|||||||",
   "pass_count": 3182,
   "pass_hash": "951742b25ded05d5e1da6b598b9ed7ae3b011d8244a6f8ef126ab56fdb9e49c1",
   "pass_symbols": [
@@ -3253,13 +3253,13 @@
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_CURRENT_MASTER_MANIFEST_V1",
   "sec_spac_proof": {
-    "blob_sha": "ec536fd3dd9dcd7a417c095b41016d2dae4122a3",
+    "blob_sha": "80079639a4c4e795d4862c67a6936b615780e83a",
     "count": 276,
     "path": "nasdaq-xray/master_sec_spac_proof_20261216.json",
     "symbol_hash": "c9b4b73524a99c52304790a97f3ed8ae26c3a816a12bf9f7e9b541c7d7078259"
   },
-  "source_state_blob_sha": "d9195ebda4f610456ca62ed4123e6b8d28bb4325",
-  "source_state_hash": "a790b65d203a69587e6c5c36b5eea3cc47720ad04a3e2e2b4a6bb9ec92e69392",
+  "source_state_blob_sha": "385d4e6905ae58d068e11359f1a3f9c24de48a30",
+  "source_state_hash": "84e2a67124eba9a75d641de7183c94251268d8e4cd0874260d4a3c656bf8d2d3",
   "source_state_path": "nasdaq-xray/canonical_current_full_state.json",
   "status": "PARTIAL_UNKNOWN",
   "status_semantics": "IDENTITY_PARTITION_EXACT_WITH_UNKNOWN",
