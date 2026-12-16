@@ -145,6 +145,12 @@ def verify_once(runtime, transport, *, now=None, completed_session=None):
     return {
         "status": STATUS, "asof_et": owner["asof_et"],
         "run_id":owner["run_id"], "source_event":"schedule",
+        # Export the identity already checked against BOTH GitHub GETs.
+        # This remains evidence only, never a lease or write authority.
+        "source_sha":owner["source_sha"],
+        "source_repository":lease.REPO,
+        "source_workflow":owner["workflow"],
+        "source_run_attempt":owner["run_attempt"],
         "writes":0, "orders":False, "lease_issued":False,
         "ab_release_authorized":False, "device_ack":"UNKNOWN",
     }

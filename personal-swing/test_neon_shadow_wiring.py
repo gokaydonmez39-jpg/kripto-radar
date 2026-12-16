@@ -144,7 +144,7 @@ class NeonArchiveRawOutcomeAcceptance(unittest.TestCase):
         self.assertIn("archive_state=SKIPPED_NO_FINAL",neon)
         self.assertIn("archive_state=PRIVATE_READBACK_RETURNED",neon)
         after=w.split(summary,1)[1].split(
-            "- name: Optional official 477 PIT-aware shadow ledger",1)[0]
+            "\n      - name: ",1)[0]
         self.assertIn("always() && github.event_name == 'schedule'",after)
         self.assertIn("steps.neon_private_archive.outcome",after)
         self.assertIn("steps.neon_private_archive.outputs.archive_state",after)
@@ -162,7 +162,7 @@ class NeonArchiveRawOutcomeAcceptance(unittest.TestCase):
         w=self.workflow()
         neon=w.split(
             "- name: Redacted NEON archive raw outcome (no private rows)",1)[1].split(
-            "- name: Optional official 477 PIT-aware shadow ledger",1)[0]
+            "\n      - name: ",1)[0]
         self.assertNotIn("NEON_PRIVATE_ARCHIVE=DELIVERED",neon)
         self.assertNotIn("device_ack=true",neon)
         self.assertNotIn("if: failure()",neon)
