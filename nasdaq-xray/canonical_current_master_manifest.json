@@ -1,13 +1,13 @@
 {
-  "asof_et": "2026-12-16",
+  "asof_et": "2026-12-17",
   "asof_identity_proof": {
-    "blob_sha": "0fc7af737fb740eedf3946c455e66c30bfe4abc0",
+    "blob_sha": "d596333e37a91d679b99341060e01c9eaf3d5c4d",
     "counts": {
       "operating_overrides": 1,
       "remove_from_asof": 0,
       "restore_to_asof": 0
     },
-    "path": "nasdaq-xray/master_asof_identity_proof_20261216.json"
+    "path": "nasdaq-xray/master_asof_identity_proof_20261217.json"
   },
   "completion_proof": {
     "asof_identity_proof_binding": true,
@@ -29,18 +29,18 @@
   },
   "counts": {
     "PASS_IDENTITY": 3182,
-    "UNKNOWN_IDENTITY": 134
+    "UNKNOWN_IDENTITY": 136
   },
   "execution": "NONE",
-  "explicit_excluded_count": 2273,
-  "explicit_excluded_hash": "493ebc7ed2742e8ec6cec3bf25dd9521452b45fa38b025e44ad6ce8bf434c56e",
+  "explicit_excluded_count": 2272,
+  "explicit_excluded_hash": "c245354ae87783a669d1c0720f326954beb8054383dbba11be45eb8f45f17df9",
   "explicit_excluded_reason_counts": {
     "DEBT": 54,
-    "ETF": 1298,
+    "ETF": 1299,
     "FUND": 32,
     "PREFERRED": 103,
     "RIGHT": 101,
-    "SPAC_BLANK_CHECK": 75,
+    "SPAC_BLANK_CHECK": 73,
     "TEST_ISSUE": 8,
     "UNIT": 250,
     "WARRANT": 350,
@@ -57,7 +57,7 @@
   "identity_authority": "NASDAQTRADER_EXPLICIT_TYPE_FILTER_V6_ASOF_IDENTITY_AND_SPAC_PROOF_AT_MASTER",
   "identity_partition_policy": "MASTER_SPAC_OFFICIAL_BLANK_EXCLUDE_V4_EXACT_ASOF_SNAPSHOT_GUARD",
   "identity_ruleset": "V6_ASOF_IDENTITY_AND_SPAC_PROOF_AT_MASTER",
-  "official_footer": "File Creation Time: 1216202621:31|||||||",
+  "official_footer": "File Creation Time: 1217202615:41|||||||",
   "pass_count": 3182,
   "pass_hash": "951742b25ded05d5e1da6b598b9ed7ae3b011d8244a6f8ef126ab56fdb9e49c1",
   "pass_symbols": [
@@ -3249,22 +3249,22 @@
   "queue_hash": "951742b25ded05d5e1da6b598b9ed7ae3b011d8244a6f8ef126ab56fdb9e49c1",
   "queue_total": 3182,
   "queue_unique": 3182,
-  "raw_identity_total": 3316,
+  "raw_identity_total": 3318,
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_CURRENT_MASTER_MANIFEST_V1",
   "sec_spac_proof": {
-    "blob_sha": "04a35c6a0a71855480fce60c3b11d1f074a04571",
-    "count": 276,
-    "path": "nasdaq-xray/master_sec_spac_proof_20261216.json",
-    "symbol_hash": "c9b4b73524a99c52304790a97f3ed8ae26c3a816a12bf9f7e9b541c7d7078259"
+    "blob_sha": "343531be07ae1a81548d073c7fbb33811c32387a",
+    "count": 269,
+    "path": "nasdaq-xray/master_sec_spac_proof_20261217.json",
+    "symbol_hash": "c910e02a12343ff38097ebff4e3c8de3cf648d6faf9c20ad822590308a6c5e7c"
   },
-  "source_state_blob_sha": "c27f6aa53bc6192506c45114714b64610e742adf",
-  "source_state_hash": "1f27f6fc659be18bb8bc388d3f5514473aeb5174cfba0b3ec6efec6d9435fdf9",
+  "source_state_blob_sha": "4d3cc2c79a6647ad2f53c057672191c1afd71c72",
+  "source_state_hash": "db4a3e308f6a6df52fdd2c7211c826a1cb2352ff2089c213ff6fa7dfa06f064a",
   "source_state_path": "nasdaq-xray/canonical_current_full_state.json",
   "status": "PARTIAL_UNKNOWN",
   "status_semantics": "IDENTITY_PARTITION_EXACT_WITH_UNKNOWN",
   "task_id": "6a825366222081918997094d76e6ae46",
-  "unknown_count": 134,
+  "unknown_count": 136,
   "unknown_detail": {
     "AACI": {
       "exact_sec_spac_proof": false,
@@ -3497,6 +3497,15 @@
       "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
       "same_asof_nasdaq_industry": "",
       "security_name": "Cambridge Acquisition Corp. - Class A Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
+    "CCCT": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Columbus Circle Capital Corp III - Class A Ordinary Shares",
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
@@ -4040,6 +4049,15 @@
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
+    "OSPR": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Osprey Acquisition Corp. III - Class A Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
     "OTGA": {
       "exact_sec_spac_proof": false,
       "official_blank_checks_proof": false,
@@ -4501,6 +4519,7 @@
     "CAII",
     "CAPN",
     "CAQ",
+    "CCCT",
     "CCII",
     "CHEC",
     "CRAN",
@@ -4561,6 +4580,7 @@
     "NPAC",
     "OIM",
     "ONCH",
+    "OSPR",
     "OTGA",
     "OYSE",
     "PAAC",
