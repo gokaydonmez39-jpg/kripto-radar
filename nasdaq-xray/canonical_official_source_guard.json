@@ -3,13 +3,19 @@
   "authority": "NASDAQTRADER_OFFICIAL_SAFETY_AND_PIT_SUPPORT",
   "candidate_safety": {
     "active_halt_symbols": [
+      "AYTU",
+      "DPU",
       "EFTY",
       "HCHL",
+      "IRDM",
       "LAWR",
       "MAGH",
+      "MEGL",
       "MGN",
+      "OPTU",
       "OST",
       "PC",
+      "PMAX",
       "SVA",
       "TJGC",
       "UCFI",
@@ -51,11 +57,13 @@
     ],
     "veto_symbols": [
       "ARBEW",
+      "AYTU",
       "BBBYW",
       "BLFS",
       "COLA",
       "COLAR",
       "COLAU",
+      "DPU",
       "DRCT",
       "EFTY",
       "FSEA",
@@ -63,17 +71,21 @@
       "HCHL",
       "ILLR",
       "ILLRW",
+      "IRDM",
       "LAWR",
       "LESL",
       "MAGH",
       "MAMK",
+      "MEGL",
       "MGN",
       "NHPBP",
       "NSTS",
       "NVNI",
       "NVNIW",
+      "OPTU",
       "OST",
       "PC",
+      "PMAX",
       "PSKY",
       "QRVO",
       "SLP",
@@ -93,7 +105,7 @@
     ]
   },
   "execution": "NONE",
-  "generated_at_utc": "2026-12-16T23:34:24.467595+00:00",
+  "generated_at_utc": "2026-12-17T02:40:34.644106+00:00",
   "real_money": "NO-GO",
   "rules": {
     "halt_poll_min_seconds": 60,
@@ -806,23 +818,119 @@
       "url": "https://www.nasdaqtrader.com/rss.aspx?feed=systemstatus&subject=SELFHELP"
     },
     "trade_halts": {
-      "active_halt_count": 11,
+      "active_halt_count": 17,
       "active_halt_symbols": [
+        "AYTU",
+        "DPU",
         "EFTY",
         "HCHL",
+        "IRDM",
         "LAWR",
         "MAGH",
+        "MEGL",
         "MGN",
+        "OPTU",
         "OST",
         "PC",
+        "PMAX",
         "SVA",
         "TJGC",
         "UCFI",
         "UCFIW"
       ],
       "active_state_rule": "EXPLICIT_EMPTY_RESUMPTION_FIELDS_ONLY",
-      "item_count": 66,
+      "item_count": 72,
       "items": [
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "20:56:00.033",
+          "IssueName": "Nexpu Ltd Class A Ordinary Shs",
+          "IssueSymbol": "DPU",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "M1",
+          "ResumptionDate": "",
+          "ResumptionQuoteTime": "",
+          "ResumptionTradeTime": "",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">20:56:00.033</td><td valign=\"top\">DPU</td><td valign=\"top\">Nexpu Ltd Class A Ordinary Shs</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">M1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "DPU"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "20:56:00.016",
+          "IssueName": "Powell Max Ltd Cl A Ord Shs",
+          "IssueSymbol": "PMAX",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "M1",
+          "ResumptionDate": "",
+          "ResumptionQuoteTime": "",
+          "ResumptionTradeTime": "",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">20:56:00.016</td><td valign=\"top\">PMAX</td><td valign=\"top\">Powell Max Ltd Cl A Ord Shs</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">M1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "PMAX"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "20:56:00.073",
+          "IssueName": "Magic Emp Glb Ltd Ord A",
+          "IssueSymbol": "MEGL",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "M1",
+          "ResumptionDate": "",
+          "ResumptionQuoteTime": "",
+          "ResumptionTradeTime": "",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">20:56:00.073</td><td valign=\"top\">MEGL</td><td valign=\"top\">Magic Emp Glb Ltd Ord A</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">M1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "MEGL"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "19:50:00.000",
+          "IssueName": "Iridium Comm Inc",
+          "IssueSymbol": "IRDM",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "T12",
+          "ResumptionDate": "",
+          "ResumptionQuoteTime": "",
+          "ResumptionTradeTime": "",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">19:50:00.000</td><td valign=\"top\">IRDM</td><td valign=\"top\">Iridium Comm Inc</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T12</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "IRDM"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "19:50:00.000",
+          "IssueName": "Aytu BioPharma, Inc.",
+          "IssueSymbol": "AYTU",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "T12",
+          "ResumptionDate": "",
+          "ResumptionQuoteTime": "",
+          "ResumptionTradeTime": "",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">19:50:00.000</td><td valign=\"top\">AYTU</td><td valign=\"top\">Aytu BioPharma, Inc.  </td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T12</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "AYTU"
+        },
+        {
+          "HaltDate": "12/16/2026",
+          "HaltTime": "18:39:08.916",
+          "IssueName": "Optimum Communications, Inc.",
+          "IssueSymbol": "OPTU",
+          "Market": "NYSE",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "H11",
+          "ResumptionDate": "",
+          "ResumptionQuoteTime": "",
+          "ResumptionTradeTime": "",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">18:39:08.916</td><td valign=\"top\">OPTU</td><td valign=\"top\">Optimum Communications, Inc.</td><td valign=\"top\">NYSE</td><td valign=\"top\">H11</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+          "title": "OPTU"
+        },
         {
           "HaltDate": "12/16/2026",
           "HaltTime": "15:59:05.056",
@@ -1818,124 +1926,259 @@
       "url": "https://www.nasdaqtrader.com/rss.aspx?feed=tradehalts"
     },
     "trading_system_adds_deletes": {
-      "row_count": 13,
+      "row_count": 28,
       "rows": [
         {
-          "BX Action": "Add",
-          "Company Name": "Direxion Shares ETF Trust",
-          "Effective Date": "12/16/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "Z",
-          "Symbol": "AAIB"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "Direxion Shares ETF Trust",
-          "Effective Date": "12/16/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "Z",
-          "Symbol": "AMIB"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "Tidal Trust III",
-          "Effective Date": "12/16/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "P",
-          "Symbol": "BERK"
-        },
-        {
           "BX Action": "Delete",
-          "Company Name": "iShares Trust",
-          "Effective Date": "12/16/2026",
-          "NASDAQ Action": "Delete",
-          "PSX Action": "Delete",
-          "Primary Listing Market": "P",
-          "Symbol": "IBDR"
-        },
-        {
-          "BX Action": "Delete",
-          "Company Name": "iShares Trust",
-          "Effective Date": "12/16/2026",
+          "Company Name": "Roundhill ETF Trust",
+          "Effective Date": "12/17/2026",
           "NASDAQ Action": "Delete",
           "PSX Action": "Delete",
           "Primary Listing Market": "Z",
-          "Symbol": "IBHF"
+          "Symbol": "BABW"
         },
         {
           "BX Action": "Delete",
-          "Company Name": "iShares Trust",
-          "Effective Date": "12/16/2026",
+          "Company Name": "Roundhill ETF Trust",
+          "Effective Date": "12/17/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
+          "Primary Listing Market": "Z",
+          "Symbol": "BRKW"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "Invesco Exchange-Traded Self-Indexed Fund Trust",
+          "Effective Date": "12/17/2026",
           "NASDAQ Action": "Delete",
           "PSX Action": "Delete",
           "Primary Listing Market": "G",
-          "Symbol": "IBTG"
+          "Symbol": "BSCQ"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "Invesco Exchange-Traded Self-Indexed Fund Trust",
+          "Effective Date": "12/17/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
+          "Primary Listing Market": "G",
+          "Symbol": "BSJQ"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "Invesco Exchange-Traded Self-Indexed Fund Trust",
+          "Effective Date": "12/17/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
+          "Primary Listing Market": "G",
+          "Symbol": "BSMQ"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "Roundhill ETF Trust",
+          "Effective Date": "12/17/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
+          "Primary Listing Market": "Z",
+          "Symbol": "CABZ"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "Roundhill ETF Trust",
+          "Effective Date": "12/17/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
+          "Primary Listing Market": "Z",
+          "Symbol": "COSW"
         },
         {
           "BX Action": "Add",
-          "Company Name": "John Hancock Exchange-Traded Fund Trust",
-          "Effective Date": "12/16/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "P",
-          "Symbol": "JDVM"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "Kartoon Studios Acquisition Corp.",
-          "Effective Date": "12/16/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "N",
-          "Symbol": "KACQ="
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "LIS Technologies Inc.",
-          "Effective Date": "12/16/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "S",
-          "Symbol": "LIS"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "Direxion Shares ETF Trust",
-          "Effective Date": "12/16/2026",
+          "Company Name": "Fidelity Greenwood Street Trust",
+          "Effective Date": "12/17/2026",
           "NASDAQ Action": "Add",
           "PSX Action": "Add",
           "Primary Listing Market": "Z",
-          "Symbol": "MSIB"
+          "Symbol": "FYEG"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "Roundhill ETF Trust",
+          "Effective Date": "12/17/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
+          "Primary Listing Market": "Z",
+          "Symbol": "GLDW"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "UBS AG",
+          "Effective Date": "12/17/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
+          "Primary Listing Market": "P",
+          "Symbol": "HDLB"
         },
         {
           "BX Action": "Add",
-          "Company Name": "Direxion Shares ETF Trust",
-          "Effective Date": "12/16/2026",
+          "Company Name": "The Advisors Inner Circle Fund II",
+          "Effective Date": "12/17/2026",
           "NASDAQ Action": "Add",
           "PSX Action": "Add",
-          "Primary Listing Market": "P",
-          "Symbol": "MTLX"
+          "Primary Listing Market": "N",
+          "Symbol": "JEMP"
         },
         {
           "BX Action": "Add",
-          "Company Name": "The 2023 ETF Series Trust",
-          "Effective Date": "12/16/2026",
+          "Company Name": "The Advisors Inner Circle Fund II",
+          "Effective Date": "12/17/2026",
           "NASDAQ Action": "Add",
           "PSX Action": "Add",
-          "Primary Listing Market": "P",
-          "Symbol": "TAIV"
+          "Primary Listing Market": "N",
+          "Symbol": "JOHI"
         },
         {
           "BX Action": "Add",
-          "Company Name": "PGIM ETF Trust",
-          "Effective Date": "12/16/2026",
+          "Company Name": "J.P. Morgan Exchange-Traded Fund Trust",
+          "Effective Date": "12/17/2026",
           "NASDAQ Action": "Add",
           "PSX Action": "Add",
+          "Primary Listing Market": "G",
+          "Symbol": "JUSE"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "Roundhill ETF Trust",
+          "Effective Date": "12/17/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
+          "Primary Listing Market": "Z",
+          "Symbol": "MAGC"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "Listed Funds Trust",
+          "Effective Date": "12/17/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
+          "Primary Listing Market": "Z",
+          "Symbol": "NERD"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "Roundhill ETF Trust",
+          "Effective Date": "12/17/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
+          "Primary Listing Market": "Z",
+          "Symbol": "NFLW"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "UBS AG",
+          "Effective Date": "12/17/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
           "Primary Listing Market": "P",
-          "Symbol": "XCLO"
+          "Symbol": "PFFL"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "Revolution Medicines, Inc.",
+          "Effective Date": "12/17/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
+          "Primary Listing Market": "Q",
+          "Symbol": "RVMDW"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "UBS AG",
+          "Effective Date": "12/17/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
+          "Primary Listing Market": "P",
+          "Symbol": "SMHB"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "Sysco Holdings Corporation",
+          "Effective Date": "12/17/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
+          "Primary Listing Market": "N",
+          "Symbol": "SYY"
+        },
+        {
+          "BX Action": "Add",
+          "Company Name": "Sysco Holdings Corporation",
+          "Effective Date": "12/17/2026",
+          "NASDAQ Action": "Add",
+          "PSX Action": "Add",
+          "Primary Listing Market": "N",
+          "Symbol": "SYY"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "Roundhill ETF Trust",
+          "Effective Date": "12/17/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
+          "Primary Listing Market": "Z",
+          "Symbol": "TSYW"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "Roundhill ETF Trust",
+          "Effective Date": "12/17/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
+          "Primary Listing Market": "Z",
+          "Symbol": "UBEW"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "Roundhill ETF Trust",
+          "Effective Date": "12/17/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
+          "Primary Listing Market": "Z",
+          "Symbol": "UNHW"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "Roundhill ETF Trust",
+          "Effective Date": "12/17/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
+          "Primary Listing Market": "Z",
+          "Symbol": "UX"
+        },
+        {
+          "BX Action": "Add",
+          "Company Name": "WisdomTree Trust",
+          "Effective Date": "12/17/2026",
+          "NASDAQ Action": "Add",
+          "PSX Action": "Add",
+          "Primary Listing Market": "Z",
+          "Symbol": "WAGI"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "Listed Funds Trust",
+          "Effective Date": "12/17/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
+          "Primary Listing Market": "Z",
+          "Symbol": "WEED"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "Roundhill ETF Trust",
+          "Effective Date": "12/17/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
+          "Primary Listing Market": "Z",
+          "Symbol": "XBOX"
         }
       ],
       "status": "PASS",
