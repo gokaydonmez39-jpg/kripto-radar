@@ -278,5 +278,20 @@ class PanelEntrypointNaturalEODSourceTests(unittest.TestCase):
         self.assertEqual(api.writes,0)
 
 
+class PanelPublicDiagnostics(unittest.TestCase):
+    def test_known_panel_and_shared_transport_codes_are_reported(self):
+        for code in ('PANEL_CONCURRENT_SOURCE_CHANGE', 'PANEL_READBACK_MISMATCH',
+                     'GOOGLE_SHEETS_POST_SCOPE_INVALID', 'GOOGLE_EPOCH_OWNER_READBACK_UNVERIFIED'):
+            with self.subTest(code=code):
+                self.assertEqual(p.safe_failure_code(HandoffBlocked(code)), code)
+
+    def test_arbitrary_private_detail_is_never_exported(self):
+        for exc in (HandoffBlocked('PANEL_PRIVATE_DETAIL_DO_NOT_EXPORT'),
+                    HandoffBlocked('GOOGLE_SHEETS_HTTP_400 private detail'),
+                    HandoffBlocked('PANEL_LABEL_DRIFT', 'private detail'),
+                    RuntimeError('PANEL_LABEL_DRIFT'), HandoffBlocked(None)):
+            self.assertEqual(p.safe_failure_code(exc), 'UNCLASSIFIED')
+
+
 if __name__=='__main__':
     unittest.main()

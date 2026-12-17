@@ -14,6 +14,7 @@ import re
 from private_sheet_writer import (
     SheetApi, HandoffBlocked, CANDIDATE_HEADER, SCAN_HEADER,
     rows_only, numeric, require, scan_source_proof, RUN_EVENT_LABELS,
+    public_failure_code,
 )
 
 PANEL_TITLE = 'XRAY — KİŞİSEL NASDAQ START / FINAL'
@@ -185,6 +186,50 @@ def synchronize(api, expected_asof=None, *, guardian_snapshot=None):
             'asof_et':p['asof_et'], 'device_ack':False}
 
 
+# Static public diagnostics only; raw provider messages and private cells stay private.
+_PANEL_PUBLIC_CODES = frozenset((
+    'PANEL_IDENTITY_OR_RANGE_DRIFT',
+    'PANEL_LABEL_DRIFT',
+    'PANEL_NO_VERIFIED_SCAN',
+    'PANEL_DUPLICATE_SCAN_DAY',
+    'PANEL_SCAN_TRUNCATED',
+    'PANEL_BAD_SCAN_DATE',
+    'PANEL_NONCANONICAL_DATE',
+    'PANEL_SCAN_ORDER_DRIFT',
+    'PANEL_LATEST_NOT_477_FINAL',
+    'PANEL_UNTRUSTED_PROVENANCE_LINK',
+    'PANEL_NON_NATURAL_EOD_SOURCE',
+    'PANEL_SOURCE_SHA_CONFLICT',
+    'PANEL_BAD_NEW_COUNT',
+    'PANEL_BAD_EPISODE_ID',
+    'PANEL_FUTURE_EPISODE',
+    'PANEL_DUPLICATE_EPISODE',
+    'PANEL_NEW_EPISODE_COUNT_MISMATCH',
+    'PANEL_UNKNOWN_LIFECYCLE_STATUS',
+    'PANEL_GUARDIAN_SNAPSHOT_CHANGED',
+    'PANEL_NONCURRENT_NATURAL_ASOF',
+    'PANEL_TIMEZONE_DRIFT',
+    'PANEL_SHEET_ID_DRIFT',
+    'PANEL_CONCURRENT_SOURCE_CHANGE',
+    'PANEL_READBACK_MISMATCH',
+    'PANEL_AUTHORITY_CHANGED_DURING_WRITE',
+    'PANEL_GUARDIAN_ALERTS_CHANGED_DURING_WRITE',
+    'PANEL_NO_CURRENT_NATURAL_ASOF',
+    'PANEL_PRIVATE_AUTH_REQUIRED',
+))
+
+
+def safe_failure_code(exc):
+    if type(exc) is not HandoffBlocked or len(exc.args) != 1:
+        return 'UNCLASSIFIED'
+    code = exc.args[0]
+    if type(code) is not str:
+        return 'UNCLASSIFIED'
+    if code in _PANEL_PUBLIC_CODES:
+        return code
+    return public_failure_code(exc)
+
+
 def main():
     try:
         from private_sheet_writer import verify_natural_eod_writer_identity
@@ -202,6 +247,7 @@ def main():
     except Exception as exc:
         print(json.dumps({'status':'PANEL_SYNC_BLOCKED',
                           'reason_type':type(exc).__name__,
+                          'reason_code':safe_failure_code(exc),
                           'execution':'NONE','device_ack':False}))
         return 3
 
