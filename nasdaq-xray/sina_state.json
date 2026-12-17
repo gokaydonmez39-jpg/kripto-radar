@@ -30092,7 +30092,7 @@
   "pending_late_asof_recheck": 0,
   "pending_retry": 0,
   "processed_late_asof_canary_this_run": 0,
-  "processed_late_asof_recheck_this_run": 0,
+  "processed_late_asof_recheck_this_run": 33,
   "processed_new_this_run": 0,
   "processed_retry_this_run": 0,
   "processed_transport_rescue_this_run": 0,
@@ -40119,17 +40119,17 @@
       "updated_at_utc": "2026-12-17T05:45:19.032426+00:00"
     },
     "BRLS": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 665,
         "history_short": false,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.283915+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717647+00:00"
     },
     "BRLT": {
       "attempts": 1,
@@ -41996,30 +41996,30 @@
       "updated_at_utc": "2026-12-17T05:45:52.140734+00:00"
     },
     "CEPS": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 134,
         "history_short": true,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.283849+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717658+00:00"
     },
     "CEPV": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 225,
         "history_short": true,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.283892+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717690+00:00"
     },
     "CERS": {
       "attempts": 1,
@@ -45980,17 +45980,17 @@
       "updated_at_utc": "2026-12-17T05:46:25.081841+00:00"
     },
     "DNMX": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 222,
         "history_short": true,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.283886+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717631+00:00"
     },
     "DNTH": {
       "attempts": 1,
@@ -46616,17 +46616,17 @@
       "updated_at_utc": "2026-12-17T05:46:25.081945+00:00"
     },
     "DYOR": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 176,
         "history_short": true,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.283902+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717653+00:00"
     },
     "EBAY": {
       "attempts": 1,
@@ -46929,17 +46929,17 @@
       "updated_at_utc": "2026-12-17T05:46:25.081975+00:00"
     },
     "EFTY": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 40,
         "history_short": true,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.283924+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717613+00:00"
     },
     "EGAN": {
       "attempts": 1,
@@ -51201,17 +51201,17 @@
       "updated_at_utc": "2026-12-17T05:46:55.780570+00:00"
     },
     "GHXI": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 58,
         "history_short": true,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.283871+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717664+00:00"
     },
     "GIBO": {
       "attempts": 1,
@@ -51351,17 +51351,17 @@
       "updated_at_utc": "2026-12-17T05:46:55.780589+00:00"
     },
     "GIX": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 547,
         "history_short": false,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.283909+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717641+00:00"
     },
     "GIXI": {
       "attempts": 1,
@@ -52768,17 +52768,17 @@
       "updated_at_utc": "2026-12-17T05:47:28.401319+00:00"
     },
     "HCHL": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 244,
         "history_short": true,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.283931+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717698+00:00"
     },
     "HCIC": {
       "attempts": 1,
@@ -52874,7 +52874,7 @@
       "updated_at_utc": "2026-12-17T05:47:28.401340+00:00"
     },
     "HDL": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 507,
         "dates": [
@@ -52903,10 +52903,10 @@
         "reason": "EXACT30_INCOMPLETE_NEVER_PASS"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.283961+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717701+00:00"
     },
     "HDRN": {
       "attempts": 1,
@@ -54013,17 +54013,17 @@
       "updated_at_utc": "2026-12-17T05:47:28.401535+00:00"
     },
     "HVMC": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 175,
         "history_short": true,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.283938+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717713+00:00"
     },
     "HWBK": {
       "attempts": 1,
@@ -56449,17 +56449,17 @@
       "updated_at_utc": "2026-12-17T05:48:02.317416+00:00"
     },
     "JFU": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 1803,
         "history_short": false,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.283968+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717716+00:00"
     },
     "JG": {
       "attempts": 1,
@@ -56960,17 +56960,17 @@
       "updated_at_utc": "2026-12-17T05:48:02.317558+00:00"
     },
     "KELYB": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 1756,
         "history_short": false,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.283974+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717694+00:00"
     },
     "KEQU": {
       "attempts": 1,
@@ -57859,17 +57859,17 @@
       "updated_at_utc": "2026-12-17T05:48:02.317680+00:00"
     },
     "LAWR": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 69,
         "history_short": true,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.283944+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717740+00:00"
     },
     "LBGJ": {
       "attempts": 1,
@@ -59269,17 +59269,17 @@
       "updated_at_utc": "2026-12-17T05:48:02.317917+00:00"
     },
     "LSTA": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 1066,
         "history_short": false,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.283955+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717705+00:00"
     },
     "LSTR": {
       "attempts": 1,
@@ -59325,17 +59325,17 @@
       "updated_at_utc": "2026-12-17T05:48:02.317914+00:00"
     },
     "LTGR": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 40,
         "history_short": true,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.283949+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717709+00:00"
     },
     "LTRN": {
       "attempts": 1,
@@ -59665,17 +59665,17 @@
       "updated_at_utc": "2026-12-17T05:48:02.317971+00:00"
     },
     "MAGH": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 81,
         "history_short": true,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.283980+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717723+00:00"
     },
     "MAKO": {
       "attempts": 1,
@@ -59846,7 +59846,7 @@
       "updated_at_utc": "2026-12-17T05:48:35.024925+00:00"
     },
     "MAYS": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 2298,
         "dates": [
@@ -59874,10 +59874,10 @@
         "reason": "EXACT30_INCOMPLETE_NEVER_PASS"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.283985+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717726+00:00"
     },
     "MAZE": {
       "attempts": 1,
@@ -60630,17 +60630,17 @@
       "updated_at_utc": "2026-12-17T05:48:35.025019+00:00"
     },
     "MGN": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 305,
         "history_short": false,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.284007+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717719+00:00"
     },
     "MGNI": {
       "attempts": 1,
@@ -62567,17 +62567,17 @@
       "updated_at_utc": "2026-12-17T05:48:35.025297+00:00"
     },
     "NCEW": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 429,
         "history_short": false,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.284002+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717735+00:00"
     },
     "NCI": {
       "attempts": 1,
@@ -63443,7 +63443,7 @@
       "updated_at_utc": "2026-12-17T05:48:35.025423+00:00"
     },
     "NOEM": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 310,
         "dates": [
@@ -63475,10 +63475,10 @@
         "reason": "EXACT30_INCOMPLETE_NEVER_PASS"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.283994+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717731+00:00"
     },
     "NOMA": {
       "attempts": 1,
@@ -65700,17 +65700,17 @@
       "updated_at_utc": "2026-12-17T05:49:08.770451+00:00"
     },
     "OST": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 847,
         "history_short": false,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.284013+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717743+00:00"
     },
     "OSUR": {
       "attempts": 1,
@@ -66301,17 +66301,17 @@
       "updated_at_utc": "2026-12-17T05:49:08.770578+00:00"
     },
     "PC": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 1808,
         "history_short": false,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.284019+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717747+00:00"
     },
     "PCAR": {
       "attempts": 1,
@@ -66732,17 +66732,17 @@
       "updated_at_utc": "2026-12-17T05:49:08.770652+00:00"
     },
     "PETZ": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 2312,
         "history_short": false,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.284028+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717752+00:00"
     },
     "PFAI": {
       "attempts": 1,
@@ -66805,7 +66805,7 @@
       "updated_at_utc": "2026-12-17T05:49:08.770650+00:00"
     },
     "PFX": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 1291,
         "dates": [
@@ -66834,10 +66834,10 @@
         "reason": "EXACT30_INCOMPLETE_NEVER_PASS"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.284036+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717761+00:00"
     },
     "PGC": {
       "attempts": 1,
@@ -66951,17 +66951,17 @@
       "updated_at_utc": "2026-12-17T05:49:08.770674+00:00"
     },
     "PHOE": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 371,
         "history_short": false,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.284064+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717755+00:00"
     },
     "PHOS": {
       "attempts": 1,
@@ -72347,17 +72347,17 @@
       "updated_at_utc": "2026-12-17T05:50:06.814710+00:00"
     },
     "SHOT": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 577,
         "history_short": false,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.284045+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717758+00:00"
     },
     "SHPH": {
       "attempts": 1,
@@ -75017,17 +75017,17 @@
       "updated_at_utc": "2026-12-17T05:50:35.888366+00:00"
     },
     "TBCV": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 39,
         "history_short": true,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.284051+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717770+00:00"
     },
     "TBLA": {
       "attempts": 1,
@@ -75572,17 +75572,17 @@
       "updated_at_utc": "2026-12-17T05:50:35.888452+00:00"
     },
     "TJGC": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 201,
         "history_short": true,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.284058+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717776+00:00"
     },
     "TKLF": {
       "attempts": 1,
@@ -76928,17 +76928,17 @@
       "updated_at_utc": "2026-12-17T05:50:35.888688+00:00"
     },
     "TWLV": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 815,
         "history_short": false,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.284069+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717781+00:00"
     },
     "TWST": {
       "attempts": 1,
@@ -77133,17 +77133,17 @@
       "updated_at_utc": "2026-12-17T05:50:35.888713+00:00"
     },
     "UCFI": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 1,
         "history_short": true,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.284073+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717786+00:00"
     },
     "UCL": {
       "attempts": 1,
@@ -79556,17 +79556,17 @@
       "updated_at_utc": "2026-12-17T05:50:57.563765+00:00"
     },
     "WLCO": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 53,
         "history_short": true,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.284076+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717794+00:00"
     },
     "WLDN": {
       "attempts": 1,
@@ -80776,17 +80776,17 @@
       "updated_at_utc": "2026-12-17T05:50:57.563967+00:00"
     },
     "YICC": {
-      "attempts": 2,
+      "attempts": 3,
       "info": {
         "bars": 80,
         "history_short": true,
         "reason": "ASOF_MISSING_REQUIRES_RESOLUTION"
       },
       "late_asof_canary_probe_round": 0,
-      "late_asof_recheck_round": 1,
+      "late_asof_recheck_round": 2,
       "status": "UNKNOWN_STATIC",
       "transport_rescue_round": 0,
-      "updated_at_utc": "2026-12-17T09:54:44.284080+00:00"
+      "updated_at_utc": "2026-12-17T11:58:32.717789+00:00"
     },
     "YJ": {
       "attempts": 1,
@@ -84559,12 +84559,12 @@
     "ZYMX": "JBDI Holdings Limited - Class A Ordinary Shares",
     "ZYN": "PTL LTD - Class A Ordinary Shares"
   },
-  "state_hash": "e395624f850b75c800178667160bf621eb6f9bd06fd0956ce4e23ad6003791c8",
+  "state_hash": "3e3d33ddd01387ab9c3764cd54b6b262afcc5a14d13c0c793b1e586eca845da5",
   "state_hash_version": "SHA256_DETERMINISTIC_WITHOUT_SELF_FIELD_V1",
   "status": "HISTORY_PARTIAL",
   "task_id": "6a825366222081918997094d76e6ae46",
   "transport_rescue_status": "REAL_PROVIDER_RETRY_ONLY_UNKNOWN_IF_FAILED",
   "unknown_count": 202,
   "unknown_never_pass": true,
-  "updated_at_utc": "2026-12-17T10:16:50.086140+00:00"
+  "updated_at_utc": "2026-12-17T11:58:32.931945+00:00"
 }
