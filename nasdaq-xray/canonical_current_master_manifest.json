@@ -1,7 +1,7 @@
 {
   "asof_et": "2026-12-17",
   "asof_identity_proof": {
-    "blob_sha": "38ed0eb041e51857ff3337e1fb8b67b4bfce277f",
+    "blob_sha": "c34d77cbeea521e65ff50185cf79b3fc863a1df9",
     "counts": {
       "operating_overrides": 1,
       "remove_from_asof": 0,
@@ -28,7 +28,7 @@
     "security_names_exact": true
   },
   "counts": {
-    "PASS_IDENTITY": 3182,
+    "PASS_IDENTITY": 3179,
     "UNKNOWN_IDENTITY": 136
   },
   "execution": "NONE",
@@ -48,18 +48,18 @@
   },
   "history_price_state_diagnostic_only": {
     "source_counts": {
-      "UNKNOWN_STATIC": 3182
+      "UNKNOWN_STATIC": 3179
     },
     "source_pending_retry": 0,
     "source_status": "IDENTITY_READY_MARKET_GATES_DEFERRED",
-    "source_unknown_count": 3182
+    "source_unknown_count": 3179
   },
   "identity_authority": "NASDAQTRADER_EXPLICIT_TYPE_FILTER_V6_ASOF_IDENTITY_AND_SPAC_PROOF_AT_MASTER",
   "identity_partition_policy": "MASTER_SPAC_OFFICIAL_BLANK_EXCLUDE_V4_EXACT_ASOF_SNAPSHOT_GUARD",
   "identity_ruleset": "V6_ASOF_IDENTITY_AND_SPAC_PROOF_AT_MASTER",
-  "official_footer": "File Creation Time: 1217202620:32|||||||",
-  "pass_count": 3182,
-  "pass_hash": "951742b25ded05d5e1da6b598b9ed7ae3b011d8244a6f8ef126ab56fdb9e49c1",
+  "official_footer": "File Creation Time: 1217202620:56|||||||",
+  "pass_count": 3179,
+  "pass_hash": "d0715022cddbda5ab7efc6e38e0274f9cbe577e53d4ccc1be2c8f589d277911a",
   "pass_symbols": [
     "AACG",
     "AAL",
@@ -385,7 +385,6 @@
     "AXSM",
     "AXTI",
     "AYA",
-    "AYTU",
     "AZ",
     "AZI",
     "AZIO",
@@ -1552,7 +1551,6 @@
     "IQMX",
     "IQST",
     "IRD",
-    "IRDM",
     "IREN",
     "IRHO",
     "IRIX",
@@ -2896,7 +2894,6 @@
     "TREO",
     "TRGS",
     "TRI",
-    "TRIB",
     "TRIP",
     "TRLN",
     "TRMB",
@@ -3246,20 +3243,20 @@
   ],
   "pending_retry": 0,
   "phase": "MASTER_IDENTITY",
-  "queue_hash": "951742b25ded05d5e1da6b598b9ed7ae3b011d8244a6f8ef126ab56fdb9e49c1",
-  "queue_total": 3182,
-  "queue_unique": 3182,
-  "raw_identity_total": 3318,
+  "queue_hash": "d0715022cddbda5ab7efc6e38e0274f9cbe577e53d4ccc1be2c8f589d277911a",
+  "queue_total": 3179,
+  "queue_unique": 3179,
+  "raw_identity_total": 3315,
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_CURRENT_MASTER_MANIFEST_V1",
   "sec_spac_proof": {
-    "blob_sha": "efeffa4ae1b9f5432d0331d21c16395b1de39324",
+    "blob_sha": "e89e84d73beda8498533e125d5c1ba2da9f31843",
     "count": 269,
     "path": "nasdaq-xray/master_sec_spac_proof_20261217.json",
     "symbol_hash": "c910e02a12343ff38097ebff4e3c8de3cf648d6faf9c20ad822590308a6c5e7c"
   },
-  "source_state_blob_sha": "15a5befe62e342760d03963eeb3dba673494a2fb",
-  "source_state_hash": "46b102fc8b9b4e530e86cdcfe7ae8f5dd68541797f55a242baf4590eea549c03",
+  "source_state_blob_sha": "997ce827dbdde47210b54fb5b9cdf0e47062c0e2",
+  "source_state_hash": "8903de2d467025f6855787dff94c11f178e5414724e45246af3c7ed432168090",
   "source_state_path": "nasdaq-xray/canonical_current_full_state.json",
   "status": "PARTIAL_UNKNOWN",
   "status_semantics": "IDENTITY_PARTITION_EXACT_WITH_UNKNOWN",
