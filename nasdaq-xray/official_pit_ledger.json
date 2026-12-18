@@ -2,10 +2,10 @@
   "alpha_authority": false,
   "append_only_semantics": true,
   "execution": "NONE",
-  "last_ingest_at_utc": "2026-12-18T01:02:37.910246+00:00",
+  "last_ingest_at_utc": "2026-12-18T06:57:09.471577+00:00",
   "real_money": "NO-GO",
   "schema": "XRAY_OFFICIAL_PIT_LEDGER_V1",
-  "snapshot_count": 640,
+  "snapshot_count": 644,
   "snapshots": [
     {
       "guard_generated_at_utc": "2026-10-04T20:54:27.194776+00:00",
@@ -318663,6 +318663,1274 @@
         ]
       },
       "payload_sha256": "6e7e02004e38afd25ffce2a7658cdf161c77a6d243aa8cad5ab186e6d36716b5",
+      "source": "candidate_safety",
+      "source_status": "PASS"
+    },
+    {
+      "guard_generated_at_utc": "2026-12-18T06:57:08.395133+00:00",
+      "observed_at_utc": "2026-12-18T06:57:09.471302+00:00",
+      "payload": {
+        "historical_event_rows_considered": 122,
+        "query_end": "2026-12-18",
+        "query_start": "2026-10-07",
+        "row_count": 50,
+        "rows": [
+          {
+            "CompanyName": "ATA Creativity Global American Depositary Shares",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Financial Status Changes",
+            "NewFinancialStatus": "D-Deficient",
+            "OldFinancialStatus": "N-Normal",
+            "Symbol": "AACG"
+          },
+          {
+            "CompanyName": "AfterNext Acquisition I Corp. Unit",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Anticipated Security Additions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "AFNXU"
+          },
+          {
+            "CompanyName": "Arbe Robotics Ltd. Warrant",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Issue Suspensions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "ARBEW"
+          },
+          {
+            "CompanyName": "Neighborhood Intelligence, Inc. Warrants",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Issue Suspensions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "BBBYW"
+          },
+          {
+            "CompanyName": "Bradbury Capital Inc. Ordinary Shares",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Anticipated Security Additions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "BBCI"
+          },
+          {
+            "CompanyName": "Bradbury Capital Inc. Ordinary Shares",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Security Additions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "BBCI"
+          },
+          {
+            "CompanyName": "Bradbury Capital Inc. Warrants",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Anticipated Security Additions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "BBCIW"
+          },
+          {
+            "CompanyName": "Bradbury Capital Inc. Warrants",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Security Additions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "BBCIW"
+          },
+          {
+            "CompanyName": "Beasley Broadcast Group, Inc. Class A Common Stock",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Financial Status Changes",
+            "NewFinancialStatus": "D-Deficient",
+            "OldFinancialStatus": "N-Normal",
+            "Symbol": "BBGI"
+          },
+          {
+            "CompanyName": "BioLife Solutions, Inc. Common Stock",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Issue Suspensions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "BLFS"
+          },
+          {
+            "CompanyName": "Triller Group Inc. Common Stock",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Issue Suspensions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "ILLR"
+          },
+          {
+            "CompanyName": "Triller Group Inc. Warrant",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Issue Suspensions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "ILLRW"
+          },
+          {
+            "CompanyName": "Outdoor Holding Company Common Stock",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Name/Symbol Changes",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "POWW"
+          },
+          {
+            "CompanyName": "Outdoor Holding Company 8.75% Series A Cumulative Redeemable Perpetual Preferred Stock",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Name/Symbol Changes",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "POWWP"
+          },
+          {
+            "CompanyName": "Real Messenger Corporation Warrants",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Financial Status Changes",
+            "NewFinancialStatus": "N-Normal",
+            "OldFinancialStatus": "D-Deficient",
+            "Symbol": "RMSGW"
+          },
+          {
+            "CompanyName": "Simulations Plus, Inc. Common Stock",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Issue Suspensions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "SLP"
+          },
+          {
+            "CompanyName": "Solesence, Inc. Common Stock",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Financial Status Changes",
+            "NewFinancialStatus": "D-Deficient",
+            "OldFinancialStatus": "N-Normal",
+            "Symbol": "SLSN"
+          },
+          {
+            "CompanyName": "Spark I Acquisition Corp. Class A Ordinary Share",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Issue Suspensions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "SPKL"
+          },
+          {
+            "CompanyName": "Spark I Acquisition Corp. Unit",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Issue Suspensions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "SPKLU"
+          },
+          {
+            "CompanyName": "Spark I Acquisition Corp. Warrant",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Issue Suspensions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "SPKLW"
+          },
+          {
+            "CompanyName": "SU Group Holdings Limited Class A Ordinary Shares",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Name/Symbol Changes",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "SUGP"
+          },
+          {
+            "CompanyName": "Warner Bros. Discovery, Inc. Series A Common Stock",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Issue Suspensions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "WBD"
+          },
+          {
+            "CompanyName": "SCWorx Corp. Common Stock",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Anticipated Security Additions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "WORX"
+          },
+          {
+            "CompanyName": "SCWorx Corp. Common Stock",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Security Additions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "WORX"
+          },
+          {
+            "CompanyName": "Xcel Brands, Inc. Common Stock",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-07",
+            "IssueEvent": "Financial Status Changes",
+            "NewFinancialStatus": "D-Deficient",
+            "OldFinancialStatus": "N-Normal",
+            "Symbol": "XELB"
+          },
+          {
+            "CompanyName": "Avalanche Treasury Corporation Class A Common Stock",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-08",
+            "IssueEvent": "Financial Status Changes",
+            "NewFinancialStatus": "N-Normal",
+            "OldFinancialStatus": "D-Deficient",
+            "Symbol": "AVAT"
+          },
+          {
+            "CompanyName": "Global Engine Group Holding Limited Class A Ordinary Shares",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-08",
+            "IssueEvent": "Name/Symbol Changes",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "GLE"
+          },
+          {
+            "CompanyName": "Netcapital Inc. Common Stock",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-08",
+            "IssueEvent": "Financial Status Changes",
+            "NewFinancialStatus": "E-Delinquent",
+            "OldFinancialStatus": "H-Deficient and Delinquent",
+            "Symbol": "NCPL"
+          },
+          {
+            "CompanyName": "Palladyne AI Corp Warrants",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-08",
+            "IssueEvent": "Issue Deletions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "PDYNW"
+          },
+          {
+            "CompanyName": "Purple Innovation, Inc. Common Stock",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-08",
+            "IssueEvent": "Financial Status Changes",
+            "NewFinancialStatus": "D-Deficient",
+            "OldFinancialStatus": "N-Normal",
+            "Symbol": "PRPL"
+          },
+          {
+            "CompanyName": "BRC Group Holdings, Inc. 6.50% Senior Notes Due 2026",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-08",
+            "IssueEvent": "Issue Deletions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "RILYN"
+          },
+          {
+            "CompanyName": "Southern Cross Acquisition II Corp. Ordinary Shares",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-08",
+            "IssueEvent": "Anticipated Security Additions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "SCAT"
+          },
+          {
+            "CompanyName": "Southern Cross Acquisition II Corp. Ordinary Shares",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-08",
+            "IssueEvent": "Security Additions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "SCAT"
+          },
+          {
+            "CompanyName": "Southern Cross Acquisition II Corp. Rights",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-08",
+            "IssueEvent": "Anticipated Security Additions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "SCATR"
+          },
+          {
+            "CompanyName": "Southern Cross Acquisition II Corp. Rights",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-08",
+            "IssueEvent": "Security Additions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "SCATR"
+          },
+          {
+            "CompanyName": "Southern Cross Acquisition II Corp. Warrants",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-08",
+            "IssueEvent": "Anticipated Security Additions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "SCATW"
+          },
+          {
+            "CompanyName": "Southern Cross Acquisition II Corp. Warrants",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-08",
+            "IssueEvent": "Security Additions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "SCATW"
+          },
+          {
+            "CompanyName": "SKYX Platforms Corp. Common Stock",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-08",
+            "IssueEvent": "Financial Status Changes",
+            "NewFinancialStatus": "D-Deficient",
+            "OldFinancialStatus": "N-Normal",
+            "Symbol": "SKYX"
+          },
+          {
+            "CompanyName": "Texas Capital Bancshares, Inc. Common Stock",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-08",
+            "IssueEvent": "Issue Suspensions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "TCBI"
+          },
+          {
+            "CompanyName": "Texas Capital Bancshares, Inc. Depositary Shares 5.75% Fixed Rate Non-Cumulative Perpetual Preferred Stock Series B",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-08",
+            "IssueEvent": "Issue Suspensions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "TCBIO"
+          },
+          {
+            "CompanyName": "Virtuix Holdings Inc. Class A Common Stock",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-08",
+            "IssueEvent": "Financial Status Changes",
+            "NewFinancialStatus": "D-Deficient",
+            "OldFinancialStatus": "N-Normal",
+            "Symbol": "VTIX"
+          },
+          {
+            "CompanyName": "AI OKTO CORP. Common Stock",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-09",
+            "IssueEvent": "Anticipated Security Additions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "AIOK"
+          },
+          {
+            "CompanyName": "AI OKTO CORP. Common Stock",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-09",
+            "IssueEvent": "Security Additions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "AIOK"
+          },
+          {
+            "CompanyName": "Biddance AI Systems, Inc. Class A Ordinary Share",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-09",
+            "IssueEvent": "Name/Symbol Changes",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "BDAI"
+          },
+          {
+            "CompanyName": "Nexpu Ltd. Class A Ordinary Shares",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-09",
+            "IssueEvent": "Name/Symbol Changes",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "DPU"
+          },
+          {
+            "CompanyName": "Gauzy Ltd. Ordinary Shares",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-09",
+            "IssueEvent": "Financial Status Changes",
+            "NewFinancialStatus": "E-Delinquent",
+            "OldFinancialStatus": "H-Deficient and Delinquent",
+            "Symbol": "GAUZ"
+          },
+          {
+            "CompanyName": "Healthcare Triangle, Inc. Common Stock",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-09",
+            "IssueEvent": "Financial Status Changes",
+            "NewFinancialStatus": "D-Deficient",
+            "OldFinancialStatus": "N-Normal",
+            "Symbol": "HCTI"
+          },
+          {
+            "CompanyName": "MaxsMaking Inc. Class A Ordinary Shares",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-09",
+            "IssueEvent": "Issue Suspensions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "MAMK"
+          },
+          {
+            "CompanyName": "Nvni Group Limited Ordinary Shares",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-09",
+            "IssueEvent": "Issue Suspensions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "NVNI"
+          },
+          {
+            "CompanyName": "Nvni Group Limited Warrants",
+            "DowngradeReason": "",
+            "EffectiveDate": "2026-10-09",
+            "IssueEvent": "Issue Suspensions",
+            "NewFinancialStatus": "",
+            "OldFinancialStatus": "",
+            "Symbol": "NVNIW"
+          }
+        ],
+        "status": "PASS",
+        "suspension_state_evidence": {
+          "ARBEW": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-07",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "BBBYW": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-07",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "BLFS": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-07",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "COLA": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-02",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "COLAR": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-02",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "COLAU": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-02",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "DRCT": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-05",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "FSEA": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-02",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "GFAIW": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-02",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "ILLR": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-07",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "ILLRW": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-07",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "LESL": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-06",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "MAMK": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-09",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "NHPBP": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-06",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "NSTS": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-02",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "NVNI": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-09",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "NVNIW": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-09",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "PSKY": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-06",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "QRVO": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-06",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "SLP": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-07",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "SPKL": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-07",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "SPKLU": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-07",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "SPKLW": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-07",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "TCBI": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-08",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "TCBIO": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-08",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "THRMV": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-02",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "WALD": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-05",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "WALDW": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-05",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          },
+          "WBD": {
+            "latest_addition": null,
+            "latest_suspension": "2026-10-07",
+            "rule": "SUSPENSION_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS"
+          }
+        },
+        "suspension_state_rule": "EVENT_SOURCED_STICKY_UNTIL_STRICTLY_LATER_SECURITY_ADDITIONS",
+        "suspension_symbols": [
+          "ARBEW",
+          "BBBYW",
+          "BLFS",
+          "COLA",
+          "COLAR",
+          "COLAU",
+          "DRCT",
+          "FSEA",
+          "GFAIW",
+          "ILLR",
+          "ILLRW",
+          "LESL",
+          "MAMK",
+          "NHPBP",
+          "NSTS",
+          "NVNI",
+          "NVNIW",
+          "PSKY",
+          "QRVO",
+          "SLP",
+          "SPKL",
+          "SPKLU",
+          "SPKLW",
+          "TCBI",
+          "TCBIO",
+          "THRMV",
+          "WALD",
+          "WALDW",
+          "WBD"
+        ],
+        "symbol_change_mapping_rule": "UNKNOWN_UNLESS_CORROBORATED",
+        "url": "https://www.nasdaqtrader.com/Trader.aspx?id=nasdaq-security-status-updates&from=10/07/2026&to=12/18/2026"
+      },
+      "payload_sha256": "4c0c75c9af5a03bfec6431f6449c5cfeaf30ca7c3a3152c3f943c50be467f5ab",
+      "source": "security_status",
+      "source_status": "PASS"
+    },
+    {
+      "guard_generated_at_utc": "2026-12-18T06:57:08.395133+00:00",
+      "observed_at_utc": "2026-12-18T06:57:09.471506+00:00",
+      "payload": {
+        "active_halt_count": 21,
+        "active_halt_symbols": [
+          "AYTU",
+          "AZI",
+          "COOT",
+          "DCX",
+          "EFTY",
+          "HCHL",
+          "IRDM",
+          "LAWR",
+          "MAGH",
+          "MGN",
+          "MKTX",
+          "OST",
+          "PC",
+          "RUBI",
+          "SVA",
+          "TJGC",
+          "UCFI",
+          "UCFIW",
+          "WFF",
+          "ZNB",
+          "ZYN"
+        ],
+        "active_state_rule": "EXPLICIT_EMPTY_RESUMPTION_FIELDS_ONLY",
+        "item_count": 21,
+        "items": [
+          {
+            "HaltDate": "12/17/2026",
+            "HaltTime": "20:56:00.053",
+            "IssueName": "PTL LTD Ord A",
+            "IssueSymbol": "ZYN",
+            "Market": "NASDAQ",
+            "PauseThresholdPrice": "",
+            "ReasonCode": "M1",
+            "ResumptionDate": "",
+            "ResumptionQuoteTime": "",
+            "ResumptionTradeTime": "",
+            "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/17/2026                    </td><td valign=\"top\">20:56:00.053</td><td valign=\"top\">ZYN</td><td valign=\"top\">PTL LTD Ord A</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">M1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+            "pubDate": "Thu, 17 Dec 2026 05:00:00 GMT",
+            "title": "ZYN"
+          },
+          {
+            "HaltDate": "12/17/2026",
+            "HaltTime": "20:56:00.036",
+            "IssueName": "Digital Currency X Tec Cl A OS",
+            "IssueSymbol": "DCX",
+            "Market": "NASDAQ",
+            "PauseThresholdPrice": "",
+            "ReasonCode": "M1",
+            "ResumptionDate": "",
+            "ResumptionQuoteTime": "",
+            "ResumptionTradeTime": "",
+            "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/17/2026                    </td><td valign=\"top\">20:56:00.036</td><td valign=\"top\">DCX</td><td valign=\"top\">Digital Currency X Tec Cl A OS</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">M1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+            "pubDate": "Thu, 17 Dec 2026 05:00:00 GMT",
+            "title": "DCX"
+          },
+          {
+            "HaltDate": "12/17/2026",
+            "HaltTime": "20:56:00.016",
+            "IssueName": "Autozi Internet Tech Cl A OS",
+            "IssueSymbol": "AZI",
+            "Market": "NASDAQ",
+            "PauseThresholdPrice": "",
+            "ReasonCode": "M1",
+            "ResumptionDate": "",
+            "ResumptionQuoteTime": "",
+            "ResumptionTradeTime": "",
+            "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/17/2026                    </td><td valign=\"top\">20:56:00.016</td><td valign=\"top\">AZI</td><td valign=\"top\">Autozi Internet Tech Cl A OS</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">M1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+            "pubDate": "Thu, 17 Dec 2026 05:00:00 GMT",
+            "title": "AZI"
+          },
+          {
+            "HaltDate": "12/17/2026",
+            "HaltTime": "20:56:00.033",
+            "IssueName": "Australian Oilsds Hldgs Ord",
+            "IssueSymbol": "COOT",
+            "Market": "NASDAQ",
+            "PauseThresholdPrice": "",
+            "ReasonCode": "M1",
+            "ResumptionDate": "",
+            "ResumptionQuoteTime": "",
+            "ResumptionTradeTime": "",
+            "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/17/2026                    </td><td valign=\"top\">20:56:00.033</td><td valign=\"top\">COOT</td><td valign=\"top\">Australian Oilsds Hldgs Ord</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">M1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+            "pubDate": "Thu, 17 Dec 2026 05:00:00 GMT",
+            "title": "COOT"
+          },
+          {
+            "HaltDate": "12/17/2026",
+            "HaltTime": "20:56:00.046",
+            "IssueName": "WF Hldg Ltd Ord",
+            "IssueSymbol": "WFF",
+            "Market": "NASDAQ",
+            "PauseThresholdPrice": "",
+            "ReasonCode": "M1",
+            "ResumptionDate": "",
+            "ResumptionQuoteTime": "",
+            "ResumptionTradeTime": "",
+            "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/17/2026                    </td><td valign=\"top\">20:56:00.046</td><td valign=\"top\">WFF</td><td valign=\"top\">WF Hldg Ltd Ord</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">M1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+            "pubDate": "Thu, 17 Dec 2026 05:00:00 GMT",
+            "title": "WFF"
+          },
+          {
+            "HaltDate": "12/17/2026",
+            "HaltTime": "20:56:00.026",
+            "IssueName": "Rubico Inc.",
+            "IssueSymbol": "RUBI",
+            "Market": "NASDAQ",
+            "PauseThresholdPrice": "",
+            "ReasonCode": "M1",
+            "ResumptionDate": "",
+            "ResumptionQuoteTime": "",
+            "ResumptionTradeTime": "",
+            "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/17/2026                    </td><td valign=\"top\">20:56:00.026</td><td valign=\"top\">RUBI</td><td valign=\"top\">Rubico Inc.</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">M1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+            "pubDate": "Thu, 17 Dec 2026 05:00:00 GMT",
+            "title": "RUBI"
+          },
+          {
+            "HaltDate": "12/17/2026",
+            "HaltTime": "20:56:00.053",
+            "IssueName": "Zeta Network Group Class A Ord",
+            "IssueSymbol": "ZNB",
+            "Market": "NASDAQ",
+            "PauseThresholdPrice": "",
+            "ReasonCode": "M1",
+            "ResumptionDate": "",
+            "ResumptionQuoteTime": "",
+            "ResumptionTradeTime": "",
+            "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/17/2026                    </td><td valign=\"top\">20:56:00.053</td><td valign=\"top\">ZNB</td><td valign=\"top\">Zeta Network Group Class A Ord</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">M1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+            "pubDate": "Thu, 17 Dec 2026 05:00:00 GMT",
+            "title": "ZNB"
+          },
+          {
+            "HaltDate": "12/17/2026",
+            "HaltTime": "19:50:00.000",
+            "IssueName": "MarketAxess Holdings Inc",
+            "IssueSymbol": "MKTX",
+            "Market": "NASDAQ",
+            "PauseThresholdPrice": "",
+            "ReasonCode": "T12",
+            "ResumptionDate": "",
+            "ResumptionQuoteTime": "",
+            "ResumptionTradeTime": "",
+            "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/17/2026                    </td><td valign=\"top\">19:50:00.000</td><td valign=\"top\">MKTX</td><td valign=\"top\">MarketAxess Holdings Inc</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T12</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+            "pubDate": "Thu, 17 Dec 2026 05:00:00 GMT",
+            "title": "MKTX"
+          },
+          {
+            "HaltDate": "12/16/2026",
+            "HaltTime": "19:50:00.000",
+            "IssueName": "Iridium Comm Inc",
+            "IssueSymbol": "IRDM",
+            "Market": "NASDAQ",
+            "PauseThresholdPrice": "",
+            "ReasonCode": "T12",
+            "ResumptionDate": "",
+            "ResumptionQuoteTime": "",
+            "ResumptionTradeTime": "",
+            "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">19:50:00.000</td><td valign=\"top\">IRDM</td><td valign=\"top\">Iridium Comm Inc</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T12</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+            "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+            "title": "IRDM"
+          },
+          {
+            "HaltDate": "12/16/2026",
+            "HaltTime": "19:50:00.000",
+            "IssueName": "Aytu BioPharma, Inc.",
+            "IssueSymbol": "AYTU",
+            "Market": "NASDAQ",
+            "PauseThresholdPrice": "",
+            "ReasonCode": "T12",
+            "ResumptionDate": "",
+            "ResumptionQuoteTime": "",
+            "ResumptionTradeTime": "",
+            "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/16/2026                    </td><td valign=\"top\">19:50:00.000</td><td valign=\"top\">AYTU</td><td valign=\"top\">Aytu BioPharma, Inc.  </td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T12</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+            "pubDate": "Wed, 16 Dec 2026 05:00:00 GMT",
+            "title": "AYTU"
+          },
+          {
+            "HaltDate": "12/14/2026",
+            "HaltTime": "19:50:00.000",
+            "IssueName": "Megan Holdings Ltd Cl A Ord Sh",
+            "IssueSymbol": "MGN",
+            "Market": "NASDAQ",
+            "PauseThresholdPrice": "",
+            "ReasonCode": "H10",
+            "ResumptionDate": "",
+            "ResumptionQuoteTime": "",
+            "ResumptionTradeTime": "",
+            "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/14/2026                    </td><td valign=\"top\">19:50:00.000</td><td valign=\"top\">MGN</td><td valign=\"top\">Megan Holdings Ltd Cl A Ord Sh</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">H10</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+            "pubDate": "Mon, 14 Dec 2026 05:00:00 GMT",
+            "title": "MGN"
+          },
+          {
+            "HaltDate": "10/14/2026",
+            "HaltTime": "19:50:00.000",
+            "IssueName": "TJGC Grp Ltd Ord A",
+            "IssueSymbol": "TJGC",
+            "Market": "NASDAQ",
+            "PauseThresholdPrice": "",
+            "ReasonCode": "T12",
+            "ResumptionDate": "",
+            "ResumptionQuoteTime": "",
+            "ResumptionTradeTime": "",
+            "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">10/14/2026                    </td><td valign=\"top\">19:50:00.000</td><td valign=\"top\">TJGC</td><td valign=\"top\">TJGC Grp Ltd Ord A</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T12</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+            "pubDate": "Wed, 14 Oct 2026 04:00:00 GMT",
+            "title": "TJGC"
+          },
+          {
+            "HaltDate": "06/11/2026",
+            "HaltTime": "19:50:00.000",
+            "IssueName": "Happy City Holdings Limited",
+            "IssueSymbol": "HCHL",
+            "Market": "NASDAQ",
+            "PauseThresholdPrice": "",
+            "ReasonCode": "T12",
+            "ResumptionDate": "",
+            "ResumptionQuoteTime": "",
+            "ResumptionTradeTime": "",
+            "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">06/11/2026                    </td><td valign=\"top\">19:50:00.000</td><td valign=\"top\">HCHL</td><td valign=\"top\">Happy City Holdings Limited</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T12</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+            "pubDate": "Thu, 11 Jun 2026 04:00:00 GMT",
+            "title": "HCHL"
+          },
+          {
+            "HaltDate": "12/04/2025",
+            "HaltTime": "19:50:00",
+            "IssueName": "Magnitude International Ltd OS",
+            "IssueSymbol": "MAGH",
+            "Market": "NASDAQ",
+            "PauseThresholdPrice": "",
+            "ReasonCode": "T12",
+            "ResumptionDate": "",
+            "ResumptionQuoteTime": "",
+            "ResumptionTradeTime": "",
+            "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/04/2025                    </td><td valign=\"top\">19:50:00</td><td valign=\"top\">MAGH</td><td valign=\"top\">Magnitude International Ltd OS</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T12</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+            "pubDate": "Thu, 04 Dec 2025 05:00:00 GMT",
+            "title": "MAGH"
+          },
+          {
+            "HaltDate": "10/22/2025",
+            "HaltTime": "19:50:00",
+            "IssueName": "Robot Consulting ADS",
+            "IssueSymbol": "LAWR",
+            "Market": "NASDAQ",
+            "PauseThresholdPrice": "",
+            "ReasonCode": "T12",
+            "ResumptionDate": "",
+            "ResumptionQuoteTime": "",
+            "ResumptionTradeTime": "",
+            "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">10/22/2025                    </td><td valign=\"top\">19:50:00</td><td valign=\"top\">LAWR</td><td valign=\"top\">Robot Consulting ADS</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T12</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+            "pubDate": "Wed, 22 Oct 2025 04:00:00 GMT",
+            "title": "LAWR"
+          },
+          {
+            "HaltDate": "10/16/2025",
+            "HaltTime": "19:50:00",
+            "IssueName": "Premium Catering Hold Ltd OS",
+            "IssueSymbol": "PC",
+            "Market": "NASDAQ",
+            "PauseThresholdPrice": "",
+            "ReasonCode": "T12",
+            "ResumptionDate": "",
+            "ResumptionQuoteTime": "",
+            "ResumptionTradeTime": "",
+            "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">10/16/2025                    </td><td valign=\"top\">19:50:00</td><td valign=\"top\">PC</td><td valign=\"top\">Premium Catering Hold Ltd OS</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T12</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+            "pubDate": "Thu, 16 Oct 2025 04:00:00 GMT",
+            "title": "PC"
+          },
+          {
+            "HaltDate": "10/03/2025",
+            "HaltTime": "19:50:00",
+            "IssueName": "Etoiles Capital Group Cl A OS",
+            "IssueSymbol": "EFTY",
+            "Market": "NASDAQ",
+            "PauseThresholdPrice": "",
+            "ReasonCode": "T12",
+            "ResumptionDate": "",
+            "ResumptionQuoteTime": "",
+            "ResumptionTradeTime": "",
+            "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">10/03/2025                    </td><td valign=\"top\">19:50:00</td><td valign=\"top\">EFTY</td><td valign=\"top\">Etoiles Capital Group Cl A OS</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T12</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+            "pubDate": "Fri, 03 Oct 2025 04:00:00 GMT",
+            "title": "EFTY"
+          },
+          {
+            "HaltDate": "10/01/2025",
+            "HaltTime": "11:28:10.000",
+            "IssueName": "CN Healthy Food Tech Group CS",
+            "IssueSymbol": "UCFI",
+            "Market": "NASDAQ",
+            "PauseThresholdPrice": "",
+            "ReasonCode": "T12",
+            "ResumptionDate": "",
+            "ResumptionQuoteTime": "",
+            "ResumptionTradeTime": "",
+            "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">10/01/2025                    </td><td valign=\"top\">11:28:10.000</td><td valign=\"top\">UCFI</td><td valign=\"top\">CN Healthy Food Tech Group CS </td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T12</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+            "pubDate": "Wed, 01 Oct 2025 04:00:00 GMT",
+            "title": "UCFI"
+          },
+          {
+            "HaltDate": "10/01/2025",
+            "HaltTime": "11:28:10.000",
+            "IssueName": "CN Healthy Food Tech Warrant",
+            "IssueSymbol": "UCFIW",
+            "Market": "NASDAQ",
+            "PauseThresholdPrice": "",
+            "ReasonCode": "T12",
+            "ResumptionDate": "",
+            "ResumptionQuoteTime": "",
+            "ResumptionTradeTime": "",
+            "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">10/01/2025                    </td><td valign=\"top\">11:28:10.000</td><td valign=\"top\">UCFIW</td><td valign=\"top\">CN Healthy Food Tech Warrant</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T12</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+            "pubDate": "Wed, 01 Oct 2025 04:00:00 GMT",
+            "title": "UCFIW"
+          },
+          {
+            "HaltDate": "09/12/2025",
+            "HaltTime": "12:24:23",
+            "IssueName": "Ostin Tech Grp Co Ord Cl A Ord",
+            "IssueSymbol": "OST",
+            "Market": "NASDAQ",
+            "PauseThresholdPrice": "",
+            "ReasonCode": "T12",
+            "ResumptionDate": "",
+            "ResumptionQuoteTime": "",
+            "ResumptionTradeTime": "",
+            "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">09/12/2025                    </td><td valign=\"top\">12:24:23</td><td valign=\"top\">OST</td><td valign=\"top\">Ostin Tech Grp Co Ord Cl A Ord</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T12</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+            "pubDate": "Fri, 12 Sep 2025 04:00:00 GMT",
+            "title": "OST"
+          },
+          {
+            "HaltDate": "02/22/2019",
+            "HaltTime": "16:02:01",
+            "IssueName": "Sinovac Biotech, Ltd Ord Shrs",
+            "IssueSymbol": "SVA",
+            "Market": "NASDAQ",
+            "PauseThresholdPrice": "",
+            "ReasonCode": "T12",
+            "ResumptionDate": "",
+            "ResumptionQuoteTime": "",
+            "ResumptionTradeTime": "",
+            "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">02/22/2019                    </td><td valign=\"top\">16:02:01</td><td valign=\"top\">SVA</td><td valign=\"top\">Sinovac Biotech, Ltd Ord Shrs</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">T12</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+            "pubDate": "Fri, 22 Feb 2019 05:00:00 GMT",
+            "title": "SVA"
+          }
+        ],
+        "status": "PASS",
+        "url": "https://www.nasdaqtrader.com/rss.aspx?feed=tradehalts"
+      },
+      "payload_sha256": "2c8a17455e28768e2769cb54b8a2d3c818be43794dedccfef3e7ec49c0654479",
+      "source": "trade_halts",
+      "source_status": "PASS"
+    },
+    {
+      "guard_generated_at_utc": "2026-12-18T06:57:08.395133+00:00",
+      "observed_at_utc": "2026-12-18T06:57:09.471552+00:00",
+      "payload": {
+        "row_count": 15,
+        "rows": [
+          {
+            "BX Action": "Delete",
+            "Company Name": "Aytu BioPharma, Inc.",
+            "Effective Date": "12/18/2026",
+            "NASDAQ Action": "Delete",
+            "PSX Action": "Delete",
+            "Primary Listing Market": "S",
+            "Symbol": "AYTU"
+          },
+          {
+            "BX Action": "Delete",
+            "Company Name": "UBS AG",
+            "Effective Date": "12/18/2026",
+            "NASDAQ Action": "Delete",
+            "PSX Action": "Delete",
+            "Primary Listing Market": "P",
+            "Symbol": "BDCX"
+          },
+          {
+            "BX Action": "Delete",
+            "Company Name": "UBS AG",
+            "Effective Date": "12/18/2026",
+            "NASDAQ Action": "Delete",
+            "PSX Action": "Delete",
+            "Primary Listing Market": "P",
+            "Symbol": "BDCZ"
+          },
+          {
+            "BX Action": "Add",
+            "Company Name": "ETF Opportunities Trust",
+            "Effective Date": "12/18/2026",
+            "NASDAQ Action": "Add",
+            "PSX Action": "Add",
+            "Primary Listing Market": "G",
+            "Symbol": "BELW"
+          },
+          {
+            "BX Action": "Delete",
+            "Company Name": "UBS AG",
+            "Effective Date": "12/18/2026",
+            "NASDAQ Action": "Delete",
+            "PSX Action": "Delete",
+            "Primary Listing Market": "P",
+            "Symbol": "CEFD"
+          },
+          {
+            "BX Action": "Add",
+            "Company Name": "Fairmount Biotech Opportunities Corp.",
+            "Effective Date": "12/18/2026",
+            "NASDAQ Action": "Add",
+            "PSX Action": "Add",
+            "Primary Listing Market": "S",
+            "Symbol": "FFM"
+          },
+          {
+            "BX Action": "Delete",
+            "Company Name": "UBS AG",
+            "Effective Date": "12/18/2026",
+            "NASDAQ Action": "Delete",
+            "PSX Action": "Delete",
+            "Primary Listing Market": "P",
+            "Symbol": "IFED"
+          },
+          {
+            "BX Action": "Delete",
+            "Company Name": "Iridium Communications Inc",
+            "Effective Date": "12/18/2026",
+            "NASDAQ Action": "Delete",
+            "PSX Action": "Delete",
+            "Primary Listing Market": "Q",
+            "Symbol": "IRDM"
+          },
+          {
+            "BX Action": "Add",
+            "Company Name": "Laris Growth Acquisition Corp.",
+            "Effective Date": "12/18/2026",
+            "NASDAQ Action": "Add",
+            "PSX Action": "Add",
+            "Primary Listing Market": "G",
+            "Symbol": "LARSU"
+          },
+          {
+            "BX Action": "Delete",
+            "Company Name": "UBS AG",
+            "Effective Date": "12/18/2026",
+            "NASDAQ Action": "Delete",
+            "PSX Action": "Delete",
+            "Primary Listing Market": "P",
+            "Symbol": "MLPR"
+          },
+          {
+            "BX Action": "Delete",
+            "Company Name": "UBS AG",
+            "Effective Date": "12/18/2026",
+            "NASDAQ Action": "Delete",
+            "PSX Action": "Delete",
+            "Primary Listing Market": "P",
+            "Symbol": "MVRL"
+          },
+          {
+            "BX Action": "Delete",
+            "Company Name": "EA Series Trust",
+            "Effective Date": "12/18/2026",
+            "NASDAQ Action": "Delete",
+            "PSX Action": "Delete",
+            "Primary Listing Market": "P",
+            "Symbol": "RW"
+          },
+          {
+            "BX Action": "Add",
+            "Company Name": "EA Series Trust",
+            "Effective Date": "12/18/2026",
+            "NASDAQ Action": "Add",
+            "PSX Action": "Add",
+            "Primary Listing Market": "G",
+            "Symbol": "RW"
+          },
+          {
+            "BX Action": "Delete",
+            "Company Name": "Trinity Biotech plc",
+            "Effective Date": "12/18/2026",
+            "NASDAQ Action": "Delete",
+            "PSX Action": "Delete",
+            "Primary Listing Market": "Q",
+            "Symbol": "TRIB"
+          },
+          {
+            "BX Action": "Delete",
+            "Company Name": "UBS AG",
+            "Effective Date": "12/18/2026",
+            "NASDAQ Action": "Delete",
+            "PSX Action": "Delete",
+            "Primary Listing Market": "P",
+            "Symbol": "UCIB"
+          }
+        ],
+        "status": "PASS",
+        "url": "https://www.nasdaqtrader.com/dynamic/SymDir/TradingSystemAddsDeletes.txt"
+      },
+      "payload_sha256": "46044862a034b89cc07e997f6a9fe9fc633e82c982a2627b2ece25c6ddc9c325",
+      "source": "trading_system_adds_deletes",
+      "source_status": "PASS"
+    },
+    {
+      "guard_generated_at_utc": "2026-12-18T06:57:08.395133+00:00",
+      "observed_at_utc": "2026-12-18T06:57:09.471573+00:00",
+      "payload": {
+        "active_halt_symbols": [
+          "AYTU",
+          "AZI",
+          "COOT",
+          "DCX",
+          "EFTY",
+          "HCHL",
+          "IRDM",
+          "LAWR",
+          "MAGH",
+          "MGN",
+          "MKTX",
+          "OST",
+          "PC",
+          "RUBI",
+          "SVA",
+          "TJGC",
+          "UCFI",
+          "UCFIW",
+          "WFF",
+          "ZNB",
+          "ZYN"
+        ],
+        "halt_guard_status": "PASS",
+        "rule": "REGISTERED_RESEARCH_CANDIDATE_DELIVERY_MUST_FAIL_CLOSED_ON_ACTIVE_HALT_SECURITY_SUSPENSION_OR_UNKNOWN_OFFICIAL_SAFETY_FEED",
+        "security_status_guard_status": "PASS",
+        "security_status_suspension_symbols": [
+          "ARBEW",
+          "BBBYW",
+          "BLFS",
+          "COLA",
+          "COLAR",
+          "COLAU",
+          "DRCT",
+          "FSEA",
+          "GFAIW",
+          "ILLR",
+          "ILLRW",
+          "LESL",
+          "MAMK",
+          "NHPBP",
+          "NSTS",
+          "NVNI",
+          "NVNIW",
+          "PSKY",
+          "QRVO",
+          "SLP",
+          "SPKL",
+          "SPKLU",
+          "SPKLW",
+          "TCBI",
+          "TCBIO",
+          "THRMV",
+          "WALD",
+          "WALDW",
+          "WBD"
+        ],
+        "veto_symbols": [
+          "ARBEW",
+          "AYTU",
+          "AZI",
+          "BBBYW",
+          "BLFS",
+          "COLA",
+          "COLAR",
+          "COLAU",
+          "COOT",
+          "DCX",
+          "DRCT",
+          "EFTY",
+          "FSEA",
+          "GFAIW",
+          "HCHL",
+          "ILLR",
+          "ILLRW",
+          "IRDM",
+          "LAWR",
+          "LESL",
+          "MAGH",
+          "MAMK",
+          "MGN",
+          "MKTX",
+          "NHPBP",
+          "NSTS",
+          "NVNI",
+          "NVNIW",
+          "OST",
+          "PC",
+          "PSKY",
+          "QRVO",
+          "RUBI",
+          "SLP",
+          "SPKL",
+          "SPKLU",
+          "SPKLW",
+          "SVA",
+          "TCBI",
+          "TCBIO",
+          "THRMV",
+          "TJGC",
+          "UCFI",
+          "UCFIW",
+          "WALD",
+          "WALDW",
+          "WBD",
+          "WFF",
+          "ZNB",
+          "ZYN"
+        ]
+      },
+      "payload_sha256": "05fb7379e723e6c92fcd382a8b7ad15baabc8dbd00f376db510fb8d973be8f21",
       "source": "candidate_safety",
       "source_status": "PASS"
     }
