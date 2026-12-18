@@ -1,23 +1,23 @@
 {
-  "asof_et": "2026-12-17",
+  "asof_et": "2026-12-18",
   "by_reason": {
-    "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY": 3179
+    "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY": 3180
   },
   "by_status": {
-    "UNKNOWN_STATIC": 3179
+    "UNKNOWN_STATIC": 3180
   },
   "execution": "NONE",
-  "official_footer": "File Creation Time: 1217202621:31|||||||",
+  "official_footer": "File Creation Time: 1218202618:01|||||||",
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_UNKNOWN_MANIFEST_V2",
   "source_counts": {
-    "UNKNOWN_STATIC": 3179
+    "UNKNOWN_STATIC": 3180
   },
-  "source_queue_hash": "d0715022cddbda5ab7efc6e38e0274f9cbe577e53d4ccc1be2c8f589d277911a",
-  "source_state_hash": "4baef38601d369587fa7d2a769c7a12ace818c5a80f8f4ba5b3fa6dbc38b5035",
-  "source_unknown_count": 3179,
+  "source_queue_hash": "5fb7b62e0189e6946b65d999c9e731f279f1babc0e5b75d373e1afd02e02ff3e",
+  "source_state_hash": "ef228cf3a2eff76aceeb98501a52bb6bbe09ee933da6a9b03670b61b4f3e6508",
+  "source_unknown_count": 3180,
   "task_id": "6a825366222081918997094d76e6ae46",
-  "unknown_count": 3179,
+  "unknown_count": 3180,
   "unknowns": {
     "AACG": {
       "attempts": 0,
@@ -18737,6 +18737,24 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "F5, Inc. - Common Stock",
+      "status": "UNKNOWN_STATIC"
+    },
+    "FFM": {
+      "attempts": 0,
+      "discovery": {
+        "country": null,
+        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
+        "industry": null,
+        "screener_market_cap": null,
+        "screener_price": null,
+        "screener_volume": null,
+        "sector": null
+      },
+      "info": {
+        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
+        "source": "MASTER_IDENTITY_ONLY_MODE"
+      },
+      "security_name": "Fairmount Biotech Opportunities Corp. - Class A Ordinary Shares",
       "status": "UNKNOWN_STATIC"
     },
     "FFR": {
