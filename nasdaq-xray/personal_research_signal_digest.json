@@ -21,8 +21,8 @@
     "INTC",
     "MRVL",
     "PLTR",
-    "NBIS",
     "PANW",
+    "NBIS",
     "CRWV",
     "CSCO",
     "WMT",
@@ -107,9 +107,9 @@
     "AEP",
     "RVMD",
     "MDB",
+    "ASTS",
     "CTAS",
     "ENTG",
-    "ASTS",
     "TEAM",
     "FSLR",
     "ADSK",
@@ -225,8 +225,8 @@
     "MDGL",
     "SSNC",
     "TXRH",
-    "NTRS",
     "QBTS",
+    "NTRS",
     "CROX",
     "TIGO",
     "GTLB",
@@ -921,16 +921,16 @@
   "research_setup_candidate_count": 0,
   "research_setup_candidate_symbols": [],
   "schema": "XRAY_PERSONAL_EOD_RESEARCH_DIGEST_V1",
-  "source_candidates_sha256": "2b9cc0d4e0292d3d1adf4c5fd77edec2c425b150d3a7a848783a64fdca2b506b",
+  "source_candidates_sha256": "5d14dbc8bd52b8565d96fdffac6606b73879648d75df6260ceaa481c53d3f746",
   "source_confidence": {
     "grade": "LOW",
     "rationale": "Existing SINA price observations and calendar-bound formula audits; independent original RTH volume, split lineage, primary MC and event clearance unproven",
     "source_quality_not_probability": true
   },
   "source_epoch_blobs": {
-    "master": "c60b5a5b4fbf487fe0b8975c056232472a83ef6e",
-    "price": "a152c124b1d672c9c69e17756e9e26841a370e37",
-    "root": "d3a72f64c710acfd909043574b1c199d8f8924ec"
+    "master": "67d2ce05f42f5d2e5c3999fae6f9ac8dd83756ca",
+    "price": "e4dd0025d8d4c4339825574ae669ae605a6a7f2c",
+    "root": "cc0dc755b1c006e59d59a7003cc9e37f73b4167b"
   },
   "status": "PERSONAL_LIQUIDITY_WATCH_AND_REJECTED_TRIGGERS",
   "technical_evaluated_count": 454,
@@ -949,5 +949,5 @@
   },
   "unknown_never_pass": true,
   "watchlist_count": 458,
-  "watchlist_digest": "ff78edcbb48134ed5c9e01586b95aed1dc9f312e5e86330c3f6b3692d8287109"
+  "watchlist_digest": "4173f0337c09d0d55f3292398eecf954f5a6d621831d50b737419f522f492a36"
 }
