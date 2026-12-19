@@ -168,5 +168,101 @@ class NeonArchiveRawOutcomeAcceptance(unittest.TestCase):
         self.assertNotIn("if: failure()",neon)
         self.assertNotIn("exit 3",neon)
 
+
+class PartialResearchIsolationTests(unittest.TestCase):
+    """Synthetic factor and boundary tests; no provider or storage network."""
+    @classmethod
+    def setUpClass(cls):
+        from test_neon_shadow_v3 import fixture, POLICY
+        from datetime import datetime, timezone
+        cls.asof='2026-12-18'
+        cls.now=datetime(2026,12,18,23,16,tzinfo=timezone.utc)
+        cls.policy=POLICY
+        snap,raw=fixture()
+        cls.master=[s for s in MASTER if s!='TECH']
+        dates=neon_shadow_v3.session_dates(cls.asof,cls.now)
+        cls.raw={s:[dict(b,timestamp=d+'T21:00:00Z') for b,d in zip(raw[s],dates)]
+                 for s in cls.master}
+        snap.update(asof_et=cls.asof,scope_sha256=neon_shadow_v3.scope_digest(cls.master,cls.asof),
+                    requested_symbols=476,processed_symbols=476,valid_data_symbols=476,
+                    coverage_complete=True,partial_scan=False)
+        snap['rows']=[dict(r,asof_et=cls.asof) for r in snap['rows'] if r['symbol']!='TECH']
+        snap['counts'].update(START=476,ELE=476)
+        cls.full=snap
+        cls.full_scores={r['symbol']:float(r['score']) for r in neon_shadow_v3.evaluate(
+            snap,cls.master,cls.raw,expected_policy_sha=cls.policy,now_utc=cls.now,
+            source_event='schedule')['rows']}
+
+    def partial(self,num=1):
+        snap=copy.deepcopy(self.full); raw=dict(self.raw)
+        for r in snap['rows'][:num]:
+            raw.pop(r['symbol']);r['decision']='VERI_YETERSIZ'
+        snap.update(valid_data_coverage_complete=False,new_signal_publishable=False,
+                    valid_data_symbols=476-num,insufficient_data_symbols=num)
+        snap['counts'].update(ELE=476-num,VERI_YETERSIZ=num)
+        return snap,raw
+
+    def calculate(self,snap,raw,event='schedule'):
+        import neon_partial_research
+        return neon_partial_research.evaluate(snap,self.master,raw,
+                    expected_policy_sha=self.policy,now_utc=self.now,source_event=event)
+
+    def test_475_and_430_preserve_full_score_bounds_and_no_authority(self):
+        for missing in (1,46):
+            snap,raw=self.partial(missing)
+            r=self.calculate(snap,raw)
+            self.assertEqual(r['scored'],476-missing)
+            self.assertEqual(r['missing'],missing)
+            self.assertFalse(r['full_final'])
+            self.assertFalse(r['production_decision_authority'])
+            self.assertEqual(r['orders_sent'],0)
+            self.assertEqual(len(r['quarantined_symbols']),missing)
+            for row in r['rows']:
+                self.assertLessEqual(float(row['score_lower']),self.full_scores[row['symbol']])
+                self.assertGreaterEqual(float(row['score_upper']),self.full_scores[row['symbol']])
+                self.assertIsNone(row['full_rank'])
+                self.assertFalse(row['trade_authority'])
+
+    def test_global_holds(self):
+        for key,value in [('failed_groups',[{}]),('new_signal_publishable',True),
+                          ('not_broker',False),('valid_data_symbols',474),
+                          ('scope_sha256','f'*64),('remaining_symbols',1)]:
+            snap,raw=self.partial()
+            snap[key]=value
+            with self.assertRaises(neon_shadow_v3.NeonHold):
+                self.calculate(snap,raw)
+
+    def test_tamper_missing_valid_raw_duplicate_or_manual(self):
+        snap,raw=self.partial();raw.pop(next(iter(raw)))
+        with self.assertRaises(neon_shadow_v3.NeonHold):self.calculate(snap,raw)
+        snap,raw=self.partial();snap['rows'][1]=snap['rows'][0]
+        with self.assertRaises(neon_shadow_v3.NeonHold):self.calculate(snap,raw)
+        snap,raw=self.partial()
+        with self.assertRaises(neon_shadow_v3.NeonHold):self.calculate(snap,raw,'workflow_dispatch')
+
+    def test_full_cannot_use_partial_path(self):
+        with self.assertRaises(neon_shadow_v3.NeonHold):
+            self.calculate(self.full,self.raw)
+
+    def test_private_ephemeral_wiring_preserves_primary_failure(self):
+        import os
+        snap,raw=self.partial()
+        with tempfile.TemporaryDirectory() as directory:
+            with patch.object(daily_job.engine,'validate_asof',return_value=None), \
+                 patch.object(daily_job.runner,'scan',side_effect=lambda a,s,d,**kw:
+                        (kw['read_batch'](s,a),snap)[1]), \
+                 patch.object(daily_job.runner,'analysis_fingerprint',return_value=self.policy), \
+                 patch.object(neon_shadow_v3,'session_dates',return_value=neon_shadow_v3.session_dates(self.asof,self.now)), \
+                 patch.dict(os.environ,{'GITHUB_EVENT_NAME':'schedule'}):
+                result=daily_job.run_once(asof=self.asof,symbols=self.master,directory=directory,
+                          read_batch=lambda group,day:raw,neon_shadow=True)
+            self.assertFalse(result['final_ready'])
+            self.assertEqual(result['neon_shadow']['scored'],0)
+            self.assertEqual(result['partial_research']['scored'],475)
+            self.assertFalse((Path(directory)/'latest.json').exists())
+            data=json.loads((Path(directory)/('neon_partial_research_'+self.asof+'.json')).read_text())
+            self.assertFalse(data['full_final'])
+            self.assertNotIn('"symbol"',json.dumps(result))
+
 if __name__=='__main__':
     unittest.main()
