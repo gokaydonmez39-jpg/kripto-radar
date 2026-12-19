@@ -132,6 +132,26 @@ def run_once(*, asof, symbols, directory, batch_size=10, max_batches=None,
                                 output_file=dest/('neon_shadow_v3_'+asof+'.json'))
                     except Exception:
                         summary['neon_shadow']['reason']='NEON_FINISH_UNVERIFIED'
+            # Independent, private research-only output. Never substitutes a
+            # FINAL snapshot, creates an alert, or changes the primary exit code.
+            if neon_shadow and snap['valid_data_coverage_complete'] is False and neon_capture is not None:
+                summary['partial_research']={'status':'PARTIAL_RESEARCH_HOLD','scored':0}
+                try:
+                    import neon_partial_research
+                    if neon_capture.capture_failed:
+                        raise ValueError('PARTIAL_CAPTURE_FAILED')
+                    result=neon_partial_research.evaluate(
+                        snap,symbols,neon_capture.raw,
+                        expected_policy_sha=runner.analysis_fingerprint(),
+                        now_utc=datetime.now(timezone.utc),
+                        source_event=os.environ.get('GITHUB_EVENT_NAME','UNKNOWN'))
+                    runner.dump_atomic(dest/('neon_partial_research_'+asof+'.json'),result)
+                    summary['partial_research']={'status':'PRIVATE_PARTIAL_RESEARCH_READY_NO_DELIVERY',
+                        'scored':result['scored'],'missing':result['missing'],
+                        'orders_sent':0,'notification_sent':False}
+                except Exception:
+                    # No symbol details, private data or exception text in CI logs.
+                    pass
             return summary
         finally:
             fcntl.flock(h.fileno(),fcntl.LOCK_UN)
