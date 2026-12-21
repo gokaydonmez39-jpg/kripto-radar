@@ -1,13 +1,13 @@
 {
-  "asof_et": "2026-12-18",
+  "asof_et": "2026-12-21",
   "asof_identity_proof": {
-    "blob_sha": "dd4b1aea3b458972a0b0177f3666ceb1c711df69",
+    "blob_sha": "86281650cc0b35c5327260d63e8e400b5d66b88a",
     "counts": {
       "operating_overrides": 1,
       "remove_from_asof": 0,
       "restore_to_asof": 0
     },
-    "path": "nasdaq-xray/master_asof_identity_proof_20261218.json"
+    "path": "nasdaq-xray/master_asof_identity_proof_20261221.json"
   },
   "completion_proof": {
     "asof_identity_proof_binding": true,
@@ -28,19 +28,19 @@
     "security_names_exact": true
   },
   "counts": {
-    "PASS_IDENTITY": 3180,
-    "UNKNOWN_IDENTITY": 138
+    "PASS_IDENTITY": 3177,
+    "UNKNOWN_IDENTITY": 141
   },
   "execution": "NONE",
-  "explicit_excluded_count": 2273,
-  "explicit_excluded_hash": "e873a4993882f59a398f2fa0284e0377b7cd87b4bac5ae3c5e36283bc9deec1a",
+  "explicit_excluded_count": 2269,
+  "explicit_excluded_hash": "d6d7d819fbf78d21af264ddb54654e14bcdc4d167711aed56a4c34b46cd7fa77",
   "explicit_excluded_reason_counts": {
     "DEBT": 54,
-    "ETF": 1301,
+    "ETF": 1300,
     "FUND": 32,
     "PREFERRED": 103,
     "RIGHT": 101,
-    "SPAC_BLANK_CHECK": 71,
+    "SPAC_BLANK_CHECK": 68,
     "TEST_ISSUE": 8,
     "UNIT": 251,
     "WARRANT": 350,
@@ -48,18 +48,18 @@
   },
   "history_price_state_diagnostic_only": {
     "source_counts": {
-      "UNKNOWN_STATIC": 3180
+      "UNKNOWN_STATIC": 3177
     },
     "source_pending_retry": 0,
     "source_status": "IDENTITY_READY_MARKET_GATES_DEFERRED",
-    "source_unknown_count": 3180
+    "source_unknown_count": 3177
   },
   "identity_authority": "NASDAQTRADER_EXPLICIT_TYPE_FILTER_V6_ASOF_IDENTITY_AND_SPAC_PROOF_AT_MASTER",
   "identity_partition_policy": "MASTER_SPAC_OFFICIAL_BLANK_EXCLUDE_V4_EXACT_ASOF_SNAPSHOT_GUARD",
   "identity_ruleset": "V6_ASOF_IDENTITY_AND_SPAC_PROOF_AT_MASTER",
-  "official_footer": "File Creation Time: 1218202618:01|||||||",
-  "pass_count": 3180,
-  "pass_hash": "5fb7b62e0189e6946b65d999c9e731f279f1babc0e5b75d373e1afd02e02ff3e",
+  "official_footer": "File Creation Time: 1221202615:41|||||||",
+  "pass_count": 3177,
+  "pass_hash": "84aaa7e61b5e6d3157087c3f4248fac3c31b6d4de48f05ee97b52257802e5219",
   "pass_symbols": [
     "AACG",
     "AAL",
@@ -1687,7 +1687,6 @@
     "LASE",
     "LASR",
     "LAUR",
-    "LAWR",
     "LBGJ",
     "LBRX",
     "LBTYA",
@@ -1773,7 +1772,6 @@
     "LQDA",
     "LQDT",
     "LRCX",
-    "LRE",
     "LRMR",
     "LSAK",
     "LSBK",
@@ -1885,7 +1883,6 @@
     "MKDW",
     "MKSI",
     "MKTW",
-    "MKTX",
     "MKZR",
     "MLAB",
     "MLCI",
@@ -3244,25 +3241,25 @@
   ],
   "pending_retry": 0,
   "phase": "MASTER_IDENTITY",
-  "queue_hash": "5fb7b62e0189e6946b65d999c9e731f279f1babc0e5b75d373e1afd02e02ff3e",
-  "queue_total": 3180,
-  "queue_unique": 3180,
+  "queue_hash": "84aaa7e61b5e6d3157087c3f4248fac3c31b6d4de48f05ee97b52257802e5219",
+  "queue_total": 3177,
+  "queue_unique": 3177,
   "raw_identity_total": 3318,
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_CURRENT_MASTER_MANIFEST_V1",
   "sec_spac_proof": {
-    "blob_sha": "bbfeb36b3408dd9d8e05bc8203d57133e5f044a4",
-    "count": 263,
-    "path": "nasdaq-xray/master_sec_spac_proof_20261218.json",
-    "symbol_hash": "65fc64fe2b6edc0b351094b8fe1abc24d701997a6b8db369b61596f994ca389b"
+    "blob_sha": "f5ec2b4fe1ea97d85d2af6ae549b598796989179",
+    "count": 253,
+    "path": "nasdaq-xray/master_sec_spac_proof_20261221.json",
+    "symbol_hash": "00a6d273c5bbeb2cdf2df051901a0d0c64ae8ccba6ad17ead04c06a12d98602b"
   },
-  "source_state_blob_sha": "950d2d8fd17801db18b7ef836f6136b0bddb9318",
-  "source_state_hash": "f111fcb49ad720f52694dc05478bfd35d08bdbb5b844d7ab141040fcb331d21f",
+  "source_state_blob_sha": "977d2e352cb059da733b1d7353c55577ed9467cd",
+  "source_state_hash": "7274180478f3d81520d4176d334ccbce172b3e220de985d90eb6f70bd8c7797e",
   "source_state_path": "nasdaq-xray/canonical_current_full_state.json",
   "status": "PARTIAL_UNKNOWN",
   "status_semantics": "IDENTITY_PARTITION_EXACT_WITH_UNKNOWN",
   "task_id": "6a825366222081918997094d76e6ae46",
-  "unknown_count": 138,
+  "unknown_count": 141,
   "unknown_detail": {
     "AACI": {
       "exact_sec_spac_proof": false,
@@ -3279,6 +3276,15 @@
       "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
       "same_asof_nasdaq_industry": "",
       "security_name": "Abony Acquisition Corp. I - Class A Ordinary Share",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
+    "AACP": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Apogee Acquisition Corp - Class A Ordinary Shares",
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
@@ -3993,6 +3999,15 @@
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
+    "MIAC": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "Meridian3 Industrials Acquisition Corp - Class A Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
     "MKLY": {
       "exact_sec_spac_proof": false,
       "official_blank_checks_proof": false,
@@ -4224,6 +4239,15 @@
       "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
       "same_asof_nasdaq_industry": "",
       "security_name": "Republic Digital Acquisition Company - Class A Ordinary Shares",
+      "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
+      "unknown_never_pass": true
+    },
+    "RFAI": {
+      "exact_sec_spac_proof": false,
+      "official_blank_checks_proof": false,
+      "reason": "SPAC_NAME_SUSPECT_OFFICIAL_CLASSIFICATION_UNRESOLVED",
+      "same_asof_nasdaq_industry": "",
+      "security_name": "RF Acquisition Corp II - Ordinary Shares",
       "source": "NASDAQ_SAME_ASOF_DIRECTORY_NAME_FAIL_CLOSED",
       "unknown_never_pass": true
     },
@@ -4511,6 +4535,7 @@
   "unknown_symbols": [
     "AACI",
     "AACO",
+    "AACP",
     "ACAA",
     "ACGC",
     "ADAC",
@@ -4590,6 +4615,7 @@
     "MBVI",
     "MCAH",
     "MCGA",
+    "MIAC",
     "MKLY",
     "MLAA",
     "MUZE",
@@ -4616,6 +4642,7 @@
     "RANG",
     "RDAC",
     "RDAG",
+    "RFAI",
     "RNGT",
     "RREV",
     "RTAC",
