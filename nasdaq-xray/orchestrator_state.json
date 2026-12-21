@@ -4886,7 +4886,7 @@
       }
     },
     "schema": "XRAY_ALL_CANDIDATES_C417_TECHNICAL_FUNNEL_V1",
-    "source_candidates_sha256": "371957233d8305664ae6b06f0a07d897bfa9aac445a8a32cf3e497e71f6d31c8",
+    "source_candidates_sha256": "1a612f17c23c5ce01f2131ef450aa44961defc1b1f21dda4354878bc1a922347",
     "status_counts": {
       "NO_CONFIRMED_A_B_D_RECENT_TRIGGER": 120,
       "NO_CURRENT_OR_RECENT_WEEKLY_GATE": 303,
@@ -4896,7 +4896,7 @@
     },
     "transient_retry_count": 5,
     "unknown_never_pass": true,
-    "watchlist_digest": "7ee7a6e188fdeb28d32e88afeddfa3482a82da101e53daef75273538783a8c6b"
+    "watchlist_digest": "b5ce7a0a818402d704430c5eeb1805e243d7061bb0b54ef2f244ba6920128b2c"
   },
   "cursor": 3180,
   "downstream_invalidation": {
@@ -4936,8 +4936,8 @@
   "history_unknown_reason_counts": {
     "ASOF_BAR_MISSING_NOT_SHORT_HISTORY_PROOF": 38,
     "EXACT30_SESSIONS_INCOMPLETE": 5,
-    "SHORT_HISTORY_REQUIRES_INDEPENDENT_PROOF": 137,
-    "STATIC_UNKNOWN_OTHER": 28
+    "SHORT_HISTORY_REQUIRES_INDEPENDENT_PROOF": 138,
+    "STATIC_UNKNOWN_OTHER": 27
   },
   "late_asof_canary_probes_this_run": 0,
   "pending_late_asof_recheck": 0,
@@ -4950,7 +4950,7 @@
   "task_id": "6a825366222081918997094d76e6ae46",
   "unknown_count": 208,
   "unknown_reason_partition_exact": true,
-  "updated_at_utc": "2026-12-19T02:32:07.412551+00:00",
+  "updated_at_utc": "2026-12-21T05:34:35.053128+00:00",
   "watch_radar": {
     "alert_semantics": "RESEARCH_WATCH_NOT_AL_OR_REGISTERED_R92",
     "all_eligible_candidates_tracked": true,
@@ -4968,7 +4968,7 @@
     "registered_r92_count": 0,
     "schema": "XRAY_MINIMAL_SWING_WATCH_RADAR_V1",
     "setup_D_or_A_or_B_fully_approved": false,
-    "source_candidates_sha256": "371957233d8305664ae6b06f0a07d897bfa9aac445a8a32cf3e497e71f6d31c8",
+    "source_candidates_sha256": "1a612f17c23c5ce01f2131ef450aa44961defc1b1f21dda4354878bc1a922347",
     "source_rows_excluded": 19,
     "unknown_never_pass": true,
     "watchlist": [
@@ -5004,7 +5004,7 @@
         "buy_signal": false,
         "classification": "WATCH_LIQUIDITY_PRE_SCREEN_ONLY",
         "close_usd_observed": 512.84,
-        "dv30_usd_observed": 16936695435.81,
+        "dv30_usd_observed": 16965508581.95,
         "exact_completed_sessions": 30,
         "liquidity_observation_pass": true,
         "name": "Advanced Micro Devices, Inc. - Common Stock",
@@ -5760,7 +5760,7 @@
         "buy_signal": false,
         "classification": "WATCH_LIQUIDITY_PRE_SCREEN_ONLY",
         "close_usd_observed": 102.41,
-        "dv30_usd_observed": 844049992.06,
+        "dv30_usd_observed": 846741429.27,
         "exact_completed_sessions": 30,
         "liquidity_observation_pass": true,
         "name": "Credo Technology Group Holding Ltd - Ordinary Shares",
@@ -6404,7 +6404,7 @@
         "buy_signal": false,
         "classification": "WATCH_LIQUIDITY_PRE_SCREEN_ONLY",
         "close_usd_observed": 270.38,
-        "dv30_usd_observed": 428937423.4,
+        "dv30_usd_observed": 429168733.49,
         "exact_completed_sessions": 30,
         "liquidity_observation_pass": true,
         "name": "MongoDB, Inc. - Class A Common Stock",
@@ -6614,7 +6614,7 @@
         "buy_signal": false,
         "classification": "WATCH_LIQUIDITY_PRE_SCREEN_ONLY",
         "close_usd_observed": 146.83,
-        "dv30_usd_observed": 370505396.35,
+        "dv30_usd_observed": 370579765.74,
         "exact_completed_sessions": 30,
         "liquidity_observation_pass": true,
         "name": "Tower Semiconductor Ltd. - Ordinary Shares",
@@ -7692,7 +7692,7 @@
         "buy_signal": false,
         "classification": "WATCH_LIQUIDITY_PRE_SCREEN_ONLY",
         "close_usd_observed": 270.75,
-        "dv30_usd_observed": 202394244.44,
+        "dv30_usd_observed": 202462202.69,
         "exact_completed_sessions": 30,
         "liquidity_observation_pass": true,
         "name": "Ascendis Pharma A/S - Ordinary Share",
@@ -8588,7 +8588,7 @@
         "buy_signal": false,
         "classification": "WATCH_LIQUIDITY_PRE_SCREEN_ONLY",
         "close_usd_observed": 5.09,
-        "dv30_usd_observed": 133314903.38,
+        "dv30_usd_observed": 133351417.15,
         "exact_completed_sessions": 30,
         "liquidity_observation_pass": true,
         "name": "USA Rare Earth, Inc. - Common Stock",
@@ -9022,7 +9022,7 @@
         "buy_signal": false,
         "classification": "WATCH_LIQUIDITY_PRE_SCREEN_ONLY",
         "close_usd_observed": 57.04,
-        "dv30_usd_observed": 110288106.16,
+        "dv30_usd_observed": 110506483.8,
         "exact_completed_sessions": 30,
         "liquidity_observation_pass": true,
         "name": "Aehr Test Systems - Common Stock",
@@ -9610,7 +9610,7 @@
         "buy_signal": false,
         "classification": "WATCH_LIQUIDITY_PRE_SCREEN_ONLY",
         "close_usd_observed": 145.01,
-        "dv30_usd_observed": 91420139.5,
+        "dv30_usd_observed": 91450572.57,
         "exact_completed_sessions": 30,
         "liquidity_observation_pass": true,
         "name": "Vicor Corporation - Common Stock",
@@ -10828,7 +10828,7 @@
         "buy_signal": false,
         "classification": "WATCH_LIQUIDITY_PRE_SCREEN_ONLY",
         "close_usd_observed": 24.54,
-        "dv30_usd_observed": 60918579.24,
+        "dv30_usd_observed": 60924223.44,
         "exact_completed_sessions": 30,
         "liquidity_observation_pass": true,
         "name": "SSR Mining Inc. - Common Stock",
@@ -11457,6 +11457,6 @@
     ],
     "watchlist_cap": null,
     "watchlist_count": 463,
-    "watchlist_digest": "7ee7a6e188fdeb28d32e88afeddfa3482a82da101e53daef75273538783a8c6b"
+    "watchlist_digest": "b5ce7a0a818402d704430c5eeb1805e243d7061bb0b54ef2f244ba6920128b2c"
   }
 }
