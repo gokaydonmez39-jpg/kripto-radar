@@ -257,8 +257,8 @@
     "JKHY",
     "SLS",
     "WYNN",
-    "TENB",
     "COO",
+    "TENB",
     "BRZE",
     "GFS",
     "REG",
@@ -305,8 +305,8 @@
     "NDSN",
     "CVLT",
     "TTAN",
-    "LQDA",
     "AMKR",
+    "LQDA",
     "VLY",
     "AEHR",
     "EWBC",
@@ -1235,16 +1235,16 @@
   "research_setup_candidate_count": 0,
   "research_setup_candidate_symbols": [],
   "schema": "XRAY_PERSONAL_EOD_RESEARCH_DIGEST_V1",
-  "source_candidates_sha256": "ce669454e984614ac5388941ac6ebbb66e9966b64f5e055400a3baa02e54a715",
+  "source_candidates_sha256": "7c6ccde49d2751be876a1e146204d456c46cedb4e8a82db4bfe117240b9736cc",
   "source_confidence": {
     "grade": "LOW",
     "rationale": "Existing SINA price observations and calendar-bound formula audits; independent original RTH volume, split lineage, primary MC and event clearance unproven",
     "source_quality_not_probability": true
   },
   "source_epoch_blobs": {
-    "master": "decca574a32b2dfe142013f02fd318444be7483a",
-    "price": "fe2bf8bf578c8ab91aa8dbb73262179aed17fa6a",
-    "root": "f4080b23399f57493920564c15427bd86690bfc9"
+    "master": "efac1b5dea00fd420d9caa43a6b01e003a6b6e66",
+    "price": "d5cabbb46af85d0eac2c4b74cf3c84b35860704d",
+    "root": "0e03769adff58259be0aae5a223ff4349aaeee74"
   },
   "status": "PERSONAL_LIQUIDITY_WATCH_AND_REJECTED_TRIGGERS",
   "technical_evaluated_count": 454,
@@ -1266,5 +1266,5 @@
   },
   "unknown_never_pass": true,
   "watchlist_count": 460,
-  "watchlist_digest": "3de32bafb2114cb67aa8b67c1de1cd6e759bf7aaa610ac7e6527f272cfa523bf"
+  "watchlist_digest": "ce9ccf08fa39a42ada009dd2b903bcb6bf622dd31fabda871d522e89de1c0743"
 }
