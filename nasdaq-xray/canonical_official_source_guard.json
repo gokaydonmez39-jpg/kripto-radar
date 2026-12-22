@@ -20,6 +20,7 @@
       "TJGC",
       "UCFI",
       "UCFIW",
+      "WYY",
       "ZBAO"
     ],
     "halt_guard_status": "PASS",
@@ -103,11 +104,12 @@
       "WALD",
       "WALDW",
       "WBD",
+      "WYY",
       "ZBAO"
     ]
   },
   "execution": "NONE",
-  "generated_at_utc": "2026-12-22T09:21:36.467922+00:00",
+  "generated_at_utc": "2026-12-22T12:06:22.380056+00:00",
   "real_money": "NO-GO",
   "rules": {
     "halt_poll_min_seconds": 60,
@@ -769,7 +771,7 @@
       "url": "https://www.nasdaqtrader.com/rss.aspx?feed=systemstatus&subject=SELFHELP"
     },
     "trade_halts": {
-      "active_halt_count": 18,
+      "active_halt_count": 19,
       "active_halt_symbols": [
         "AATD",
         "CNEY",
@@ -788,11 +790,27 @@
         "TJGC",
         "UCFI",
         "UCFIW",
+        "WYY",
         "ZBAO"
       ],
       "active_state_rule": "EXPLICIT_EMPTY_RESUMPTION_FIELDS_ONLY",
-      "item_count": 18,
+      "item_count": 19,
       "items": [
+        {
+          "HaltDate": "12/22/2026",
+          "HaltTime": "06:56:19.856",
+          "IssueName": "WidePoint Corporation Common Stock",
+          "IssueSymbol": "WYY",
+          "Market": "AMEX",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "T1",
+          "ResumptionDate": "",
+          "ResumptionQuoteTime": "",
+          "ResumptionTradeTime": "",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/22/2026                    </td><td valign=\"top\">06:56:19.856</td><td valign=\"top\">WYY</td><td valign=\"top\">WidePoint Corporation Common Stock</td><td valign=\"top\">AMEX</td><td valign=\"top\">T1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "pubDate": "Tue, 22 Dec 2026 05:00:00 GMT",
+          "title": "WYY"
+        },
         {
           "HaltDate": "12/21/2026",
           "HaltTime": "20:56:00.053",
