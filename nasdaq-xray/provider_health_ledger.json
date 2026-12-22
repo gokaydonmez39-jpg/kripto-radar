@@ -6,20 +6,20 @@
       "last_error_code": null,
       "last_error_retryable": null,
       "last_http_status": null,
-      "last_success_at_utc": "2026-12-22T12:06:32.594421+00:00",
+      "last_success_at_utc": "2026-12-22T17:04:54.279858+00:00",
       "open_until_epoch": 0,
       "status": "HEALTHY"
     },
     "GITHUB_REPO_VERIFY": {
       "consecutive_failures": 0,
-      "last_error": null,
-      "last_error_code": null,
-      "last_error_retryable": null,
-      "last_failure_at_utc": "2026-12-21T16:14:27.381863+00:00",
-      "last_http_status": null,
+      "last_error": "HTTP_403",
+      "last_error_code": "HTTP_DEFINITIVE",
+      "last_error_retryable": false,
+      "last_failure_at_utc": "2026-12-22T17:04:58.265056+00:00",
+      "last_http_status": 403,
       "last_success_at_utc": "2026-12-22T12:06:37.359820+00:00",
       "open_until_epoch": 0,
-      "status": "HEALTHY"
+      "status": "NONRETRYABLE_ERROR"
     },
     "GITHUB_STATUS": {
       "consecutive_failures": 0,
@@ -27,7 +27,7 @@
       "last_error_code": null,
       "last_error_retryable": null,
       "last_http_status": null,
-      "last_success_at_utc": "2026-12-22T12:06:32.443308+00:00",
+      "last_success_at_utc": "2026-12-22T17:04:54.106187+00:00",
       "open_until_epoch": 0,
       "status": "HEALTHY"
     },
@@ -37,7 +37,7 @@
       "last_error_code": null,
       "last_error_retryable": null,
       "last_http_status": null,
-      "last_success_at_utc": "2026-12-22T12:06:23.017053+00:00",
+      "last_success_at_utc": "2026-12-22T17:04:44.711402+00:00",
       "open_until_epoch": 0,
       "status": "HEALTHY"
     },
@@ -47,7 +47,7 @@
       "last_error_code": null,
       "last_error_retryable": null,
       "last_http_status": null,
-      "last_success_at_utc": "2026-12-22T12:06:22.774217+00:00",
+      "last_success_at_utc": "2026-12-22T17:04:44.462220+00:00",
       "open_until_epoch": 0,
       "status": "HEALTHY"
     },
@@ -57,7 +57,7 @@
       "last_error_code": null,
       "last_error_retryable": null,
       "last_http_status": null,
-      "last_success_at_utc": "2026-12-22T12:06:23.252228+00:00",
+      "last_success_at_utc": "2026-12-22T17:04:45.297774+00:00",
       "open_until_epoch": 0,
       "status": "HEALTHY"
     },
@@ -67,7 +67,7 @@
       "last_error_code": null,
       "last_error_retryable": null,
       "last_http_status": null,
-      "last_success_at_utc": "2026-12-22T12:06:23.352673+00:00",
+      "last_success_at_utc": "2026-12-22T17:04:45.729571+00:00",
       "open_until_epoch": 0,
       "status": "HEALTHY"
     },
@@ -77,7 +77,7 @@
       "last_error_code": null,
       "last_error_retryable": null,
       "last_http_status": null,
-      "last_success_at_utc": "2026-12-22T12:06:23.124056+00:00",
+      "last_success_at_utc": "2026-12-22T17:04:45.061888+00:00",
       "open_until_epoch": 0,
       "status": "HEALTHY"
     },
@@ -86,7 +86,7 @@
       "last_error": "HTTP_403",
       "last_error_code": "HTTP_DEFINITIVE",
       "last_error_retryable": false,
-      "last_failure_at_utc": "2026-12-22T12:06:31.919904+00:00",
+      "last_failure_at_utc": "2026-12-22T17:04:54.016494+00:00",
       "last_http_status": 403,
       "open_until_epoch": 0,
       "status": "NONRETRYABLE_ERROR"
@@ -96,7 +96,7 @@
       "last_error": "HTTP_403",
       "last_error_code": "HTTP_DEFINITIVE",
       "last_error_retryable": false,
-      "last_failure_at_utc": "2026-12-22T12:06:30.790342+00:00",
+      "last_failure_at_utc": "2026-12-22T17:04:52.966635+00:00",
       "last_http_status": 403,
       "open_until_epoch": 0,
       "status": "NONRETRYABLE_ERROR"
@@ -108,11 +108,11 @@
       "last_error_retryable": null,
       "last_failure_at_utc": "2026-12-03T19:49:53.205543+00:00",
       "last_http_status": null,
-      "last_success_at_utc": "2026-12-22T12:06:33.468343+00:00",
+      "last_success_at_utc": "2026-12-22T17:04:54.693821+00:00",
       "open_until_epoch": 0,
       "status": "HEALTHY"
     }
   },
   "schema": "XRAY_PROVIDER_HEALTH_LEDGER_V1",
-  "updated_at_utc": "2026-12-22T12:06:37.359839+00:00"
+  "updated_at_utc": "2026-12-22T17:04:58.265064+00:00"
 }
