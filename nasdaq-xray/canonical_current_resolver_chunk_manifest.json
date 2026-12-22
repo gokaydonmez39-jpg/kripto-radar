@@ -4,42 +4,42 @@
   "chunk_size": 100,
   "chunks": [
     {
-      "blob_sha": "8d14f46abc353d059275e4fbccea360173bd7939",
+      "blob_sha": "b7b3b69ff996d5d7a0941ee87b606b54ab16fbbd",
       "chunk_index": 1,
       "chunk_symbol_hash": "b396331b2ff63d32ad5b6f7ba13312e7b5be243b7732bf6022ca8f964529aa9d",
       "path": "nasdaq-xray/canonical_current_resolver_chunk_0001.json",
       "symbol_count": 100
     },
     {
-      "blob_sha": "ba965634cb965c9fa9a90c1abb1ce5904183db96",
+      "blob_sha": "74ff5d5714b21d0456063dc83f586afe42dcca63",
       "chunk_index": 2,
       "chunk_symbol_hash": "1a4dda1a450bfb6f50d4de85f5245d7066fe98147b8584ac6c3283b1bfa0d5fc",
       "path": "nasdaq-xray/canonical_current_resolver_chunk_0002.json",
       "symbol_count": 100
     },
     {
-      "blob_sha": "b69830900641970ab79508b678a98212111f5821",
+      "blob_sha": "b26cd0d4f8a345e002d836dd8c442c222965cdd3",
       "chunk_index": 3,
       "chunk_symbol_hash": "39df3a0c4125f1e7c8f7c56d1891a5525df6c16ef5c1ae33b6f3736c24fba336",
       "path": "nasdaq-xray/canonical_current_resolver_chunk_0003.json",
       "symbol_count": 100
     },
     {
-      "blob_sha": "7dec46768a9c2bb65d60b9d864003cb52ccf1a1c",
+      "blob_sha": "abb23c297b32cb4aabc64be02249c57370e30872",
       "chunk_index": 4,
       "chunk_symbol_hash": "43fab70d1ef28ab8f36cd5345ed017eeaa66592954ce7d35b40cac2e029acdda",
       "path": "nasdaq-xray/canonical_current_resolver_chunk_0004.json",
       "symbol_count": 100
     },
     {
-      "blob_sha": "915aa829b63a3d755c689a25c6869fc61dcbffd2",
+      "blob_sha": "b38df2fc2611b61c8342fba766ff40e9e8ef0503",
       "chunk_index": 5,
       "chunk_symbol_hash": "05a894b75c464645cd387b3b79e1a5eb13656e93c98c7918eb2b9da0568cadf7",
       "path": "nasdaq-xray/canonical_current_resolver_chunk_0005.json",
       "symbol_count": 100
     },
     {
-      "blob_sha": "b23b3fe103f41f5f5733a7b89ecfe85cf30631be",
+      "blob_sha": "2289fbb2c7877a93e1e76ab12771b5470c8d4bcd",
       "chunk_index": 6,
       "chunk_symbol_hash": "7dd589016eebc634490784b44ae8dae4bd91d20ce1b1fe01184dc58d7349caf6",
       "path": "nasdaq-xray/canonical_current_resolver_chunk_0006.json",
@@ -100,7 +100,7 @@
     "price_unknown_count": 501,
     "price_unknown_hash": "58adbed39b65385704051256a2e88b8dbba03f665a44babdac8bc5390ad0c52b",
     "real_money": "NO-GO",
-    "request_blob_sha": "d75a43ad4c60bdc3a6f958871f8a95358edb21c8",
+    "request_blob_sha": "1a36645fa0fd6672b6e109f11cc705901d5df757",
     "request_path": "nasdaq-xray/canonical_current_resolver_request.json",
     "resolver_symbol_count": 501,
     "resolver_symbol_hash": "58adbed39b65385704051256a2e88b8dbba03f665a44babdac8bc5390ad0c52b",
@@ -111,9 +111,9 @@
       "NVDA",
       "MSFT"
     ],
-    "source_master_blob_sha": "decca574a32b2dfe142013f02fd318444be7483a",
+    "source_master_blob_sha": "efac1b5dea00fd420d9caa43a6b01e003a6b6e66",
     "source_master_path": "nasdaq-xray/canonical_current_master_manifest.json",
-    "source_price_blob_sha": "fe2bf8bf578c8ab91aa8dbb73262179aed17fa6a",
+    "source_price_blob_sha": "d5cabbb46af85d0eac2c4b74cf3c84b35860704d",
     "source_price_counts": {
       "FAIL_DV30": 1286,
       "FAIL_DV30_INSUFFICIENT_SESSIONS": 3,
@@ -134,7 +134,7 @@
   "execution": "NONE",
   "queue_hash": "00dda05d6f3064f1bec86aed52e4b046c6c2cee5277e2e79a1c1a8f478885436",
   "real_money": "NO-GO",
-  "request_blob_sha": "d75a43ad4c60bdc3a6f958871f8a95358edb21c8",
+  "request_blob_sha": "1a36645fa0fd6672b6e109f11cc705901d5df757",
   "request_path": "nasdaq-xray/canonical_current_resolver_request.json",
   "schema": "XRAY_RESOLVER_REQUEST_CHUNK_MANIFEST_V1",
   "symbol_count": 501,
