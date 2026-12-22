@@ -97,7 +97,7 @@
     ]
   },
   "execution": "NONE",
-  "generated_at_utc": "2026-12-21T23:15:48.060458+00:00",
+  "generated_at_utc": "2026-12-22T01:51:32.690900+00:00",
   "real_money": "NO-GO",
   "rules": {
     "halt_poll_min_seconds": 60,
@@ -2269,169 +2269,70 @@
       "url": "https://www.nasdaqtrader.com/rss.aspx?feed=tradehalts"
     },
     "trading_system_adds_deletes": {
-      "row_count": 18,
+      "row_count": 7,
       "rows": [
         {
-          "BX Action": "Add",
-          "Company Name": "SEI Exchange Traded Funds",
-          "Effective Date": "12/21/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "G",
-          "Symbol": "ANGG"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "SEI Exchange Traded Funds",
-          "Effective Date": "12/21/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "G",
-          "Symbol": "ANGV"
-        },
-        {
           "BX Action": "Delete",
-          "Company Name": "Cherry Hill Mortgage Investment Corporation",
-          "Effective Date": "12/21/2026",
-          "NASDAQ Action": "Delete",
-          "PSX Action": "Delete",
-          "Primary Listing Market": "N",
-          "Symbol": "CHMI"
-        },
-        {
-          "BX Action": "Delete",
-          "Company Name": "Cherry Hill Mortgage Investment Corporation",
-          "Effective Date": "12/21/2026",
-          "NASDAQ Action": "Delete",
-          "PSX Action": "Delete",
-          "Primary Listing Market": "N",
-          "Symbol": "CHMI-A"
-        },
-        {
-          "BX Action": "Delete",
-          "Company Name": "Cherry Hill Mortgage Investment Corporation",
-          "Effective Date": "12/21/2026",
-          "NASDAQ Action": "Delete",
-          "PSX Action": "Delete",
-          "Primary Listing Market": "N",
-          "Symbol": "CHMI-B"
-        },
-        {
-          "BX Action": "Delete",
-          "Company Name": "Elevation Series Trust",
-          "Effective Date": "12/21/2026",
-          "NASDAQ Action": "Delete",
-          "PSX Action": "Delete",
-          "Primary Listing Market": "P",
-          "Symbol": "DIVZ"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "The RBB Fund Trust",
-          "Effective Date": "12/21/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "P",
-          "Symbol": "DIVZ"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "First Trust Exchange-Traded Fund VIII",
-          "Effective Date": "12/21/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "Z",
-          "Symbol": "DQDE"
-        },
-        {
-          "BX Action": "Delete",
-          "Company Name": "Listed Funds Trust",
-          "Effective Date": "12/21/2026",
-          "NASDAQ Action": "Delete",
-          "PSX Action": "Delete",
-          "Primary Listing Market": "G",
-          "Symbol": "GLCR"
-        },
-        {
-          "BX Action": "Delete",
-          "Company Name": "Robot Consulting Co., Ltd.",
-          "Effective Date": "12/21/2026",
+          "Company Name": "ADS-TEC ENERGY PLC",
+          "Effective Date": "12/22/2026",
           "NASDAQ Action": "Delete",
           "PSX Action": "Delete",
           "Primary Listing Market": "S",
-          "Symbol": "LAWR"
+          "Symbol": "ADSEW"
         },
         {
           "BX Action": "Delete",
-          "Company Name": "Lead Real Estate Co., Ltd",
-          "Effective Date": "12/21/2026",
+          "Company Name": "Curis, Inc.",
+          "Effective Date": "12/22/2026",
           "NASDAQ Action": "Delete",
           "PSX Action": "Delete",
           "Primary Listing Market": "S",
-          "Symbol": "LRE"
+          "Symbol": "CRIS"
         },
         {
           "BX Action": "Add",
-          "Company Name": "TPG Mortgage Investment Trust, Inc.",
-          "Effective Date": "12/21/2026",
+          "Company Name": "Tidal Trust III",
+          "Effective Date": "12/22/2026",
           "NASDAQ Action": "Add",
           "PSX Action": "Add",
-          "Primary Listing Market": "N",
-          "Symbol": "MITT-D"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "TPG Mortgage Investment Trust, Inc.",
-          "Effective Date": "12/21/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "N",
-          "Symbol": "MITT-E"
+          "Primary Listing Market": "G",
+          "Symbol": "EGGZ"
         },
         {
           "BX Action": "Delete",
-          "Company Name": "MarketAxess Holdings, Inc.",
-          "Effective Date": "12/21/2026",
+          "Company Name": "ETF Opportunities Trust",
+          "Effective Date": "12/22/2026",
           "NASDAQ Action": "Delete",
           "PSX Action": "Delete",
-          "Primary Listing Market": "Q",
-          "Symbol": "MKTX"
+          "Primary Listing Market": "P",
+          "Symbol": "HBIT"
+        },
+        {
+          "BX Action": "Delete",
+          "Company Name": "FundVantage Trust",
+          "Effective Date": "12/22/2026",
+          "NASDAQ Action": "Delete",
+          "PSX Action": "Delete",
+          "Primary Listing Market": "P",
+          "Symbol": "PCHI"
         },
         {
           "BX Action": "Add",
-          "Company Name": "Natuzzi S.p.A.",
-          "Effective Date": "12/21/2026",
-          "NASDAQ Action": "Add",
-          "PSX Action": "Add",
-          "Primary Listing Market": "N",
-          "Symbol": "NTZ"
-        },
-        {
-          "BX Action": "Add",
-          "Company Name": "Shelton Funds",
-          "Effective Date": "12/21/2026",
+          "Company Name": "Thornburg ETF Trust",
+          "Effective Date": "12/22/2026",
           "NASDAQ Action": "Add",
           "PSX Action": "Add",
           "Primary Listing Market": "P",
-          "Symbol": "SEPQ"
+          "Symbol": "TMSD"
         },
         {
-          "BX Action": "Delete",
-          "Company Name": "Listed Funds Trust",
-          "Effective Date": "12/21/2026",
-          "NASDAQ Action": "Delete",
-          "PSX Action": "Delete",
-          "Primary Listing Market": "G",
-          "Symbol": "SEPQ"
-        },
-        {
-          "BX Action": "Delete",
-          "Company Name": "Listed Funds Trust",
-          "Effective Date": "12/21/2026",
-          "NASDAQ Action": "Delete",
-          "PSX Action": "Delete",
-          "Primary Listing Market": "G",
-          "Symbol": "TUG"
+          "BX Action": "Add",
+          "Company Name": "Thornburg ETF Trust",
+          "Effective Date": "12/22/2026",
+          "NASDAQ Action": "Add",
+          "PSX Action": "Add",
+          "Primary Listing Market": "P",
+          "Symbol": "TMUN"
         }
       ],
       "status": "PASS",
