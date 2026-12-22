@@ -1,23 +1,23 @@
 {
   "asof_et": "2026-12-21",
   "by_reason": {
-    "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY": 3177
+    "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY": 3176
   },
   "by_status": {
-    "UNKNOWN_STATIC": 3177
+    "UNKNOWN_STATIC": 3176
   },
   "execution": "NONE",
-  "official_footer": "File Creation Time: 1221202620:41|||||||",
+  "official_footer": "File Creation Time: 1221202621:31|||||||",
   "real_money": "NO-GO",
   "schema": "XRAY_CANONICAL_UNKNOWN_MANIFEST_V2",
   "source_counts": {
-    "UNKNOWN_STATIC": 3177
+    "UNKNOWN_STATIC": 3176
   },
-  "source_queue_hash": "84aaa7e61b5e6d3157087c3f4248fac3c31b6d4de48f05ee97b52257802e5219",
-  "source_state_hash": "e2f9d5bc55168230afb2d73e724b0eb6ebb654607973553e126f2962bcea96d9",
-  "source_unknown_count": 3177,
+  "source_queue_hash": "00dda05d6f3064f1bec86aed52e4b046c6c2cee5277e2e79a1c1a8f478885436",
+  "source_state_hash": "43387582d26e22e6799ff1efc7a8cd66cbcf4086502a6c98c2f6f4bb52891951",
+  "source_unknown_count": 3176,
   "task_id": "6a825366222081918997094d76e6ae46",
-  "unknown_count": 3177,
+  "unknown_count": 3176,
   "unknowns": {
     "AACG": {
       "attempts": 0,
@@ -179,6 +179,24 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "Agassi Sports Entertainment Corp. - Common stock",
+      "status": "UNKNOWN_STATIC"
+    },
+    "AATD": {
+      "attempts": 0,
+      "discovery": {
+        "country": null,
+        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
+        "industry": null,
+        "screener_market_cap": null,
+        "screener_price": null,
+        "screener_volume": null,
+        "sector": null
+      },
+      "info": {
+        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
+        "source": "MASTER_IDENTITY_ONLY_MODE"
+      },
+      "security_name": "Serapha Bio, Inc. - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
     "ABAT": {
@@ -7831,24 +7849,6 @@
       "security_name": "BOK Financial Corporation - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
-    "BOLD": {
-      "attempts": 0,
-      "discovery": {
-        "country": null,
-        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
-        "industry": null,
-        "screener_market_cap": null,
-        "screener_price": null,
-        "screener_volume": null,
-        "sector": null
-      },
-      "info": {
-        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
-        "source": "MASTER_IDENTITY_ONLY_MODE"
-      },
-      "security_name": "Serapha Bio, Inc. - Common Stock",
-      "status": "UNKNOWN_STATIC"
-    },
     "BOLT": {
       "attempts": 0,
       "discovery": {
@@ -12889,24 +12889,6 @@
       "security_name": "Freightos Limited - Ordinary shares",
       "status": "UNKNOWN_STATIC"
     },
-    "CRIS": {
-      "attempts": 0,
-      "discovery": {
-        "country": null,
-        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
-        "industry": null,
-        "screener_market_cap": null,
-        "screener_price": null,
-        "screener_volume": null,
-        "sector": null
-      },
-      "info": {
-        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
-        "source": "MASTER_IDENTITY_ONLY_MODE"
-      },
-      "security_name": "Curis, Inc. - Common Stock",
-      "status": "UNKNOWN_STATIC"
-    },
     "CRMD": {
       "attempts": 0,
       "discovery": {
@@ -16847,6 +16829,24 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "Energys Group Limited - Ordinary Shares",
+      "status": "UNKNOWN_STATIC"
+    },
+    "ENGY": {
+      "attempts": 0,
+      "discovery": {
+        "country": null,
+        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
+        "industry": null,
+        "screener_market_cap": null,
+        "screener_price": null,
+        "screener_volume": null,
+        "sector": null
+      },
+      "info": {
+        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
+        "source": "MASTER_IDENTITY_ONLY_MODE"
+      },
+      "security_name": "Expion Energy, Inc. - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
     "ENLT": {
@@ -56069,24 +56069,6 @@
         "source": "MASTER_IDENTITY_ONLY_MODE"
       },
       "security_name": "XPEL, Inc. - Common Stock",
-      "status": "UNKNOWN_STATIC"
-    },
-    "XPON": {
-      "attempts": 0,
-      "discovery": {
-        "country": null,
-        "discovery_reason": "NASDAQTRADER_FULL_IDENTITY_MARKET_GATES_DEFERRED_NO_WEB_SCREENER",
-        "industry": null,
-        "screener_market_cap": null,
-        "screener_price": null,
-        "screener_volume": null,
-        "sector": null
-      },
-      "info": {
-        "reason": "MARKET_GATES_DEFERRED_TO_PRICE_DV30_HISTORY",
-        "source": "MASTER_IDENTITY_ONLY_MODE"
-      },
-      "security_name": "Expion Energy, Inc. - Common Stock",
       "status": "UNKNOWN_STATIC"
     },
     "XRAY": {
