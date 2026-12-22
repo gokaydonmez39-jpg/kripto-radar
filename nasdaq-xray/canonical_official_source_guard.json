@@ -3,9 +3,13 @@
   "authority": "NASDAQTRADER_OFFICIAL_SAFETY_AND_PIT_SUPPORT",
   "candidate_safety": {
     "active_halt_symbols": [
+      "AATD",
       "CNEY",
       "EFTY",
+      "ENGY",
+      "FRGT",
       "HCHL",
+      "IMTE",
       "MAGH",
       "MGN",
       "NCTY",
@@ -15,7 +19,8 @@
       "TANH",
       "TJGC",
       "UCFI",
-      "UCFIW"
+      "UCFIW",
+      "ZBAO"
     ],
     "halt_guard_status": "PASS",
     "rule": "REGISTERED_RESEARCH_CANDIDATE_DELIVERY_MUST_FAIL_CLOSED_ON_ACTIVE_HALT_SECURITY_SUSPENSION_OR_UNKNOWN_OFFICIAL_SAFETY_FEED",
@@ -52,6 +57,7 @@
       "WBD"
     ],
     "veto_symbols": [
+      "AATD",
       "ARBEW",
       "BBBYW",
       "BLFS",
@@ -61,11 +67,14 @@
       "COLAU",
       "DRCT",
       "EFTY",
+      "ENGY",
+      "FRGT",
       "FSEA",
       "GFAIW",
       "HCHL",
       "ILLR",
       "ILLRW",
+      "IMTE",
       "LESL",
       "MAGH",
       "MAMK",
@@ -93,11 +102,12 @@
       "UCFIW",
       "WALD",
       "WALDW",
-      "WBD"
+      "WBD",
+      "ZBAO"
     ]
   },
   "execution": "NONE",
-  "generated_at_utc": "2026-12-22T01:51:32.690900+00:00",
+  "generated_at_utc": "2026-12-22T04:13:40.434564+00:00",
   "real_money": "NO-GO",
   "rules": {
     "halt_poll_min_seconds": 60,
@@ -820,11 +830,15 @@
       "url": "https://www.nasdaqtrader.com/rss.aspx?feed=systemstatus&subject=SELFHELP"
     },
     "trade_halts": {
-      "active_halt_count": 13,
+      "active_halt_count": 18,
       "active_halt_symbols": [
+        "AATD",
         "CNEY",
         "EFTY",
+        "ENGY",
+        "FRGT",
         "HCHL",
+        "IMTE",
         "MAGH",
         "MGN",
         "NCTY",
@@ -834,11 +848,87 @@
         "TANH",
         "TJGC",
         "UCFI",
-        "UCFIW"
+        "UCFIW",
+        "ZBAO"
       ],
       "active_state_rule": "EXPLICIT_EMPTY_RESUMPTION_FIELDS_ONLY",
-      "item_count": 95,
+      "item_count": 100,
       "items": [
+        {
+          "HaltDate": "12/21/2026",
+          "HaltTime": "20:56:00.053",
+          "IssueName": "Zhibao Tech Inc Ord A",
+          "IssueSymbol": "ZBAO",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "M1",
+          "ResumptionDate": "",
+          "ResumptionQuoteTime": "",
+          "ResumptionTradeTime": "",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/21/2026                    </td><td valign=\"top\">20:56:00.053</td><td valign=\"top\">ZBAO</td><td valign=\"top\">Zhibao Tech Inc Ord A</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">M1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "pubDate": "Mon, 21 Dec 2026 05:00:00 GMT",
+          "title": "ZBAO"
+        },
+        {
+          "HaltDate": "12/21/2026",
+          "HaltTime": "20:56:00.050",
+          "IssueName": "Freight Tech Inc. Ord Shs",
+          "IssueSymbol": "FRGT",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "M1",
+          "ResumptionDate": "",
+          "ResumptionQuoteTime": "",
+          "ResumptionTradeTime": "",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/21/2026                    </td><td valign=\"top\">20:56:00.050</td><td valign=\"top\">FRGT</td><td valign=\"top\">Freight Tech Inc. Ord Shs</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">M1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "pubDate": "Mon, 21 Dec 2026 05:00:00 GMT",
+          "title": "FRGT"
+        },
+        {
+          "HaltDate": "12/21/2026",
+          "HaltTime": "20:56:00.043",
+          "IssueName": "Expion Energy, Inc. CMN STK",
+          "IssueSymbol": "ENGY",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "M1",
+          "ResumptionDate": "",
+          "ResumptionQuoteTime": "",
+          "ResumptionTradeTime": "",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/21/2026                    </td><td valign=\"top\">20:56:00.043</td><td valign=\"top\">ENGY</td><td valign=\"top\">Expion Energy, Inc. CMN STK</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">M1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "pubDate": "Mon, 21 Dec 2026 05:00:00 GMT",
+          "title": "ENGY"
+        },
+        {
+          "HaltDate": "12/21/2026",
+          "HaltTime": "20:56:00.006",
+          "IssueName": "Serapha Bio, Inc. Common Stock",
+          "IssueSymbol": "AATD",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "M1",
+          "ResumptionDate": "",
+          "ResumptionQuoteTime": "",
+          "ResumptionTradeTime": "",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/21/2026                    </td><td valign=\"top\">20:56:00.006</td><td valign=\"top\">AATD</td><td valign=\"top\">Serapha Bio, Inc. Common Stock</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">M1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "pubDate": "Mon, 21 Dec 2026 05:00:00 GMT",
+          "title": "AATD"
+        },
+        {
+          "HaltDate": "12/21/2026",
+          "HaltTime": "20:56:00.063",
+          "IssueName": "Integrated Media Tech ORDS",
+          "IssueSymbol": "IMTE",
+          "Market": "NASDAQ",
+          "PauseThresholdPrice": "",
+          "ReasonCode": "M1",
+          "ResumptionDate": "",
+          "ResumptionQuoteTime": "",
+          "ResumptionTradeTime": "",
+          "description": "<table width=\"100%\" cellpadding=\"5\"><tr><th align=\"left\">Halt Date</th><th align=\"left\">Halt Time</th><th align=\"left\">Issue Symbol</th><th align=\"left\">Issue Name</th><th align=\"left\">Market</th><th align=\"left\">Reason Code</th><th align=\"left\">Pause Threshold Price</th><th align=\"left\">Resumption Date</th><th align=\"left\">Resumption Quote Time</th><th align=\"left\">Resumption Trade Time</th></tr><tr><td valign=\"top\">12/21/2026                    </td><td valign=\"top\">20:56:00.063</td><td valign=\"top\">IMTE</td><td valign=\"top\">Integrated Media Tech ORDS</td><td valign=\"top\">NASDAQ</td><td valign=\"top\">M1</td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td><td valign=\"top\"></td></tr></table>",
+          "pubDate": "Mon, 21 Dec 2026 05:00:00 GMT",
+          "title": "IMTE"
+        },
         {
           "HaltDate": "12/21/2026",
           "HaltTime": "16:10:00.000",
